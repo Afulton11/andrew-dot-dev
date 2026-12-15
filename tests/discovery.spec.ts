@@ -75,6 +75,9 @@ test("each HTML page and its Markdown expose the same identity and location", as
         paragraph,
       );
     }
+    await page.getByRole("link", { name: "Markdown", exact: true }).click();
+    await expect(page).toHaveURL(alternate);
+    expect((await page.locator("body").innerText()).trim()).toBe(text.trim());
   }
   await page.close();
 });
