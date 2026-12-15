@@ -1,0 +1,2 @@
+{:deps {io.github.unclebob/uml-viewer
+        {:git/sha "ad6c36d964ef4dab07623ab98122d72010ecb5a6"}}}
