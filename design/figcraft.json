@@ -1,0 +1,17 @@
+[
+  {
+    "command": "text.loadFont",
+    "params": { "path": "node_modules/geist/dist/fonts/geist-sans/Geist-Regular.ttf" }
+  },
+  {
+    "command": "text.loadFont",
+    "params": { "path": "node_modules/geist/dist/fonts/geist-sans/Geist-SemiBold.ttf" }
+  },
+  { "command": "file.fontReport", "params": {} },
+  { "command": "page.select", "params": { "index": 0 } },
+  { "command": "select.none", "params": {} },
+  {
+    "command": "file.export",
+    "params": { "path": "design/previews/system.png", "format": "png" }
+  }
+]

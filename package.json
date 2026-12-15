@@ -19,7 +19,11 @@
     "precoverage": "node -e \"require('node:fs').mkdirSync('coverage', {recursive: true})\"",
     "quality": "uv run --locked .agents/quality.py",
     "mutate": "uv run --locked .agents/quality.py mutate",
-    "uml": "uv run --locked .agents/quality.py uml"
+    "uml": "uv run --locked .agents/quality.py uml",
+    "cards": "node design/cards/render.mts",
+    "motion": "node design/cards/render.mts --motion",
+    "proof": "npm run cards && uv run design/cards/proof.py",
+    "previews": "node design/capture.mts"
   },
   "dependencies": {
     "@fontsource-variable/newsreader": "5.3.1",
@@ -37,6 +41,7 @@
     "@types/node": "26.6.12",
     "@types/react": "19.3.4",
     "@types/react-dom": "19.3.0",
-    "typescript": "7.0.2"
+    "typescript": "7.0.2",
+    "uqr": "0.1.3"
   }
 }
