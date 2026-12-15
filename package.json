@@ -2,37 +2,41 @@
   "name": "andrew-dot-dev",
   "version": "0.1.0",
   "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=24"
+  },
   "scripts": {
-    "dev": "next dev --turbopack",
+    "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "next lint"
+    "lint": "biome lint .",
+    "typecheck": "next typegen && tsc --noEmit",
+    "test": "node --test tests/*.test.ts",
+    "coverage": "node --experimental-test-coverage --test-coverage-include='lib/*.ts' --test-reporter=spec --test-reporter-destination=stdout --test-reporter=lcov --test-reporter-destination=coverage/lcov.info --test tests/*.test.ts",
+    "test:browser": "playwright test",
+    "check": "npm run lint && npm run typecheck && npm test && npm run build && npm run test:browser",
+    "precoverage": "node -e \"require('node:fs').mkdirSync('coverage', {recursive: true})\"",
+    "quality": "uv run --locked .agents/quality.py",
+    "mutate": "uv run --locked .agents/quality.py mutate",
+    "uml": "uv run --locked .agents/quality.py uml"
   },
   "dependencies": {
-    "@radix-ui/react-dropdown-menu": "2.1.14",
-    "@radix-ui/react-navigation-menu": "1.2.12",
-    "@radix-ui/react-separator": "1.1.6",
-    "@radix-ui/react-slot": "1.2.2",
-    "@vercel/analytics": "1.5.0",
-    "class-variance-authority": "^0.7.1",
-    "clsx": "^2.1.1",
-    "lucide-react": "^0.510.0",
-    "next": "15.3.2",
-    "next-themes": "0.4.6",
-    "react": "^19.0.0",
-    "react-dom": "^19.0.0",
-    "tailwind-merge": "^3.3.0"
+    "@fontsource-variable/newsreader": "5.3.1",
+    "@vercel/analytics": "2.0.1",
+    "geist": "1.10.0",
+    "lucide-react": "1.92.0",
+    "next": "16.5.2",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
   },
   "devDependencies": {
-    "@eslint/eslintrc": "^3",
-    "@tailwindcss/postcss": "^4",
-    "@types/node": "^20",
-    "@types/react": "^19",
-    "@types/react-dom": "^19",
-    "eslint": "^9",
-    "eslint-config-next": "15.3.2",
-    "tailwindcss": "^4",
-    "tw-animate-css": "^1.2.9",
-    "typescript": "^5"
+    "@axe-core/playwright": "4.14.1",
+    "@biomejs/biome": "2.6.11",
+    "@playwright/test": "1.66.0",
+    "@types/node": "26.6.12",
+    "@types/react": "19.3.4",
+    "@types/react-dom": "19.3.0",
+    "typescript": "7.0.2"
   }
 }
