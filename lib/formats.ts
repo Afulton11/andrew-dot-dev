@@ -47,7 +47,7 @@ ${person.invitation}
 
 ## Profile
 
-- [Full profile in Markdown](${new URL(markdownPath, person.site)}): Yahoo Scout, Pella, Amazon Shipping Engine and contact details.
+- [Full profile in Markdown](${new URL(markdownPath, person.site)}): ${person.jobTitle} on Yahoo Scout. Previously at Pella and Amazon Shipping Engine.
 - [Personal website](${person.site}): The same information in HTML.
 
 ## Contact

@@ -69,6 +69,9 @@ test("the current Yahoo role and both Scout listings come before previous jobs",
   assert.ok(work.includes("Amazon Shipping Engine"));
   assert.ok(work.indexOf("Yahoo") < work.indexOf("Pella"));
   assert.ok(llmsIndex(profile).includes("Yahoo Scout"));
+  assert.ok(
+    llmsIndex(profile).includes("Senior full-stack software engineer on Yahoo Scout"),
+  );
 });
 
 test("Pasture invites local owners to look for busywork together", () => {

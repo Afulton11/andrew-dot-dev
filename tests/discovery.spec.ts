@@ -54,6 +54,9 @@ test("each HTML page and its Markdown expose the same identity and location", as
     if (path === "/") {
       expect(schema["@type"]).toBe("ProfilePage");
       expect(schema.mainEntity.name).toBe("Andrew Fulton");
+      expect(schema.mainEntity.worksFor.name).toBe("Yahoo");
+      expect(schema.mainEntity.jobTitle).toBe("Senior full-stack software engineer");
+      expect(schema.mainEntity.hasOccupation.name).toBe("Applied AI Engineer");
       expect(schema.mainEntity.sameAs).toEqual([profile.linkedin, profile.github]);
     } else {
       expect(schema["@type"]).toBe("Service");

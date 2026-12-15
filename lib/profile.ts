@@ -1,6 +1,7 @@
 // Public copy only. Check docs/changes.md before adding a claim or contact detail.
 const business = "Pasture LLC";
 const role = "Applied AI Engineer";
+const jobTitle = "Senior full-stack software engineer";
 const city = "Ankeny, Iowa";
 const metro = "Des Moines";
 const question = "What would you do for every customer if you had the time?";
@@ -9,6 +10,7 @@ export const profile = {
   givenName: "Andrew",
   familyName: "Fulton",
   role,
+  jobTitle,
   business,
   cardRole: `${role} in central Iowa`,
   question,
@@ -26,7 +28,7 @@ export const profile = {
     {
       name: "Yahoo",
       details: [
-        "I’m a senior full-stack software engineer on the Scout mobile team (",
+        `I’m a ${jobTitle.toLowerCase()} on the Scout mobile team (`,
         {
           label: "App Store",
           url: "https://apps.apple.com/us/app/yahoo-scout-ask-ai-search/id361071600",
