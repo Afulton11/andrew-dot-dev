@@ -13,6 +13,7 @@ export const profile = {
   role,
   jobTitle,
   business,
+  businessLinkLabel: `Visit ${business}`,
   businessSite: "https://carewithpasture.com/",
   cardRole: `${role} in central Iowa`,
   question,
@@ -46,7 +47,7 @@ export const profile = {
     {
       name: "Pella",
       details: [
-        "I led full-stack development on ",
+        "I briefly led full-stack development on ",
         { label: "PellaPro", url: "https://apps.apple.com/us/app/pellapro/id1632482375" },
         ", an app builders use to track orders and request service. I also helped ",
         { label: "Avanti", url: "https://www.avantiwindow.com/" },

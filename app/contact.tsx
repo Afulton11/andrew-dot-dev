@@ -1,16 +1,5 @@
 import { ArrowUpRight, ContactRound, Mail } from "lucide-react";
-import { contactPath, profile } from "../lib/profile";
-
-export function WithPasture({ text }: { text: string }) {
-  const [before, after] = text.split(profile.business);
-  return (
-    <p>
-      {before}
-      <a href={profile.businessSite}>{profile.business}</a>
-      {after}
-    </p>
-  );
-}
+import { contactPath, markdownPath, profile } from "../lib/profile";
 
 export function Contact() {
   return (
@@ -27,7 +16,7 @@ export function Contact() {
   );
 }
 
-export function Footer({ markdownPath }: { markdownPath: string }) {
+export function Footer() {
   return (
     <footer>
       <a href={profile.linkedin}>

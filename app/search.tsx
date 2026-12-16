@@ -1,6 +1,5 @@
 import type { Metadata } from "next";
 import { fullName, markdownPath, profile } from "../lib/profile";
-import { workflows } from "../lib/workflows";
 
 const name = fullName(profile);
 const company = {
@@ -9,9 +8,11 @@ const company = {
   name: profile.business,
   email: profile.email,
   url: profile.businessSite,
+  areaServed: `${profile.metro} metro, including ${profile.city}`,
 };
 
-export const identity = {
+const identity = {
+  "@context": "https://schema.org",
   "@type": "ProfilePage",
   url: profile.site,
   mainEntity: {
@@ -30,61 +31,31 @@ export const identity = {
   },
 };
 
-export const service = {
-  "@type": "Service",
-  url: new URL(workflows.path, profile.site).href,
-  name: workflows.heading,
-  description: workflows.description,
-  serviceType: "Business workflow review and AI automation",
-  areaServed: `${profile.metro} metro, including ${profile.city}`,
-  provider: company,
-};
-
-export function StructuredData({ data }: { data: typeof identity | typeof service }) {
-  const json = JSON.stringify({ "@context": "https://schema.org", ...data }).replace(
-    /</g,
-    "\\u003c",
-  );
+export function StructuredData() {
+  const json = JSON.stringify(identity).replace(/</g, "\\u003c");
   return <script type="application/ld+json">{json}</script>;
 }
 
-export function pageMetadata({
-  title,
-  description,
-  path,
-  markdownPath,
-}: {
-  title: string;
-  description: string;
-  path: string;
-  markdownPath: string;
-}): Metadata {
-  return {
-    metadataBase: new URL(profile.site),
-    title,
-    description,
-    alternates: { canonical: path, types: { "text/markdown": markdownPath } },
-    openGraph: {
-      type: path === "/" ? "profile" : "website",
-      title,
-      description,
-      url: path,
-      images: [
-        {
-          url: "/share.png",
-          width: 1200,
-          height: 630,
-          alt: `${name}, ${profile.business}. ${profile.cardRole}.`,
-        },
-      ],
-    },
-    twitter: { card: "summary_large_image" },
-  };
-}
+const title = `${name} | ${profile.role} in ${profile.city}`;
 
-export const profileMetadata = pageMetadata({
-  title: `${name} | ${profile.role} in ${profile.city}`,
+export const profileMetadata: Metadata = {
+  metadataBase: new URL(profile.site),
+  title,
   description: profile.description,
-  path: "/",
-  markdownPath,
-});
+  alternates: { canonical: "/", types: { "text/markdown": markdownPath } },
+  openGraph: {
+    type: "profile",
+    title,
+    description: profile.description,
+    url: profile.site,
+    images: [
+      {
+        url: "/share.png",
+        width: 1200,
+        height: 630,
+        alt: `${name}, ${profile.business}. ${profile.cardRole}.`,
+      },
+    ],
+  },
+  twitter: { card: "summary_large_image" },
+};

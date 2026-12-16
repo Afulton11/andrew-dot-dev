@@ -1,6 +1,6 @@
 import { strict as assert } from "node:assert";
 import { test } from "node:test";
-import { contactCard, llmsIndex, markdown, workflowMarkdown } from "../lib/formats.ts";
+import { contactCard, llmsIndex, markdown } from "../lib/formats.ts";
 import { profile } from "../lib/profile.ts";
 
 test("the full profile has the same introduction, work and contact links as the page", () => {
@@ -65,7 +65,7 @@ test("the current Yahoo role and both Scout listings come before previous jobs",
   );
   assert.match(work, /I teach .*AI .*software/);
   assert.match(work, /helped .*Yahoo Weather .*from scratch/);
-  assert.match(work, /Pella.*I led full-stack development/);
+  assert.match(work, /Pella\*\*\. I briefly led full-stack development on \[PellaPro\]/);
   assert.ok(work.includes("Amazon Shipping Engine"));
   assert.ok(work.indexOf("Yahoo") < work.indexOf("Pella"));
   assert.ok(llmsIndex(profile).includes("Yahoo Scout"));
@@ -74,38 +74,20 @@ test("the current Yahoo role and both Scout listings come before previous jobs",
   );
 });
 
-test("both Markdown pages and llms.txt link to the Pasture website", () => {
-  for (const text of [markdown(profile), workflowMarkdown(profile), llmsIndex(profile)]) {
-    assert.ok(text.includes("[Pasture LLC](https://carewithpasture.com/)"));
-    assert.doesNotMatch(text, /prototype|business owners/i);
+test("the profile and agent index send AI inquiries directly to Pasture", () => {
+  for (const text of [markdown(profile), llmsIndex(profile)]) {
+    assert.ok(text.includes("[Visit Pasture LLC](https://carewithpasture.com/)"));
+    assert.equal(text.split("https://carewithpasture.com/").length, 2);
+    assert.doesNotMatch(text, /\/workflows|20-minute quote|How I look for bottlenecks/i);
   }
 });
 
 test("Andrew invites local businesses to make time for customers", () => {
   for (const text of [markdown(profile), llmsIndex(profile)]) {
+    assert.ok(text.includes("Ankeny, Iowa"));
     assert.ok(text.includes("Des Moines"));
     assert.ok(text.includes("businesses"));
     assert.ok(text.includes(profile.question));
     assert.ok(text.includes("use AI to cut busywork and offer new services"));
   }
-});
-
-test("the agent index describes local workflow problems and links both formats", () => {
-  const index = llmsIndex(profile);
-  assert.match(index, /Ankeny, Iowa/);
-  assert.match(index, /[Dd]es Moines/);
-  assert.match(index, /bottleneck/);
-  assert.match(index, /quote/);
-  assert.ok(index.includes("(https://andrewfulton.dev/workflows.md)"));
-  assert.ok(index.includes("(https://andrewfulton.dev/workflows)"));
-});
-
-test("the workflow example gives a reader a test to try and a way to follow up", () => {
-  const guide = workflowMarkdown(profile);
-  assert.match(guide, /^# Where could AI help your business\?/);
-  assert.match(guide, /20-minute quote/);
-  assert.match(guide, /estimator/);
-  assert.ok(guide.includes(profile.email));
-  assert.ok(guide.includes(profile.site));
-  assert.doesNotMatch(guide, /<html|<script/i);
 });

@@ -7,7 +7,6 @@
   --accent: #783d1a;
   --on-accent: #fff8e9;
   --rule: #cab79e;
-  --horizon: url("/rise-day.svg");
   --serif: "Newsreader Variable", Georgia, serif;
   --sans: "Manrope Variable", system-ui, sans-serif;
 }
@@ -21,7 +20,6 @@
     --accent: #e5ad79;
     --on-accent: #141d1b;
     --rule: #6d573f;
-    --horizon: url("/rise-night.svg");
   }
   .field-card {
     outline: 1px solid #7d664c;
@@ -80,8 +78,7 @@ header {
   gap: clamp(0.62rem, 3vw, 1.25rem);
   flex-wrap: wrap;
 }
-header div,
-.guide h1 {
+header div {
   flex: 1 1 9rem;
 }
 .field-card {
@@ -124,14 +121,6 @@ header p {
   height: auto;
   margin-top: 0.45rem;
 }
-.fields {
-  width: clamp(3.8rem, 20vw, 8.5rem);
-  max-width: 100%;
-  height: auto;
-  flex-shrink: 0;
-  color: #141d1b;
-  background: var(--horizon) center / contain no-repeat;
-}
 a {
   color: var(--accent);
   font-weight: 630;
@@ -159,9 +148,8 @@ address {
   margin-block: 0.48rem 1rem;
 }
 address a,
-nav a,
 footer a,
-.guide-link {
+.business-link {
   display: inline-flex;
   align-items: center;
   gap: 0.5rem;
@@ -182,7 +170,7 @@ footer a,
   color: var(--ink);
   margin-top: 0.82rem;
 }
-.guide-link {
+.business-link {
   margin-top: 0.28rem;
   font-size: 0.97rem;
 }
@@ -201,19 +189,6 @@ section {
   .field-card div {
     padding-inline: 5%;
   }
-}
-.guide nav {
-  font-size: 0.95rem;
-  margin-bottom: 0.8rem;
-}
-.guide header {
-  border-block-end: 1px solid var(--rule);
-  padding-bottom: 1.5rem;
-  margin-bottom: 1.5rem;
-}
-.guide h1,
-.guide h2 {
-  text-wrap: balance;
 }
 footer {
   border-top: 1px solid var(--rule);
@@ -257,9 +232,6 @@ footer a:last-child {
     gap: 0.7rem;
     font-size: 0.85rem;
   }
-  .guide h1 {
-    font-size: 2rem;
-  }
 }
 @media (max-width: 22rem) {
   body {
@@ -285,17 +257,6 @@ footer a:last-child {
   }
   .panorama #Birds > :last-child {
     animation-delay: 0.53s;
-  }
-  .fields path {
-    transform-box: fill-box;
-    transform-origin: 50% 60%;
-    animation: glide 3.6s ease-in-out both;
-  }
-  .fields path:nth-child(2) {
-    animation-delay: 0.27s;
-  }
-  .fields path:last-child {
-    animation-delay: 0.48s;
   }
   @keyframes glide {
     0% {

@@ -42,8 +42,8 @@ async function compose(browser: Browser, device: "Phone" | "Desktop") {
       if (!phone) return document.documentElement.scrollHeight;
       const bridge = document.querySelector(".crossing");
       if (bridge) return Math.ceil(bridge.getBoundingClientRect().bottom);
-      const link = document.querySelector(".guide-link");
-      if (!link) throw new Error("The example workflow link is missing.");
+      const link = document.querySelector(".business-link");
+      if (!link) throw new Error("The Pasture link is missing.");
       return Math.ceil(link.getBoundingClientRect().bottom + 14);
     }, phone);
     const file = `${assets}/${id}-${name}.png`;

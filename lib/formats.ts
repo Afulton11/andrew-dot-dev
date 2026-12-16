@@ -1,8 +1,7 @@
-import { workflows } from "./workflows.ts";
 import { contactPath, fullName, markdownPath, type Profile } from "./profile.ts";
 
-function linkBusiness(text: string, { business, businessSite }: Profile) {
-  return text.replace(business, `[${business}](${businessSite})`);
+function businessLink({ businessLinkLabel, businessSite }: Profile) {
+  return `[${businessLinkLabel}](${businessSite})`;
 }
 
 export function markdown(person: Profile) {
@@ -18,11 +17,11 @@ ${person.role}
 
 ${person.introduction}
 
-${linkBusiness(person.focus, person)}
+${person.focus}
 
 ${person.invitation}
 
-[${workflows.label}](${new URL(workflows.path, person.site)})
+${businessLink(person)}
 
 ## Contact
 
@@ -40,14 +39,9 @@ ${work.join("\n")}
 export function llmsIndex(person: Profile) {
   return `# ${fullName(person)}
 
-> ${linkBusiness(person.description, person)}
+> ${person.description}
 
 ${person.invitation}
-
-## Help for businesses
-
-- [${workflows.heading}](${new URL(workflows.path, person.site)}): How to find the bottleneck in a slow quote.
-- [Workflow example in Markdown](${new URL(workflows.markdownPath, person.site)}): How to test a change on a few past jobs.
 
 ## Profile
 
@@ -56,35 +50,10 @@ ${person.invitation}
 
 ## Contact
 
+- ${businessLink(person)}
 - [${person.email}](mailto:${person.email})
 - [LinkedIn](${person.linkedin})
 - [GitHub](${person.github})
-`;
-}
-
-export function workflowMarkdown(person: Profile) {
-  const examples = workflows.scenarios.map(
-    ({ cause, action }) => `**${cause}** ${action}`,
-  );
-  return `# ${workflows.heading}
-
-${linkBusiness(workflows.introduction, person)}
-
-${workflows.firstStep}
-
-## ${workflows.example}
-
-${examples.join("\n\n")}
-
-## ${workflows.next}
-
-${workflows.trial}
-
-${workflows.invitation}
-
-- [${person.email}](mailto:${person.email})
-- [Save contact](${new URL(contactPath, person.site)})
-- [${fullName(person)}](${person.site})
 `;
 }
 

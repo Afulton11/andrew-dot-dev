@@ -58,6 +58,7 @@ test("the introduction and both contact options fit on a small phone", async ({
     page.getByRole("link", { name: /@/ }),
     page.getByRole("link", { name: "Save contact" }),
     page.getByText(/every customer/),
+    page.getByRole("link", { name: "Visit Pasture LLC" }),
   ]) {
     await expect(item).toBeInViewport({ ratio: 1, timeout: 1500 });
   }
@@ -65,15 +66,13 @@ test("the introduction and both contact options fit on a small phone", async ({
 
 test("enlarged text can wrap without sideways scrolling", async ({ page }) => {
   await page.setViewportSize({ width: 320, height: 640 });
-  for (const path of ["/", "/workflows"]) {
-    await page.goto(path);
-    for (const size of [125, 200, 300, 400]) {
-      await page.addStyleTag({ content: `html { font-size: ${size}% }` });
-      expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBe(320);
-      const headerOverflow = await page
-        .locator("header")
-        .evaluate((el) => el.scrollWidth - el.clientWidth);
-      expect(headerOverflow).toBeLessThanOrEqual(0);
-    }
+  await page.goto("/");
+  for (const size of [125, 200, 300, 400]) {
+    await page.addStyleTag({ content: `html { font-size: ${size}% }` });
+    expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBe(320);
+    const headerOverflow = await page
+      .locator("header")
+      .evaluate((el) => el.scrollWidth - el.clientWidth);
+    expect(headerOverflow).toBeLessThanOrEqual(0);
   }
 });

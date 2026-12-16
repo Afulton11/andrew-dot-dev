@@ -1,13 +1,9 @@
-import { AxeBuilder } from "@axe-core/playwright";
 import { expect, test } from "@playwright/test";
 import { profile } from "../lib/profile";
 
 const home = "https://andrewfulton.dev/";
-const workflows = `${home}workflows`;
 
-test("the public sitemap lists only the two canonical HTML pages", async ({
-  request,
-}) => {
+test("the sitemap lists only the canonical profile", async ({ request }) => {
   const robots = await request.get("/robots.txt");
   expect(robots.ok()).toBeTruthy();
   const rules = await robots.text();
@@ -18,96 +14,82 @@ test("the public sitemap lists only the two canonical HTML pages", async ({
   expect(sitemap.ok()).toBeTruthy();
   expect((await sitemap.text()).match(/<loc>.+?<\/loc>/g)).toEqual([
     `<loc>${home}</loc>`,
-    `<loc>${workflows}</loc>`,
   ]);
 });
 
-test("each HTML page and its Markdown expose the same identity and location", async ({
-  browser,
-  request,
-}) => {
-  const page = await browser.newPage({ javaScriptEnabled: false });
-  for (const [path, alternate, canonical] of [
-    ["/", "/index.md", home],
-    ["/workflows", "/workflows.md", workflows],
-  ]) {
-    const response = await page.goto(path);
-    expect(response?.status()).toBe(200);
-    const preferred = await page.locator('link[rel="canonical"]').getAttribute("href");
+test("the retired page and its Markdown are absent", async ({ request }) => {
+  for (const path of ["/workflows", "/workflows.md"]) {
+    const response = await request.get(path, { maxRedirects: 0 });
+    expect.soft(response.status(), path).toBe(404);
+  }
+});
+
+test.describe("without JavaScript", () => {
+  test.use({ javaScriptEnabled: false });
+
+  test("the AI invitation links directly to Pasture LLC", async ({ page }) => {
+    await page.goto("/");
+    const business = page.getByRole("link", { name: "Visit Pasture LLC", exact: true });
+    await expect(business).toBeVisible();
+    await expect(business).toHaveAttribute("href", "https://carewithpasture.com/");
+    await expect(page.locator(`a[href="${profile.businessSite}"]`)).toHaveCount(1);
+    await expect(page.locator('a[href*="/workflows"]')).toHaveCount(0);
+    await expect(page.getByText(/How I look for bottlenecks/)).toHaveCount(0);
+  });
+
+  test("the profile identifies Andrew, his current job and Pasture’s service area", async ({
+    page,
+  }) => {
+    await page.goto("/");
+    await expect(page).toHaveTitle(/Andrew Fulton/);
+    const canonical = await page.locator('link[rel="canonical"]').getAttribute("href");
     const social = await page.locator('meta[property="og:url"]').getAttribute("content");
-    expect(new URL(preferred ?? "").href).toBe(canonical);
-    expect(new URL(social ?? "").href).toBe(canonical);
-    await expect(page.locator('link[type="text/markdown"]')).toHaveAttribute(
-      "href",
-      new URL(alternate, home).href,
-    );
+    expect(new URL(canonical ?? "").href).toBe(home);
+    expect(new URL(social ?? "").href).toBe(home);
     await expect(page.locator('meta[name="description"]')).toHaveAttribute(
       "content",
       /Des Moines/,
     );
-    await expect(page).toHaveTitle(/Andrew Fulton/);
     await expect(page.locator("main")).toContainText("Ankeny, Iowa");
-    const business = page.getByRole("link", { name: "Pasture LLC", exact: true });
-    await expect(business).toBeVisible();
-    await expect(business).toHaveAttribute("href", profile.businessSite);
     const schema = JSON.parse(
       await page.locator('script[type="application/ld+json"]').innerText(),
     );
-    expect(schema.url).toBe(canonical);
-    const company = path === "/" ? schema.mainEntity.affiliation : schema.provider;
-    expect(company).toMatchObject({
-      "@type": "Organization",
-      name: "Pasture LLC",
-      url: profile.businessSite,
+    expect(schema).toMatchObject({
+      "@type": "ProfilePage",
+      url: home,
+      mainEntity: {
+        "@type": "Person",
+        name: "Andrew Fulton",
+        worksFor: { name: "Yahoo" },
+        jobTitle: "Senior full-stack software engineer",
+        hasOccupation: { name: "Applied AI Engineer" },
+        sameAs: [profile.linkedin, profile.github],
+        affiliation: {
+          "@type": "Organization",
+          name: "Pasture LLC",
+          url: profile.businessSite,
+          areaServed: expect.stringContaining("Des Moines"),
+        },
+      },
     });
-    if (path === "/") {
-      expect(schema["@type"]).toBe("ProfilePage");
-      expect(schema.mainEntity.name).toBe("Andrew Fulton");
-      expect(schema.mainEntity.worksFor.name).toBe("Yahoo");
-      expect(schema.mainEntity.jobTitle).toBe("Senior full-stack software engineer");
-      expect(schema.mainEntity.hasOccupation.name).toBe("Applied AI Engineer");
-      expect(schema.mainEntity.sameAs).toEqual([profile.linkedin, profile.github]);
-    } else {
-      expect(schema["@type"]).toBe("Service");
-      expect(schema.areaServed).toContain("Des Moines");
-    }
-    const md = await request.get(alternate);
-    expect(md.headers().link).toContain(`<${canonical}>; rel="canonical"`);
+  });
+
+  test("the Markdown version matches the visible profile and links", async ({
+    page,
+    request,
+  }) => {
+    await page.goto("/");
+    const md = await request.get("/index.md");
+    expect(md.headers().link).toContain(`<${home}>; rel="canonical"`);
     expect(md.headers()["content-type"]).toContain("text/markdown");
     const text = await md.text();
-    expect(text).toContain(`[Pasture LLC](${profile.businessSite})`);
-    for (const match of ["Ankeny, Iowa", "Des Moines", "Pasture LLC", profile.email]) {
-      expect(text).toContain(match);
-    }
+    expect(text).toContain(`[Visit Pasture LLC](${profile.businessSite})`);
+    const plainText = text.replace(/\[([^\]]+)\]\([^)]+\)/g, "$1").replaceAll("**", "");
     for (const paragraph of await page.locator("main p").allTextContents()) {
-      expect(text.replace(/\[([^\]]+)\]\([^)]+\)/g, "$1").replaceAll("**", "")).toContain(
-        paragraph,
-      );
+      expect(plainText).toContain(paragraph);
     }
     await page.getByRole("link", { name: "Markdown", exact: true }).click();
-    await expect(page).toHaveURL(alternate);
+    await expect(page).toHaveURL("/index.md");
     expect((await page.locator("body").innerText()).trim()).toBe(text.trim());
-  }
-  await page.close();
-});
-
-test("a local owner can explore a specific workflow, reach Andrew and return", async ({
-  page,
-}) => {
-  await page.goto("/");
-  await page.locator('a[href="/workflows"]').click({ timeout: 2000 });
-  await expect(page.getByRole("heading", { level: 1 })).toContainText("AI");
-  await expect(page.locator("main")).toContainText("quote");
-  await expect(page.getByRole("link", { name: profile.email })).toHaveAttribute(
-    "href",
-    `mailto:${profile.email}`,
-  );
-  await expect(page.getByRole("link", { name: "Markdown" })).toHaveAttribute(
-    "href",
-    "/workflows.md",
-  );
-  const results = await new AxeBuilder({ page }).analyze();
-  expect(results.violations).toEqual([]);
-  await page.getByRole("link", { name: "Andrew Fulton", exact: true }).click();
-  await expect(page.getByRole("heading", { level: 1 })).toHaveText("Andrew Fulton");
+  });
 });

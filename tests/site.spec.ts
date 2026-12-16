@@ -14,12 +14,12 @@ test("a visitor can recognize Andrew and reach him immediately", async ({ page }
   await expect(page.getByRole("heading", { name: "Experience" })).toBeVisible();
   await expect(page.getByText(/I teach .*AI .*software/)).toBeVisible();
   await expect(page.getByText(/Yahoo Weather/)).toBeVisible();
-  await expect(page.getByText(/I led full-stack development/)).toBeVisible();
+  await expect(page.getByText(/I briefly led full-stack development/)).toBeVisible();
   await expect(page.getByText("Amazon Shipping Engine")).toBeVisible();
   const links = [
     [profile.email, `mailto:${profile.email}`],
     ["Save contact", contactPath],
-    ["Pasture LLC", profile.businessSite],
+    ["Visit Pasture LLC", profile.businessSite],
     ["App Store", "https://apps.apple.com/us/app/yahoo-scout-ask-ai-search/id361071600"],
     [
       "Google Play",
