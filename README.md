@@ -2,7 +2,7 @@
 
 [andrewfulton.dev](https://andrewfulton.dev/) is the destination on Andrew’s [Pasture LLC](https://carewithpasture.com/) business cards. A visitor can recognize Andrew, find out what he does and save his contact details without signing in. The second page walks through a business problem with an example a reader can try.
 
-[Phone](design/previews/mobile.png) · [Night](design/previews/night.png) · [Desktop](design/previews/desktop.png) · [Workflow example](design/previews/workflows.png) · [Copper card](design/cards/copper/studio.jpg) · [Six layouts](design/previews/options.jpg)
+[Field card on a phone](design/previews/mobile.png) · [Night](design/previews/night.png) · [Desktop](design/previews/desktop.png) · [Workflow example](design/previews/workflows.png) · [Copper business card](design/cards/copper/studio.jpg) · [Six layouts](design/previews/options.jpg)
 
 ## Run locally
 
@@ -22,7 +22,7 @@ npm run check
 
 ## Compare designs
 
-First light is the working Copper layout. The [review gallery](design/studies/README.md) lets you compare six working designs on a phone or desktop. It uses the same profile, workflow example and contact download as the site. The comparison tools stay outside the public build.
+The site uses 02 Field card. It keeps the original single column and adds a wide Iowa sunrise in the colors of the Copper business card. The [review gallery](design/studies/README.md) lets you compare all six layouts on a phone or desktop with the same profile, workflow example and contact download. The comparison tools stay outside the public build.
 
 ## Find the source
 

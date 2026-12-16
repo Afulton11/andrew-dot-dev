@@ -26,7 +26,7 @@ Use Andrew’s latest public instructions for attribution. Use first-party sourc
 
 ## Review a new layout
 
-Use the [local gallery](../design/studies/README.md) for alternatives. Compare how quickly a visitor can recognize Andrew, save the contact and find the example. Check keyboard switching in both panes, oversized text at 320px and 944px, and the light and dark thumbnails. A design under consideration belongs in the gallery. Ship one layout on the actual website.
+Use [02 Field card](../design/previews/mobile.png) as the baseline in the [local gallery](../design/studies/README.md). Compare how quickly a visitor can recognize Andrew, save the contact and find the example. Check keyboard switching in both panes, oversized text at 320px and 944px, and the light and dark thumbnails. Keep alternatives in the gallery. Ship one layout on the website.
 
 ## Rebuild the artwork
 
@@ -34,7 +34,8 @@ Run the commands below from the repository root as needed. The website build use
 
 - Run `npm run previews` against a production build on port 3000 to capture the profile, workflow and social image. For a different port, append `-- http://127.0.0.1:PORT/`. Refresh the browser reference layers in FigCraft at native size. Use `npm run studies` and `npm run studies:boards` for gallery and EffectCraft exports.
 - Use FigCraft CLI 0.20 or newer. From the repository root, run `mkdir -p out` and `figcraft-cli run design/figcraft.json --in design/Andrew-Fulton.figcraft --out out/check.figcraft --strict`. This loads [the typefaces](../design/fonts/README.md) for this session and exports the system board. Verify zero missing families and check the italic and bold samples.
-- Edit the [day and night engravings](../design/artwork/copper/) in VectorCraft. Export with `vectorcraft-cli --safe-mode convert design/artwork/copper/rise-day.vectorcraft public/rise-day.svg --decimals 2` and repeat for `rise-night`. Keep the three swallows in [FirstLight](../app/first-light.tsx) so reduced motion can stop them independently of the static scene.
+- For the profile, edit [the Iowa fields](../design/artwork/copper/iowa-fields.vectorcraft) in VectorCraft. Run `vectorcraft-cli --safe-mode convert design/artwork/copper/iowa-fields.vectorcraft public/iowa-fields.svg --decimals 2`. Preserve the group and object IDs in [the SVG](../public/iowa-fields.svg), including `Swallow1`, `Swallow2` and `Swallow3`. The [Field card header](../app/field-card.tsx) uses them to move the birds while the sun and fields stay still.
+- For the workflow page, export the smaller engraving with `vectorcraft-cli --safe-mode convert design/artwork/copper/rise-day.vectorcraft public/rise-day.svg --decimals 2` and repeat for `rise-night`. Keep its three swallows in [First light](../app/first-light.tsx). Check both pages with reduced motion enabled.
 - Run `npm run proof` with uv to regenerate the [Copper proof](../output/pdf/pasture-card.pdf) directly from the two outlined SVGs. Inspect the 600 ppi faces before and after trimming. Scan the QR, then compare the downloaded contact with the visible email. For foil, see the [finishing notes](../design/cards/copper/README.md).
 - The historical landscape cards use `npm run cards` and the [Blender instructions](../design/cards/studio/README.md). Their motion study uses `npm run motion` with AniCraft and EffectCraft on PATH. Neither command changes Copper’s proof or the website share image.
 
