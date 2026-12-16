@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="86" height="70" viewBox="0 0 86 70">
+  <title>initials.svg</title>
+  <g id="Layer_1" data-name="Layer 1">
+    <path d="M0 70 L30 0 L42 0 L12 70 Z M21 61 L25 51 L53 51 L53 61 Z" fill="#111111"/>
+    <polygon points="44,0 86,0 86,11 56,11 56,29 80,29 76,40 56,40 56,70 44,70" fill="#111111"/>
+  </g>
+</svg>

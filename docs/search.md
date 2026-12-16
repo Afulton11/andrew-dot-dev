@@ -9,6 +9,8 @@ A Des Moines owner may be asking why estimates take so long, without knowing And
 - Link the [Markdown alternative and agent index](https://llmstxt.org/#proposal). Serve a [canonical Link header](https://developers.google.com/search/docs/crawling-indexing/consolidate-duplicate-urls) on each Markdown response. These files help readers and agents that request them. [Google’s AI search guidance](https://developers.google.com/search/docs/fundamentals/ai-optimization-guide) says Google ignores `llms.txt` for ranking. There is no special AI markup that guarantees a citation.
 - Keep the public pages accessible to crawlers through the wildcard rule in [robots.txt](../app/robots.ts). Check for hosting or firewall blocks separately. [OAI-SearchBot handles ChatGPT search](https://developers.openai.com/api/docs/bots), separately from model training controls. Avoid changing a training policy as a side effect of a search request.
 
+Pasture LLC links to [carewithpasture.com](https://carewithpasture.com/) in the profile, example, Markdown, agent index and organization record. Keep the canonical profile, service example and vCard on Andrew’s domain. Before release, open the business link and read the destination. A successful HTTP status alone cannot tell you whether it describes the current business.
+
 ## Check a release
 
 1. Run `npm run check`. The [discovery tests](../tests/discovery.spec.ts) follow the internal links and compare both formats, canonicals, structured data, the sitemap and crawler rules. Check `/llms.txt` separately for meaning. An owner should be able to identify the area, recognize a problem and find Andrew’s business email.

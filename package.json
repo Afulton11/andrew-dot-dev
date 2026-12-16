@@ -23,7 +23,9 @@
     "cards": "node design/cards/render.mts",
     "motion": "node design/cards/render.mts --motion",
     "proof": "uv run design/cards/proof.py",
-    "previews": "node design/capture.mts"
+    "previews": "node design/capture.mts",
+    "studies": "node design/studies/gallery.mts",
+    "studies:boards": "node design/studies/compose.mts"
   },
   "dependencies": {
     "@fontsource-variable/manrope": "5.3.2",

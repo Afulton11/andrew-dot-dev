@@ -1,41 +1,41 @@
 # Andrew Fulton and Pasture LLC
 
-Someone who has just met Andrew should recognize him, remember the conversation and know how to reach him. The [profile](../design/previews/mobile.png) and [card](../design/cards/pasture.jpg) share the same Iowa horizon and the same question.
+A visitor who has just met Andrew should recognize his face, remember the conversation and have his email within reach. [First light](../design/previews/mobile.png) borrows the cream paper, dark ink and copper details of the [Copper card](../design/cards/copper/studio.jpg). A small engraving of Iowa fields leaves room for Andrew’s own words.
 
 > What would you do for every customer if you had the time?
 
 ## Voice
 
-Write as Andrew. Start with a job someone did recently. Ask where they waited, repeated a step or had to fix a mistake. Give one concrete way to test whether a simpler process, software or AI would help. Make it easy to answer with a sentence.
+Write in the first person on the personal site. Andrew is a husband and dad in Ankeny, Iowa. “Applied AI Engineer” is the work he offers through [Pasture LLC](https://carewithpasture.com/). His role at Yahoo belongs in Experience.
 
-“Applied AI Engineer” describes Andrew’s work to a business owner. Keep his specific job title with Yahoo. Pasture LLC is his business. Show curiosity about what owners face, including work they rarely have time to do. Never turn an example into a client story or an interest into a product announcement.
+Start with a job someone did recently. Ask where they waited, repeated a step or had to fix a mistake. Show how to test a simpler process, software or AI against the same job. Let readers know when an example is hypothetical. Check all claims about work, clients and results with [the change process](changes.md).
 
-[Copyfolio’s profiles](https://blog.copyfol.io/personal-brand-examples) informed the use of a recognizable face and a consistent voice across formats. The question and the field illustration do more here than a list of services.
+[Copyfolio’s examples](https://blog.copyfol.io/personal-brand-examples) informed the choice to carry a recognizable face and a single voice across the site. Leave the business site room to explain the company’s services in its own voice.
 
-## Screen
+## Copper on screen
 
-Use [the stylesheet](../app/globals.css) for the implemented values. The [FigCraft source](../design/Andrew-Fulton.figcraft) contains editable components, two color modes, text styles, the card layouts and a separate page of browser captures. The [system preview](../design/previews/system.png) shows the key decisions together.
+The [stylesheet](../app/globals.css) defines the website. The [FigCraft file](../design/Andrew-Fulton.figcraft) pairs a [system board](../design/previews/system.png) with phone layouts in both appearances, outlined card faces and browser captures. The name, role, question, contact labels, portrait and illustrations are editable on each phone frame. The prose and controls underneath are browser references. Edit the actual content in [the profile](../lib/profile.ts) and [workflow example](../lib/workflows.ts).
 
 | Purpose | CSS token | Day | Night |
 | --- | --- | --- | --- |
-| Reading surface | `--paper` | #FAFAF6 | #111D19 |
-| Headings and names | `--ink` | #162F28 | #F1F5EC |
-| Body | `--text` | #374940 | #D1DBD4 |
-| Secondary links | `--subtle` | #50645C | #ADC1B7 |
-| Actions and focus | `--accent` | #116248 | #95DBB6 |
-| Dividers | `--rule` | #D9E1D9 | #33483D |
-| Sky behind the title | `--sky` | #F6F3E6 | #1C302C |
+| Reading surface | `--paper` | #F8F3E7 | #141D1B |
+| Headings and name | `--ink` | #141D1B | #FCF1D5 |
+| Body | `--text` | #2E3733 | #E5DFCE |
+| Secondary links | `--subtle` | #5B5E54 | #C1BBAC |
+| Actions and focus | `--accent` | #783D1A | #E5AD79 |
+| Text on filled buttons | `--on-accent` | #FFF8E9 | #141D1B |
+| Dividers and portrait rim | `--rule` | #CAB79E | #6D573F |
 
-- Keep a single reading column up to 35rem with 1.25rem side margins on phones. Preserve the small portrait, name and role above the ridge. Leave the email readable and “Save contact” visible on a 320 × 568 screen at normal text size.
-- Use Newsreader for the name and headings, Geist for the text and actions. The base text is 1.04rem on a 1.6 line height. The name ranges from 1.65rem to 2.65rem. Allow wrapping when a reader enlarges the text. [Steve Jobs’ account of studying type](https://news.stanford.edu/stories/2005/06/youve-got-find-love-jobs-says) informed the attention to spacing on both paper and screen.
-- Keep inline links underlined, action labels visible, keyboard focus clear and standalone controls at least 44px tall. The email works without an app account. This applies [Don Norman’s work on signifiers](https://jnd.org/signifiers-not-affordances/) and [Nielsen’s recognition principle](https://www.nngroup.com/articles/ten-usability-heuristics/).
-- Use translucency for the portrait rim and Save contact surface over known backgrounds. Keep body text on solid paper. Even the secondary link on paper exceeds 6 to 1 contrast in both themes. Recheck composites and focus states against [WCAG contrast guidance](https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum.html) after palette changes. See [Figma on glass](https://www.figma.com/resource-library/glassmorphism/) and [NN/g on legibility](https://www.nngroup.com/articles/glassmorphism/).
-- Respect system appearance and reduced motion. The only moving control shifts one pixel on hover or press over 140ms. Keep the [animated card](../design/motion/pasture.mp4) off the site. [Figma’s trend survey](https://www.figma.com/resource-library/web-design-trends/) informed the theme variations. [Dieter Rams’ principles](https://www.vitsoe.com/us/about/good-design) informed the decision to leave the reading surface alone.
+- Keep one column up to 36rem wide with 1.25rem phone margins. At 320 × 568 and normal text size, keep the name, role, email, Save contact and the question on screen. Allow them to stack at larger sizes.
+- Set the name and headings in Newsreader at weight 440. Use Manrope at 485 for body text, 1.04rem with 1.58 line spacing. Below 22rem, use 1rem with 1.5 line spacing. Check the actual lines and punctuation at phone size. [Steve Jobs on typography](https://news.stanford.edu/stories/2005/06/youve-got-find-love-jobs-says) informed this check.
+- Underline links in prose. Give contact actions visible labels, high contrast, keyboard focus and at least 44px of height. Save contact downloads the vCard without a sign-in. See [Don Norman on signifiers](https://jnd.org/signifiers-not-affordances/) and [Nielsen’s recognition principle](https://www.nngroup.com/articles/ten-usability-heuristics/).
+- Keep the reading surface and primary action opaque. Reserve translucent details for decorative edges or the comparison viewer. Recheck [text contrast](https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum.html) on the rendered surface in each appearance. [Figma’s glass examples](https://www.figma.com/resource-library/glassmorphism/) and [NN/g’s legibility guidance](https://www.nngroup.com/articles/glassmorphism/) informed that limit.
+- Follow system appearance. Only the three swallows move in the engraving. They glide once, settle by 4.08 seconds and stay still with reduced motion. Keep the sun and fields fixed. The [trend survey](https://www.figma.com/resource-library/web-design-trends/) informed the range of [six studies](../design/studies/README.md). [Dieter Rams’ design principles](https://www.vitsoe.com/us/about/good-design) informed the restraint of the default.
 
-## Cards
+## Business card
 
-Use the [question back](../design/cards/back.png) after talking with an owner. Use the [contact-only back](../design/cards/simple.png) for a general introduction. Both pair with [one front](../design/cards/front.png). Keep the address in text even when the QR works.
+Use Copper 07. The [front](../design/cards/copper/front.svg) names Andrew, his role and Pasture LLC. The [back](../design/cards/copper/back.svg) prints the website and email next to a QR code for `https://andrewfulton.dev/`. Preserve its [four-module quiet zone](https://www.qrcode.com/en/howto/code.html) and the printed URL.
 
-The QR goes straight to `https://andrewfulton.dev/`. Leave its [four-module quiet zone](https://www.qrcode.com/en/howto/code.html) clear. Both faces are 2100 × 1200 pixels at trim, 600 pixels per inch on a [US 3½ × 2 inch card](https://www.moo.com/us/business-cards/standard-size). The [two-page RGB proof](../output/pdf/pasture-card.pdf) includes ⅛ inch of bleed on each edge and uses the question back.
+The [two-page RGB proof](../output/pdf/pasture-card.pdf) includes ⅛ inch of bleed per edge for a [3½ × 2 inch card](https://www.moo.com/us/business-cards/standard-size). The [studio view](../design/cards/copper/studio.jpg) simulates foil. Follow the [finishing notes](../design/cards/copper/README.md) before ordering.
 
-[Henry Dreyfuss’s work on human dimensions](https://www.cooperhewitt.org/exhibitions/beautiful-users/) suggests the final test. Hold a proof printed at actual size. Can you read the email in room light and scan the code in one hand? Try another phone and check the printer’s stock, bleed and color requirements before ordering. A mockup simulates paper and lighting.
+[Henry Dreyfuss’s work on human dimensions](https://www.cooperhewitt.org/exhibitions/beautiful-users/) suggests a practical test. Hold a print at actual size in ordinary room light. Read the email, scan on two phones and save the contact. The older landscape cards and motion study remain in the repository for reference.

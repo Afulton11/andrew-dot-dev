@@ -1,8 +1,8 @@
 # Andrew Fulton
 
-[andrewfulton.dev](https://andrewfulton.dev/) is the destination on Andrew’s Pasture LLC business cards. A visitor can recognize Andrew, find out what he does and save his contact details without signing in. The second page walks through a business problem with an example a reader can try.
+[andrewfulton.dev](https://andrewfulton.dev/) is the destination on Andrew’s [Pasture LLC](https://carewithpasture.com/) business cards. A visitor can recognize Andrew, find out what he does and save his contact details without signing in. The second page walks through a business problem with an example a reader can try.
 
-[Phone](design/previews/mobile.png) · [Night](design/previews/night.png) · [Desktop](design/previews/desktop.png) · [Workflow example](design/previews/workflows.png) · [Cards](design/cards/pasture.jpg)
+[Phone](design/previews/mobile.png) · [Night](design/previews/night.png) · [Desktop](design/previews/desktop.png) · [Workflow example](design/previews/workflows.png) · [Copper card](design/cards/copper/studio.jpg) · [Six layouts](design/previews/options.jpg)
 
 ## Run locally
 
@@ -20,6 +20,10 @@ npx playwright install chromium webkit
 npm run check
 ```
 
+## Compare designs
+
+First light is the working Copper layout. The [review gallery](design/studies/README.md) lets you compare six working designs on a phone or desktop. It uses the same profile, workflow example and contact download as the site. The comparison tools stay outside the public build.
+
 ## Find the source
 
 | Public URL | Purpose | Source |
@@ -28,7 +32,7 @@ npm run check
 | `/workflows`, `/workflows.md` | Help for local business owners | [Workflow example](lib/workflows.ts) |
 | `/andrew-fulton.vcf`, `/llms.txt` | Contact card and agent index | [Text formats](lib/formats.ts) |
 | `/sitemap.xml`, `/robots.txt` | Canonical pages and crawler access | [Sitemap](app/sitemap.ts) and [robots](app/robots.ts) |
-| `/share.png` | Social preview | [Card renderer](design/cards/render.mts) |
+| `/share.png` | Social preview | [Browser capture](design/capture.mts) |
 
 ## Make a change
 

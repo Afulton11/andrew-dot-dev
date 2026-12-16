@@ -15,7 +15,7 @@ Use Andrew’s latest public instructions for attribution. Use first-party sourc
 | Add a page | Its reader’s task and a link from an existing page | Give it a distinct title, canonical, Markdown route and alternate link. Update the [sitemap](../app/sitemap.ts), [index](../lib/formats.ts) and tests. |
 | Retire content | Source record or route | Remove stale links, claims, schemas, screenshots and alternates together. Redirect moved URLs to a matching replacement. A genuinely deleted URL can return 404. Keep the printed root URL working. |
 | Change style | A named token or component in [FigCraft](../design/Andrew-Fulton.figcraft) and [CSS](../app/globals.css) | Record why the existing element falls short. Compare both themes and a small phone against the [brand guide](design.md). Carry the change through affected artwork. |
-| Change contact or print | [Profile](../lib/profile.ts) and [renderer](../design/cards/render.mts) | Check the visible email, mail link, vCard, both QR codes, share image and paper proof. Treat old cards as still in circulation. |
+| Change contact or print | [Profile](../lib/profile.ts) and [Copper artwork](../design/cards/copper/README.md) | Check the visible email, mail link, vCard, QR destination, share image and paper proof. Update outlined lettering by hand. Treat old cards as still in circulation. |
 | Update dependencies | Package manifests and lockfiles | Check published versions, release notes and peer support. Use a clean install, `npm outdated`, `npm audit` and the [tool checks](agent-tools.md). Keep compatible upstream pins where required. |
 
 ## Verify
@@ -24,15 +24,19 @@ Use Andrew’s latest public instructions for attribution. Use first-party sourc
 2. Start a production preview with `npm start`. Have an independent reviewer use the email link without sending, download the vCard and check [search discovery](search.md). Check phone and desktop, dark and light, keyboard focus, 200% text and reduced motion. Record the distinction between browser emulation and physical tests.
 3. Refresh affected previews and creative assets. Inspect the output and the diff including media metadata, generated files and commit history. A public branch is visible even before merge.
 
+## Review a new layout
+
+Use the [local gallery](../design/studies/README.md) for alternatives. Compare how quickly a visitor can recognize Andrew, save the contact and find the example. Check keyboard switching in both panes, oversized text at 320px and 944px, and the light and dark thumbnails. A design under consideration belongs in the gallery. Ship one layout on the actual website.
+
 ## Rebuild the artwork
 
 Run the commands below from the repository root as needed. The website build uses the checked-in exports. It needs none of the desktop design apps.
 
-- Run `npm run previews` against a locally started production build to refresh the browser images. Compare them with the Website page in FigCraft and update its image layers at their native dimensions.
-- Use FigCraft CLI 0.20 or newer. With Newsreader available, `figcraft-cli run design/figcraft.json --in design/Andrew-Fulton.figcraft` loads Geist from npm for this session, reports missing fonts and exports the system board. Check for zero missing families. Opening the native document directly also requires Geist. Its TTF files are in `node_modules/geist/dist/fonts/geist-sans/`.
-- Change the illustration in VectorCraft. Export each theme with `vectorcraft-cli --safe-mode convert design/artwork/morning.vectorcraft public/morning.svg --decimals 2` and repeat for `dusk`. Keep the morning flock in a group named `Birds`.
-- Run `npm run cards` to redraw the trim artwork and share image. With uv, `npm run proof` also writes the PDF. For the studio mockups and a digital QR check, use the [Blender instructions](../design/cards/studio/README.md).
-- Run `npm run motion` with `anicraft-cli` and `effectcraft-cli` on PATH. [AniCraft](../design/motion/birds.anicraft) supplies 72 transparent frames. [EffectCraft](../design/motion/compose.mts) combines them with the still artwork. Check the first, middle and last frames for doubled birds or text collisions.
+- Run `npm run previews` against a production build on port 3000 to capture the profile, workflow and social image. For a different port, append `-- http://127.0.0.1:PORT/`. Refresh the browser reference layers in FigCraft at native size. Use `npm run studies` and `npm run studies:boards` for gallery and EffectCraft exports.
+- Use FigCraft CLI 0.20 or newer. From the repository root, run `mkdir -p out` and `figcraft-cli run design/figcraft.json --in design/Andrew-Fulton.figcraft --out out/check.figcraft --strict`. This loads [the typefaces](../design/fonts/README.md) for this session and exports the system board. Verify zero missing families and check the italic and bold samples.
+- Edit the [day and night engravings](../design/artwork/copper/) in VectorCraft. Export with `vectorcraft-cli --safe-mode convert design/artwork/copper/rise-day.vectorcraft public/rise-day.svg --decimals 2` and repeat for `rise-night`. Keep the three swallows in [FirstLight](../app/first-light.tsx) so reduced motion can stop them independently of the static scene.
+- Run `npm run proof` with uv to regenerate the [Copper proof](../output/pdf/pasture-card.pdf) directly from the two outlined SVGs. Inspect the 600 ppi faces before and after trimming. Scan the QR, then compare the downloaded contact with the visible email. For foil, see the [finishing notes](../design/cards/copper/README.md).
+- The historical landscape cards use `npm run cards` and the [Blender instructions](../design/cards/studio/README.md). Their motion study uses `npm run motion` with AniCraft and EffectCraft on PATH. Neither command changes Copper’s proof or the website share image.
 
 ## Hand off and roll back
 

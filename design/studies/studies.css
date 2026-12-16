@@ -1,0 +1,713 @@
+/* These studies live outside Next's public directory. First light uses the site CSS. */
+@font-face {
+  font-family: "Manrope Variable";
+  src: url("Manrope.woff2");
+  font-weight: 200 800;
+}
+@font-face {
+  font-family: "Newsreader Variable";
+  src: url("Newsreader.woff2");
+  font-weight: 200 800;
+}
+@font-face {
+  font-family: "Newsreader Variable";
+  src: url("Italic.woff2");
+  font-style: italic;
+  font-weight: 200 800;
+}
+body:not(.v01) {
+  container: study / inline-size;
+  min-height: 100vh;
+}
+body:not(.v01) .profile .fields {
+  display: none;
+}
+
+/* 02. Field card */
+.v02 main {
+  width: min(35rem, 100% - 2.5rem);
+}
+.v02 .profile header {
+  background: #151e1b;
+  padding: clamp(1.2rem, 4.5vw, 1.8rem) 0 0;
+  border-radius: 1rem;
+  overflow: hidden;
+  box-shadow: 0 6px 24px -14px #21180fa6;
+  row-gap: 0;
+}
+.v02 .profile header img {
+  margin-left: 5%;
+  border-color: #bc905e;
+}
+.v02 .profile header div {
+  padding-right: 0.5rem;
+}
+.v02 .profile h1 {
+  font-size: clamp(1.75rem, 8vw, 2.78rem);
+  color: #fcf1d5;
+}
+.v02 header p {
+  color: #efb281;
+}
+.panorama {
+  display: block;
+  width: 100%;
+  height: auto;
+  margin-top: 0.45rem;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .panorama #Birds path {
+    animation: glide 3.5s ease-in-out both;
+    transform-box: fill-box;
+    transform-origin: center;
+  }
+  .panorama #Birds path:nth-child(2) {
+    animation-delay: 0.32s;
+  }
+  .panorama #Birds path:last-child {
+    animation-delay: 0.53s;
+  }
+}
+.v02 address {
+  margin-block: 0.48rem 1rem;
+  border: 0;
+  padding-block: 0.6rem;
+}
+.v02 .save {
+  border-radius: 2rem;
+}
+.v02 .invitation {
+  font: inherit;
+  letter-spacing: inherit;
+  margin-top: 0.82rem;
+  text-wrap: pretty;
+}
+.v02 section {
+  margin-top: 1rem;
+}
+@media (prefers-color-scheme: dark) {
+  .v02 {
+    --paper: #0f1715;
+  }
+  .v02 .profile header {
+    outline: 1px solid #7d664c;
+  }
+}
+
+/* 03. Letterpress */
+.v03 main {
+  width: min(31.5rem, 100% - 3rem);
+}
+.v03 .profile {
+  border-top: 4px double var(--accent);
+  margin-top: clamp(1.2rem, 5vh, 3.1rem);
+  padding-top: 1.6rem;
+}
+.v03 .profile header {
+  position: relative;
+  flex-direction: column;
+  gap: 1rem;
+  text-align: center;
+}
+.v03 .profile header div {
+  flex: auto;
+}
+.v03 header img {
+  border: 1px solid var(--accent);
+  width: 4.75rem;
+  filter: sepia(0.28);
+  padding: 0.18rem;
+}
+.v03 .profile header::before,
+.v03 .profile header::after {
+  content: "";
+  position: absolute;
+  height: 4.75rem;
+  width: 2.52rem;
+  background: var(--accent);
+  mask: url("wheat.svg") no-repeat center / contain;
+  top: 0.2rem;
+  right: calc(50% + 2rem);
+}
+.v03 .profile header::after {
+  left: calc(50% + 2rem);
+  transform: scaleX(-1);
+}
+.v03 h1 {
+  font-size: clamp(2.3rem, 10.5vw, 3.9rem);
+  letter-spacing: -0.048em;
+  font-weight: 410;
+}
+.v03 .guide h1 {
+  font-size: clamp(2rem, 6vw, 2.9rem);
+}
+.v03 header p,
+.v03 h2 {
+  font: 620 0.75rem/1.5 var(--sans);
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+  color: var(--accent);
+}
+.v03 address {
+  font-size: 0.9rem;
+  justify-content: center;
+  margin-block: 1.1rem 1.65rem;
+  padding-block: 0.5rem;
+  gap: 0 1.5rem;
+}
+.v03 address a {
+  min-height: 44px;
+}
+.v03 address svg {
+  display: none;
+}
+.v03 .save {
+  color: var(--accent);
+  width: auto;
+  background: none;
+  padding: 0;
+  text-decoration: underline;
+}
+.v03 .introduction,
+.v03 section p,
+.v03 .guide > p {
+  font: 420 1.29rem/1.48 var(--serif);
+}
+.v03 .introduction a,
+.v03 section p a,
+.v03 .guide > p a {
+  font-weight: 530;
+}
+.v03 .invitation {
+  font-style: italic;
+  margin: 1.2rem 0 0;
+  line-height: 1.3;
+  font-size: 1.6rem;
+  text-wrap: balance;
+}
+.v03 .guide-link {
+  font-family: var(--sans);
+}
+.v03 section {
+  padding-top: 1.25rem;
+  border-top: 1px solid var(--rule);
+}
+.v03 section p {
+  font-size: 1.17rem;
+}
+.v03 strong {
+  font-weight: 600;
+}
+.v03 footer {
+  border-top: 4px double var(--accent);
+}
+@media (max-width: 25rem) {
+  .v03 .profile {
+    margin-top: 1rem;
+    padding-top: 1rem;
+  }
+  .v03 .profile header {
+    gap: 0.7rem;
+  }
+  .v03 address {
+    margin-block: 0.7rem 1rem;
+    padding: 0;
+    gap: 0 1.25rem;
+  }
+  .v03 .introduction {
+    font-size: 1.15rem;
+  }
+  .v03 .invitation {
+    font-size: 1.4rem;
+    margin-top: 0.8rem;
+  }
+  .v03 .profile p + p {
+    margin-top: 0.6rem;
+  }
+}
+
+/* 04. Portrait */
+.v04 .profile {
+  width: min(62rem, 100% - 3rem);
+}
+.v04 .profile header {
+  position: relative;
+  background: #e2a26d;
+  gap: 1.1rem;
+  padding: 2rem 1.7rem 0;
+  flex-direction: column;
+  justify-content: center;
+  overflow: hidden;
+}
+.v04 .profile header::before {
+  content: "";
+  background: repeating-radial-gradient(closest-side, #834321 0 1px, transparent 1.5px 9px);
+  width: 27rem;
+  height: 27rem;
+  position: absolute;
+  top: -4.5rem;
+  mask: radial-gradient(closest-side, black 98%, transparent 98.6%);
+}
+.v04 .profile header img {
+  width: 14rem;
+  border-radius: 50% 50% 0 0;
+  border: 0;
+  padding: 0;
+  display: block;
+  filter: grayscale(1) sepia(0.29);
+  position: relative;
+}
+.v04 .profile header div {
+  width: 100%;
+  flex: auto;
+  padding-block: 1.3rem 1.7rem;
+  z-index: 1;
+  background: #e2a26d;
+  box-shadow:
+    0 -18px #e2a26d,
+    0 0 0 3rem #e2a26d;
+  clip-path: inset(-17px -4rem -4rem);
+}
+.v04 .profile h1 {
+  font-size: 5.15rem;
+  color: #171e19;
+  line-height: 0.86;
+  letter-spacing: -0.06em;
+  max-width: 6ch;
+}
+.v04 header p {
+  color: #2f211a;
+  font-size: 1.05rem;
+  margin-top: 0.75rem;
+}
+.v04 .profile address {
+  margin: 0;
+  border: 0;
+  display: grid;
+  gap: 0.5rem;
+  padding: 1.3rem;
+  justify-content: stretch;
+  background: #182522;
+}
+.v04 .profile address a {
+  color: #fcf1d5;
+  justify-content: center;
+}
+.v04 .profile .save {
+  background: #e7ad79;
+  color: #172321;
+}
+.v04 .profile address a:focus-visible {
+  outline-color: #edb884;
+}
+.v04 .introduction .invitation {
+  color: var(--accent);
+  margin-top: 1.33rem;
+  font-size: 1.95rem;
+}
+@container study (width >= 57em) {
+  .v04 .profile {
+    display: grid;
+    column-gap: clamp(2.2rem, 6vw, 5.6rem);
+    align-items: start;
+  }
+  .v04 .profile {
+    grid-template-columns: minmax(0, 22rem) minmax(0, 1fr);
+  }
+  .v04 .portrait {
+    position: sticky;
+    top: 1.5rem;
+  }
+  .v04 .profile section {
+    margin-top: 2.25rem;
+  }
+}
+@container study (width < 57em) {
+  .v04 .profile {
+    width: min(34rem, 100%);
+    padding-top: 0;
+  }
+  .v04 .profile :is(.introduction, section, footer) {
+    margin-inline: 1.35rem;
+  }
+  .v04 .profile header {
+    padding: 1.8rem 1.35rem 0;
+    flex-direction: row-reverse;
+    gap: 0.7rem;
+    justify-content: space-between;
+    align-items: flex-end;
+  }
+  .v04 .profile header img {
+    width: 38%;
+    max-width: 11rem;
+  }
+  .v04 .profile header::before {
+    width: 50.5%;
+    right: -2%;
+    top: 0.5rem;
+    height: auto;
+    aspect-ratio: 1/1;
+  }
+  .v04 .profile header div {
+    padding: 0.25rem 0 1rem;
+    background: transparent;
+    box-shadow: none;
+    clip-path: none;
+    flex: 1 1 46%;
+  }
+  .v04 .profile h1 {
+    font-size: clamp(2.6rem, 13vw, 4.8rem);
+  }
+  .v04 .profile header p {
+    font-size: 0.9rem;
+    margin-top: 0.45rem;
+  }
+  .v04 .profile address {
+    padding: 0.7rem 1.35rem 1.1rem;
+    display: flex;
+    justify-content: space-between;
+    gap: 0.35rem;
+  }
+  .v04 .profile .introduction {
+    margin-top: 1.4rem;
+  }
+  .v04 .introduction .invitation {
+    font-size: 1.57rem;
+  }
+}
+
+/* 05. Directory */
+.v05 {
+  --mono: ui-monospace, "SFMono-Regular", Consolas, monospace;
+}
+.v05 main {
+  width: min(40rem, 100% - 2.5rem);
+}
+.v05 h1 {
+  font: 800 clamp(2.4rem, 9vw, 4.3rem)/0.97 var(--sans);
+  letter-spacing: -0.075em;
+}
+.v05 .profile header {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: stretch;
+  gap: 1rem;
+}
+.v05 .profile header div {
+  display: flex;
+  flex-direction: column-reverse;
+  gap: 0.65rem;
+  justify-content: center;
+}
+.v05 .profile header img {
+  border-radius: 0;
+  width: clamp(4.6rem, 16vw, 6.8rem);
+  align-self: end;
+  padding: 0;
+  border: none;
+  order: 2;
+}
+.v05 header p,
+.v05 h2,
+.v05 .guide-link {
+  color: var(--accent);
+  font: 600 0.79rem/1.2 var(--mono);
+  text-transform: uppercase;
+  letter-spacing: 0.07em;
+}
+.v05 .profile::before {
+  content: "";
+  display: block;
+  width: 2.75rem;
+  height: 2.25rem;
+  background: var(--accent);
+  mask: url("initials.svg") center/contain no-repeat;
+  margin-bottom: 1.35rem;
+}
+.v05 address {
+  display: grid;
+  grid-template-columns: 100%;
+  gap: 0;
+  border-block: 2px solid var(--ink);
+  padding: 0;
+  margin-block: 1.6rem;
+}
+.v05 address a {
+  width: 100%;
+  min-height: 3.4rem;
+  justify-content: space-between;
+  flex-direction: row-reverse;
+  font: 660 1rem/1.35 var(--sans);
+  color: var(--ink);
+  padding-inline: 0.15rem;
+  text-decoration: none;
+}
+.v05 address a:hover,
+.v05 summary:hover {
+  color: var(--accent);
+  background: color-mix(in srgb, var(--accent) 8%, transparent);
+}
+.v05 .save {
+  border-top: 1px solid var(--rule);
+  border-radius: 0;
+  background: none;
+}
+.v05 address svg {
+  color: var(--accent);
+  width: 1.35rem;
+  height: 1.35rem;
+}
+.v05 .invitation {
+  font: 710 1.36rem/1.25 var(--sans);
+  letter-spacing: -0.04em;
+}
+.v05 details {
+  border-block-start: 1px solid var(--rule);
+}
+.v05 summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 1.1rem;
+  font-weight: 670;
+  cursor: pointer;
+  color: var(--ink);
+  padding-block: 0.75rem;
+}
+.v05 summary::-webkit-details-marker {
+  display: none;
+}
+.v05 summary::after {
+  content: "+";
+  color: var(--accent);
+  font: 400 1.5rem/1 var(--mono);
+}
+.v05 details[open] summary::after {
+  content: "−";
+}
+.v05 details p {
+  padding-bottom: 1rem;
+}
+.v05 .profile section {
+  margin-bottom: 0.2rem;
+}
+@media (max-width: 32rem) {
+  .v05 .profile::before {
+    width: 2.1rem;
+    height: 1.7rem;
+    margin-bottom: 1rem;
+  }
+  .v05 .profile h1 {
+    max-width: 7ch;
+    font-size: clamp(2.75rem, 13vw, 4.5rem);
+  }
+  .v05 .profile header {
+    grid-template-columns: minmax(0, 1fr) 28%;
+  }
+  .v05 .profile header img {
+    width: 100%;
+  }
+  .v05 header p {
+    font-size: 0.72rem;
+  }
+  .v05 address {
+    margin-block: 1.25rem;
+  }
+}
+
+/* 06. Crossing */
+.v06 .profile {
+  width: min(48rem, 100% - 2.6rem);
+}
+.v06 .profile header {
+  justify-content: space-between;
+  border-top: 1px solid var(--rule);
+  padding-top: 1.4rem;
+}
+.v06 .profile header div {
+  display: flex;
+  flex-direction: column-reverse;
+  gap: 0.6rem;
+  flex: 1 1 12rem;
+}
+.v06 .profile header img {
+  order: 2;
+  width: 5rem;
+}
+.v06 .profile header p {
+  font: 640 0.78rem/1.25 var(--sans);
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+.v06 .profile h1 {
+  font-size: clamp(2.5rem, 8.5vw, 5.8rem);
+  font-weight: 380;
+  letter-spacing: -0.065em;
+  line-height: 1;
+}
+.v06 .profile address {
+  margin-top: 0.75rem;
+  border: 0;
+  font-size: 1.03rem;
+  padding: 0;
+}
+.v06 .profile .save {
+  background: none;
+  border: 1px solid var(--accent);
+  color: var(--accent);
+  border-radius: 0;
+}
+.v06 .introduction {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.8rem 2rem;
+  padding-block: 1.5rem;
+  border-top: 1px solid var(--rule);
+}
+.v06 .introduction p + p {
+  margin: 0;
+}
+.v06 .introduction .invitation {
+  grid-column: 2;
+  grid-row: 1/3;
+  font-size: 2.22rem;
+  line-height: 1.14;
+  letter-spacing: -0.044em;
+}
+.v06 .guide-link {
+  grid-column: 2;
+  grid-row: 3;
+  margin: 0;
+  align-self: end;
+}
+.v06 .introduction p:nth-child(2) {
+  grid-row: 2/4;
+}
+.crossing {
+  background: url("bridge.svg") center / cover;
+  width: 100%;
+  aspect-ratio: 760/220;
+}
+.v06 .profile section {
+  max-width: 36rem;
+  margin-inline: auto;
+}
+.v06 .profile h2 {
+  text-align: center;
+  font-style: italic;
+}
+@container study (width < 40.5em) {
+  .v06 .profile header {
+    border: 0;
+    padding: 0;
+  }
+  .v06 .profile header div {
+    flex-basis: 10rem;
+  }
+  .v06 .profile h1 {
+    font-size: clamp(2.22rem, 9.5vw, 3.3rem);
+  }
+  .v06 .profile header p {
+    font-size: 0.68rem;
+  }
+  .v06 .profile header img {
+    width: 16%;
+  }
+  .v06 .profile address {
+    margin-block: 0.7rem 1.3rem;
+    font-size: 0.94rem;
+  }
+  .v06 .introduction {
+    display: block;
+    padding-block: 1rem;
+  }
+  .v06 .introduction p + p {
+    margin-top: 0.65rem;
+  }
+  .v06 .introduction .invitation {
+    font-size: 1.73rem;
+    margin-top: 1.15rem;
+  }
+  .v06 .profile .guide-link {
+    margin-top: 0.4rem;
+  }
+  .v06 .profile .save {
+    width: 100%;
+  }
+  .v06 .crossing {
+    width: 100vw;
+    margin-left: calc(50% - 50vw);
+  }
+}
+
+@media (max-width: 22rem) {
+  .v02 .profile header {
+    padding-top: 1rem;
+  }
+  .v04 .profile address {
+    padding-top: 0.35rem;
+    padding-bottom: 0.75rem;
+  }
+  .v04 .profile .introduction {
+    margin-top: 1rem;
+  }
+  .v04 .introduction .invitation {
+    margin-top: 1.1rem;
+    font-size: 1.4rem;
+  }
+  .v05 address a {
+    font-size: 0.94rem;
+  }
+}
+
+/* At large text sizes, keep the name intact and return to one column. */
+@container study (width < 19em) {
+  .v02 .profile header div {
+    padding-inline: 5%;
+  }
+  .v03 .profile h1 {
+    font-size: 1.85rem;
+  }
+  .v03 .profile header::before,
+  .v03 .profile header::after {
+    width: 15%;
+    right: 79%;
+  }
+  .v03 .profile header::after {
+    left: 79%;
+  }
+  .v04 .profile header {
+    flex-flow: column nowrap;
+    align-items: center;
+    padding-inline: 0;
+  }
+  .v04 .profile header::before {
+    width: 80%;
+    right: 10%;
+    top: 0;
+  }
+  .v04 .profile header img {
+    width: 48%;
+    max-width: none;
+  }
+  .v04 .profile header div {
+    padding: 0 1rem 1rem;
+    background: #e2a26d;
+    box-shadow: 0 -1rem #e2a26d;
+    clip-path: none;
+  }
+  .v04 .profile h1 {
+    font-size: 2.1rem;
+    line-height: 1;
+  }
+  .v05 .profile header {
+    grid-template-columns: 100%;
+  }
+  .v05 .profile header img {
+    width: 3.5rem;
+    order: 0;
+  }
+  .v05 .profile h1 {
+    font-size: 2rem;
+  }
+}
