@@ -1,7 +1,7 @@
 import { ArrowLeft } from "lucide-react";
 import { fullName, profile } from "../../lib/profile";
 import { workflows } from "../../lib/workflows";
-import { Contact, Footer } from "../contact";
+import { Contact, Footer, WithPasture } from "../contact";
 import { pageMetadata, service, StructuredData } from "../search";
 
 export const metadata = pageMetadata(workflows);
@@ -14,12 +14,11 @@ export default function Workflows() {
         <a href="/">
           <ArrowLeft aria-hidden="true" size={18} /> {fullName(profile)}
         </a>
-        <span>{profile.business}</span>
       </nav>
       <header>
         <h1>{workflows.heading}</h1>
       </header>
-      <p>{workflows.introduction}</p>
+      <WithPasture text={workflows.introduction} />
       <p>{workflows.firstStep}</p>
       <section>
         <h2>{workflows.example}</h2>

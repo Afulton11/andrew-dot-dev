@@ -4,6 +4,7 @@ const role = "Applied AI Engineer";
 const jobTitle = "Senior full-stack software engineer";
 const city = "Ankeny, Iowa";
 const metro = "Des Moines";
+const focus = `Through ${business}, I help ${metro} businesses use AI to cut busywork and offer new services.`;
 const question = "What would you do for every customer if you had the time?";
 
 export const profile = {
@@ -12,18 +13,19 @@ export const profile = {
   role,
   jobTitle,
   business,
+  businessSite: "https://carewithpasture.com/",
   cardRole: `${role} in central Iowa`,
   question,
   city,
   metro,
-  description: `I’m an applied AI engineer in ${city}. Through ${business}, I help ${metro} business owners find bottlenecks and decide where AI could save time.`,
+  description: `I’m an applied AI engineer in ${city}. ${focus}`,
   email: "andrew@carewithpasture.com",
   site: "https://andrewfulton.dev/",
   linkedin: "https://www.linkedin.com/in/andrewisaacfulton",
   github: "https://github.com/Afulton11",
   introduction: `I’m a husband and dad in ${city}. I work on Yahoo Scout.`,
-  focus: `Through ${business}, I’m meeting business owners around ${metro}.`,
-  invitation: `${question} Let’s walk through a recent job and see where AI could cut the busywork.`,
+  focus,
+  invitation: question,
   work: [
     {
       name: "Yahoo",

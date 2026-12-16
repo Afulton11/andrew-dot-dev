@@ -2,7 +2,7 @@ import { ArrowRight } from "lucide-react";
 import Image from "next/image";
 import { fullName, markdownPath, profile } from "../lib/profile";
 import { workflows } from "../lib/workflows";
-import { Contact, Footer } from "./contact";
+import { Contact, Footer, WithPasture } from "./contact";
 import { identity, profileMetadata, StructuredData } from "./search";
 
 export const metadata = profileMetadata;
@@ -23,7 +23,7 @@ export default function Home() {
 
       <div className="introduction">
         <p>{profile.introduction}</p>
-        <p>{profile.focus}</p>
+        <WithPasture text={profile.focus} />
         <p>{profile.invitation}</p>
         <a href={workflows.path} className="guide-link">
           {workflows.label} <ArrowRight aria-hidden="true" size={18} />

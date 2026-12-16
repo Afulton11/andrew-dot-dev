@@ -47,10 +47,19 @@ test("each HTML page and its Markdown expose the same identity and location", as
     );
     await expect(page).toHaveTitle(/Andrew Fulton/);
     await expect(page.locator("main")).toContainText("Ankeny, Iowa");
+    const business = page.getByRole("link", { name: "Pasture LLC", exact: true });
+    await expect(business).toBeVisible();
+    await expect(business).toHaveAttribute("href", profile.businessSite);
     const schema = JSON.parse(
       await page.locator('script[type="application/ld+json"]').innerText(),
     );
     expect(schema.url).toBe(canonical);
+    const company = path === "/" ? schema.mainEntity.affiliation : schema.provider;
+    expect(company).toMatchObject({
+      "@type": "Organization",
+      name: "Pasture LLC",
+      url: profile.businessSite,
+    });
     if (path === "/") {
       expect(schema["@type"]).toBe("ProfilePage");
       expect(schema.mainEntity.name).toBe("Andrew Fulton");
@@ -60,13 +69,13 @@ test("each HTML page and its Markdown expose the same identity and location", as
       expect(schema.mainEntity.sameAs).toEqual([profile.linkedin, profile.github]);
     } else {
       expect(schema["@type"]).toBe("Service");
-      expect(schema.provider.name).toBe("Pasture LLC");
       expect(schema.areaServed).toContain("Des Moines");
     }
     const md = await request.get(alternate);
     expect(md.headers().link).toContain(`<${canonical}>; rel="canonical"`);
     expect(md.headers()["content-type"]).toContain("text/markdown");
     const text = await md.text();
+    expect(text).toContain(`[Pasture LLC](${profile.businessSite})`);
     for (const match of ["Ankeny, Iowa", "Des Moines", "Pasture LLC", profile.email]) {
       expect(text).toContain(match);
     }

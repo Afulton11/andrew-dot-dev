@@ -74,13 +74,19 @@ test("the current Yahoo role and both Scout listings come before previous jobs",
   );
 });
 
-test("Pasture invites local owners to look for busywork together", () => {
+test("both Markdown pages and llms.txt link to the Pasture website", () => {
+  for (const text of [markdown(profile), workflowMarkdown(profile), llmsIndex(profile)]) {
+    assert.ok(text.includes("[Pasture LLC](https://carewithpasture.com/)"));
+    assert.doesNotMatch(text, /prototype|business owners/i);
+  }
+});
+
+test("Andrew invites local businesses to make time for customers", () => {
   for (const text of [markdown(profile), llmsIndex(profile)]) {
-    assert.ok(text.includes("Pasture LLC"));
     assert.ok(text.includes("Des Moines"));
-    assert.ok(text.includes("every customer"));
-    assert.match(text, /AI could cut .*busywork/);
-    assert.doesNotMatch(text, /prototype|https:\/\/carewithpasture\.com/i);
+    assert.ok(text.includes("businesses"));
+    assert.ok(text.includes(profile.question));
+    assert.ok(text.includes("use AI to cut busywork and offer new services"));
   }
 });
 

@@ -1,6 +1,17 @@
 import { ArrowUpRight, ContactRound, Mail } from "lucide-react";
 import { contactPath, profile } from "../lib/profile";
 
+export function WithPasture({ text }: { text: string }) {
+  const [before, after] = text.split(profile.business);
+  return (
+    <p>
+      {before}
+      <a href={profile.businessSite}>{profile.business}</a>
+      {after}
+    </p>
+  );
+}
+
 export function Contact() {
   return (
     <address>

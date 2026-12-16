@@ -19,6 +19,7 @@ test("a visitor can recognize Andrew and reach him immediately", async ({ page }
   const links = [
     [profile.email, `mailto:${profile.email}`],
     ["Save contact", contactPath],
+    ["Pasture LLC", profile.businessSite],
     ["App Store", "https://apps.apple.com/us/app/yahoo-scout-ask-ai-search/id361071600"],
     [
       "Google Play",

@@ -8,7 +8,7 @@ const company = {
   "@id": new URL("#pasture", profile.site).href,
   name: profile.business,
   email: profile.email,
-  url: new URL(workflows.path, profile.site).href,
+  url: profile.businessSite,
 };
 
 export const identity = {
@@ -32,7 +32,7 @@ export const identity = {
 
 export const service = {
   "@type": "Service",
-  url: company.url,
+  url: new URL(workflows.path, profile.site).href,
   name: workflows.heading,
   description: workflows.description,
   serviceType: "Business workflow review and AI automation",

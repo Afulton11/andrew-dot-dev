@@ -1,6 +1,10 @@
 import { workflows } from "./workflows.ts";
 import { contactPath, fullName, markdownPath, type Profile } from "./profile.ts";
 
+function linkBusiness(text: string, { business, businessSite }: Profile) {
+  return text.replace(business, `[${business}](${businessSite})`);
+}
+
 export function markdown(person: Profile) {
   const work = person.work.map(({ name, details }) => {
     const content = details.map((part) =>
@@ -14,7 +18,7 @@ ${person.role}
 
 ${person.introduction}
 
-${person.focus}
+${linkBusiness(person.focus, person)}
 
 ${person.invitation}
 
@@ -36,13 +40,13 @@ ${work.join("\n")}
 export function llmsIndex(person: Profile) {
   return `# ${fullName(person)}
 
-> ${fullName(person)} is an applied AI engineer in ${person.city}. Through ${person.business}, he helps business owners in ${person.metro} and nearby suburbs find workflow bottlenecks and evaluate AI and automation.
+> ${linkBusiness(person.description, person)}
 
 ${person.invitation}
 
-## Help for business owners
+## Help for businesses
 
-- [${workflows.heading}](${new URL(workflows.path, person.site)}): An example of a slow quote, repeated data entry and waiting for approval.
+- [${workflows.heading}](${new URL(workflows.path, person.site)}): How to find the bottleneck in a slow quote.
 - [Workflow example in Markdown](${new URL(workflows.markdownPath, person.site)}): How to test a change on a few past jobs.
 
 ## Profile
@@ -64,7 +68,7 @@ export function workflowMarkdown(person: Profile) {
   );
   return `# ${workflows.heading}
 
-${workflows.introduction}
+${linkBusiness(workflows.introduction, person)}
 
 ${workflows.firstStep}
 
