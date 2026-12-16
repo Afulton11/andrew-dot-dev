@@ -2,6 +2,7 @@ import { ArrowLeft } from "lucide-react";
 import { fullName, profile } from "../../lib/profile";
 import { workflows } from "../../lib/workflows";
 import { Contact, Footer, WithPasture } from "../contact";
+import { FirstLight } from "../first-light";
 import { pageMetadata, service, StructuredData } from "../search";
 
 export const metadata = pageMetadata(workflows);
@@ -17,6 +18,7 @@ export default function Workflows() {
       </nav>
       <header>
         <h1>{workflows.heading}</h1>
+        <FirstLight />
       </header>
       <WithPasture text={workflows.introduction} />
       <p>{workflows.firstStep}</p>

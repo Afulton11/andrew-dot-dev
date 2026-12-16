@@ -1,11 +1,11 @@
+import "@fontsource-variable/manrope";
 import "@fontsource-variable/newsreader";
 import { Analytics } from "@vercel/analytics/next";
-import { GeistSans } from "geist/font/sans";
 import "./globals.css";
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="en" className={GeistSans.variable}>
+    <html lang="en">
       <head>
         <link rel="describedby" href="/llms.txt" type="text/plain" />
       </head>

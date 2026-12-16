@@ -1,0 +1,4630 @@
+{
+  "format": "vectorcraft",
+  "version": 4,
+  "generator": "VectorCraft 0.24.1",
+  "pdfCompatible": true,
+  "pdf": {
+    "mime": "application/pdf",
+    "data": "JVBERi0xLjcKJYCAgIAKCjEgMCBvYmoKPDwvVHlwZS9QYWdlcy9Db3VudCAxL0tpZHNbMyAwIFJdPj4KZW5kb2JqCjIgMCBvYmoKPDwvUHJvY1NldFsvUERGL1RleHQvSW1hZ2VDL0ltYWdlQl0+PgplbmRvYmoKMyAwIG9iago8PC9UeXBlL1BhZ2UvUmVzb3VyY2VzIDIgMCBSL01lZGlhQm94WzAgMCAyMjQgMjA2XS9CbGVlZEJveFswIDAgMjI0IDIwNl0vVHJpbUJveFswIDAgMjI0IDIwNl0vUGFyZW50IDEgMCBSL0NvbnRlbnRzIDQgMCBSPj4KZW5kb2JqCjQgMCBvYmoKPDwvTGVuZ3RoIDE0NjAvRmlsdGVyL0ZsYXRlRGVjb2RlPj4Kc3RyZWFtCnicrVlLbmTJDdzrFLyAieSfPIGBAbywfQQBthddi/HG1zciX9WTBHhktye1aNWrKiWDZPAT2b+S0KJFf8AvXUnvD1qctNjaTayMFquNSuTQX/5Iwtr0L3L6Ewn9Qi5sTbKcM+hBIhxOsoQj6MfbX9/+/Pbrz1tY/tmC8jKa4UkYaNib4J7///yvHijP4EQzelDhoZO7TsF31qBZXICvwhbUxnEMfnArEAO9FHdQBbufgl+cTS08DvjBY1TC1afgD+BXcemVXR3KhSCdwR/K6lTGifCb4tNcXIfghyMgOVd2bcGZEB45Bb/AxExeqC4bjqZYHHoIfwqvpFSU64MsWJWs2E+xP509KYYV8fFmR8dwOwW/eTVFsgqOHw5DjvMU+0t4KIwdx0ezOZlxHkJfu4vFQoofSHUMyZxrPb1AG29G7HPQh7RYTsFvRzw8ORGdUpSYNE+fgt+oKndU0wPOjJAq6ynyjOHZjWOfb9zUv6uxfUE/heS6sqOxjbEoonNsbMlSjkQ1JTr/NEdh/M4h/LKKtXC+7Lm7grMwYFROeSBKu7Dw4lS/F0ku+4CNfcHOwlbBeH0FXjTQz05GXpNFbuoIpkqf5Y4tzNsX9cUX60nuCwaJ36UrbrzmaO2KDdrNq/lICHrRye4D0HN3TwnnOts+xRtpfrV/ycSYOdn/JZTlHl+SgZAdnF8SwaP3+JVyLA4n56/EQE+89gep4Dy6QEgqNtvXAiSYOX10A0Jexe4VTtpR1id3OMnhVfcSKpg1fXQLFWz8eW/RMgIxdnCNBnWkbxmgK7jkqA6QSja9hYxMI2YnlYxUw4enEtOVLGelmNSgB91Scik090ktKS285NbCKonHk2oYFqZuNY9Epx6V89KKI+8bCRWFBPkfriQmslMrYG562ShMeazp5fTPv9M+ZmFVF85lTlk8pkjzsHtim3QO0wAAbDf30zsJHgLwP32nlG0yPw6SwmXKwvfDOTOzsEkafpLE5PXe3O+tIYEL1Hix9hfSKRs74fPhifz97R9vf/tN/8tKw2dHutViB1p2UBruB3YdqMS6jm2geBqoG+PkjUydRILeaYzElH5Ar3360GZvT88jgsSK3p9mfnwDVQDWZ8mAFg6sOn5xoeKzPCTRBmK4Hy/Tu41tk7KEROZC+ZvM+BlzpuxPgyJoL3eW8pk58EJk2E9ZTH65KHknHz7ph3HEFPrmjEkXRpfeWbyN5G1cBNRD6Fm/sbhYYALfXmy5qt0UL4FhbcaVgvJ7yf6ogYV1Pu7aIBUE1ej9eoVmSPIiGhZFEl0kenG1Xod+XwteK7rVv0QldzHYMyiflarh/L2rP+NxxbzupH/UpcrO1LeB+TnrO9bDvUezo/XN7oD9ZN+WcvLJuirHQfsI/lNRXJv4i+gOESANf++SuwDMSfPauzEGykDydhqCKUnminyBBV+iYHE2ChCBKP+9XpTsivMm2dN0I9K7RDYA15PmA1Gw6xa4P3xuFtK19mfwvp62+6zzBef9qbln3cWnYIViFl94tmy7UcT3GOYeQ727g2A0x4Vmg1DOz3elELL7Jgqxvyo/9OoKab/XUugXzpHYpQzxvx9upHAHTCfJ+t7WNVPtUzwX27VmxH+wpRDnYvsi+AHFq1ubKm6D+xIwiptnIak66qXiuhaWFZwOx5MbOyRlbtkhhUtX9JrEPfJJty1hw5ILbidSDeN7V/JLMOjeJ7bgsbP5dUdoLS9VWAtPvi8IMfoE2w71xjENHCcdD1AXzj+oBmsjzd4LYW0lBwm25z7qb263LHHj8YBn4Jjj39XwfTu8d7XtccVRj3OePAukemLzbLNNd9qvXOOtIhnHH590vmozrZ+te21yuz/p5y+iS4IA0gVpetL9jk22wZ0Dbixls20zMHbtXyUOYTObCPNfKu0n/R+EGxILe9Yi8SDBGhcJjfm6XtgW/w115uoGCmVuZHN0cmVhbQplbmRvYmoKNSAwIG9iago8PC9UaXRsZShyaXNlLW5pZ2h0LnN2ZykvQ3JlYXRvcihWZWN0b3JDcmFmdCkvUHJvZHVjZXIoVmVjdG9yQ3JhZnQpL01vZERhdGUoRDoyMDI2MTIxNjIwMzA1NVopL0NyZWF0aW9uRGF0ZShEOjIwMjYxMjE2MjAzMDU1Wik+PgplbmRvYmoKNiAwIG9iago8PC9MZW5ndGggMTA2NC9UeXBlL01ldGFkYXRhL1N1YnR5cGUvWE1MPj4Kc3RyZWFtCjw/eHBhY2tldCBiZWdpbj0i77u/IiBpZD0iVzVNME1wQ2VoaUh6cmVTek5UY3prYzlkIj8+PHg6eG1wbWV0YSB4bWxuczp4PSJhZG9iZTpuczptZXRhLyIgeDp4bXB0az0ieG1wLXdyaXRlciI+PHJkZjpSREYgeG1sbnM6cmRmPSJodHRwOi8vd3d3LnczLm9yZy8xOTk5LzAyLzIyLXJkZi1zeW50YXgtbnMjIj48cmRmOkRlc2NyaXB0aW9uIHJkZjphYm91dD0iIiB4bWxuczpkYz0iaHR0cDovL3B1cmwub3JnL2RjL2VsZW1lbnRzLzEuMS8iICB4bWxuczp4bXA9Imh0dHA6Ly9ucy5hZG9iZS5jb20veGFwLzEuMC8iICB4bWxuczp4bXBNTT0iaHR0cDovL25zLmFkb2JlLmNvbS94YXAvMS4wL21tLyIgIHhtbG5zOnhtcFRQZz0iaHR0cDovL25zLmFkb2JlLmNvbS94YXAvMS4wL3QvcGcvIiAgeG1sbnM6cGRmPSJodHRwOi8vbnMuYWRvYmUuY29tL3BkZi8xLjMvIiA+PGRjOnRpdGxlPjxyZGY6QWx0PjxyZGY6bGkgeG1sOmxhbmc9IngtZGVmYXVsdCI+cmlzZS1uaWdodC5zdmc8L3JkZjpsaT48L3JkZjpBbHQ+PC9kYzp0aXRsZT48eG1wOkNyZWF0b3JUb29sPlZlY3RvckNyYWZ0PC94bXA6Q3JlYXRvclRvb2w+PHBkZjpQcm9kdWNlcj5WZWN0b3JDcmFmdDwvcGRmOlByb2R1Y2VyPjx4bXA6TW9kaWZ5RGF0ZT4yMDI2LTEyLTE2VDIwOjMwOjU1KzAwOjAwPC94bXA6TW9kaWZ5RGF0ZT48eG1wOkNyZWF0ZURhdGU+MjAyNi0xMi0xNlQyMDozMDo1NSswMDowMDwveG1wOkNyZWF0ZURhdGU+PHhtcFRQZzpOUGFnZXM+MTwveG1wVFBnOk5QYWdlcz48ZGM6Zm9ybWF0PmFwcGxpY2F0aW9uL3BkZjwvZGM6Zm9ybWF0Pjx4bXBNTTpJbnN0YW5jZUlEPlluSkJuM1JYWm5VNmJZa0wvWWJ2QkE9PTwveG1wTU06SW5zdGFuY2VJRD48eG1wTU06RG9jdW1lbnRJRD5ZbkpCbjNSWFpuVTZiWWtML1lidkJBPT08L3htcE1NOkRvY3VtZW50SUQ+PHhtcE1NOlJlbmRpdGlvbkNsYXNzPmRlZmF1bHQ8L3htcE1NOlJlbmRpdGlvbkNsYXNzPjxwZGY6UERGVmVyc2lvbj4xLjc8L3BkZjpQREZWZXJzaW9uPjwvcmRmOkRlc2NyaXB0aW9uPjwvcmRmOlJERj48L3g6eG1wbWV0YT48P3hwYWNrZXQgZW5kPSJyIj8+CmVuZHN0cmVhbQplbmRvYmoKNyAwIG9iago8PC9WaWV3ZXJQcmVmZXJlbmNlczw8L0Rpc3BsYXlEb2NUaXRsZSB0cnVlPj4vVHlwZS9DYXRhbG9nL1BhZ2VzIDEgMCBSL01ldGFkYXRhIDYgMCBSPj4KZW5kb2JqCnhyZWYKMCA4CjAwMDAwMDAwMDAgNjU1MzUgZg0KMDAwMDAwMDAxNiAwMDAwMCBuDQowMDAwMDAwMDY3IDAwMDAwIG4NCjAwMDAwMDAxMjAgMDAwMDAgbg0KMDAwMDAwMDI1OSAwMDAwMCBuDQowMDAwMDAxNzg4IDAwMDAwIG4NCjAwMDAwMDE5MzIgMDAwMDAgbg0KMDAwMDAwMzA3MiAwMDAwMCBuDQp0cmFpbGVyCjw8L1NpemUgOC9Sb290IDcgMCBSL0luZm8gNSAwIFIvSURbKFluSkJuM1JYWm5VNmJZa0wvWWJ2QkE9PSkoWW5KQm4zUlhablU2YllrTC9ZYnZCQT09KV0+PgpzdGFydHhyZWYKMzE3NQolJUVPRg=="
+  },
+  "document": {
+    "version": 3,
+    "title": "rise-night.svg",
+    "units": "Pixels",
+    "rulers": "artboard",
+    "color_mode": "Rgb",
+    "artboards": [
+      {
+        "id": 1,
+        "name": "Artboard 1",
+        "rect": {
+          "x0": 0.0,
+          "y0": 0.0,
+          "x1": 224.0,
+          "y1": 206.0
+        },
+        "show_center_mark": false,
+        "show_cross_hairs": false
+      }
+    ],
+    "layers": [
+      {
+        "id": 48,
+        "name": "FirstLight",
+        "kind": {
+          "type": "layer",
+          "color": {
+            "Preset": 0
+          },
+          "template": false,
+          "printable": true,
+          "children": [
+            {
+              "id": 2,
+              "name": "Light-0",
+              "appearance": {
+                "items": [
+                  {
+                    "kind": "stroke",
+                    "paint": {
+                      "type": "solid",
+                      "color": {
+                        "model": "rgb",
+                        "r": 0.6,
+                        "g": 0.38431373,
+                        "b": 0.23921569
+                      }
+                    },
+                    "width": 1.2799999713897705,
+                    "cap": "Round",
+                    "miter_limit": 4.0
+                  }
+                ]
+              },
+              "kind": {
+                "type": "path",
+                "path": {
+                  "subpaths": [
+                    {
+                      "anchors": [
+                        {
+                          "p": [
+                            41.380001068115234,
+                            104.6500015258789
+                          ]
+                        },
+                        {
+                          "p": [
+                            11.539999961853027,
+                            101.55000305175781
+                          ]
+                        }
+                      ],
+                      "closed": false
+                    }
+                  ]
+                }
+              }
+            },
+            {
+              "id": 3,
+              "name": "Light-1",
+              "appearance": {
+                "items": [
+                  {
+                    "kind": "stroke",
+                    "paint": {
+                      "type": "solid",
+                      "color": {
+                        "model": "rgb",
+                        "r": 0.6,
+                        "g": 0.38431373,
+                        "b": 0.23921569
+                      }
+                    },
+                    "width": 1.0399999618530273,
+                    "cap": "Round",
+                    "miter_limit": 4.0
+                  }
+                ]
+              },
+              "kind": {
+                "type": "path",
+                "path": {
+                  "subpaths": [
+                    {
+                      "anchors": [
+                        {
+                          "p": [
+                            42.029998779296875,
+                            99.95999908447266
+                          ]
+                        },
+                        {
+                          "p": [
+                            18.3799991607666,
+                            95.88999938964844
+                          ]
+                        }
+                      ],
+                      "closed": false
+                    }
+                  ]
+                }
+              }
+            },
+            {
+              "id": 4,
+              "name": "Light-2",
+              "appearance": {
+                "items": [
+                  {
+                    "kind": "stroke",
+                    "paint": {
+                      "type": "solid",
+                      "color": {
+                        "model": "rgb",
+                        "r": 0.6,
+                        "g": 0.38431373,
+                        "b": 0.23921569
+                      }
+                    },
+                    "width": 1.2799999713897705,
+                    "cap": "Round",
+                    "miter_limit": 4.0
+                  }
+                ]
+              },
+              "kind": {
+                "type": "path",
+                "path": {
+                  "subpaths": [
+                    {
+                      "anchors": [
+                        {
+                          "p": [
+                            42.9900016784668,
+                            95.33000183105469
+                          ]
+                        },
+                        {
+                          "p": [
+                            7.989999771118164,
+                            86.87000274658203
+                          ]
+                        }
+                      ],
+                      "closed": false
+                    }
+                  ]
+                }
+              }
+            },
+            {
+              "id": 5,
+              "name": "Light-3",
+              "appearance": {
+                "items": [
+                  {
+                    "kind": "stroke",
+                    "paint": {
+                      "type": "solid",
+                      "color": {
+                        "model": "rgb",
+                        "r": 0.6,
+                        "g": 0.38431373,
+                        "b": 0.23921569
+                      }
+                    },
+                    "width": 1.0399999618530273,
+                    "cap": "Round",
+                    "miter_limit": 4.0
+                  }
+                ]
+              },
+              "kind": {
+                "type": "path",
+                "path": {
+                  "subpaths": [
+                    {
+                      "anchors": [
+                        {
+                          "p": [
+                            44.25,
+                            90.76000213623047
+                          ]
+                        },
+                        {
+                          "p": [
+                            21.350000381469727,
+                            83.58999633789062
+                          ]
+                        }
+                      ],
+                      "closed": false
+                    }
+                  ]
+                }
+              }
+            },
+            {
+              "id": 6,
+              "name": "Light-4",
+              "appearance": {
+                "items": [
+                  {
+                    "kind": "stroke",
+                    "paint": {
+                      "type": "solid",
+                      "color": {
+                        "model": "rgb",
+                        "r": 0.6,
+                        "g": 0.38431373,
+                        "b": 0.23921569
+                      }
+                    },
+                    "width": 1.2799999713897705,
+                    "cap": "Round",
+                    "miter_limit": 4.0
+                  }
+                ]
+              },
+              "kind": {
+                "type": "path",
+                "path": {
+                  "subpaths": [
+                    {
+                      "anchors": [
+                        {
+                          "p": [
+                            45.81999969482422,
+                            86.30000305175781
+                          ]
+                        },
+                        {
+                          "p": [
+                            17.850000381469727,
+                            75.44000244140625
+                          ]
+                        }
+                      ],
+                      "closed": false
+                    }
+                  ]
+                }
+              }
+            },
+            {
+              "id": 7,
+              "name": "Light-5",
+              "appearance": {
+                "items": [
+                  {
+                    "kind": "stroke",
+                    "paint": {
+                      "type": "solid",
+                      "color": {
+                        "model": "rgb",
+                        "r": 0.6,
+                        "g": 0.38431373,
+                        "b": 0.23921569
+                      }
+                    },
+                    "width": 1.0399999618530273,
+                    "cap": "Round",
+                    "miter_limit": 4.0
+                  }
+                ]
+              },
+              "kind": {
+                "type": "path",
+                "path": {
+                  "subpaths": [
+                    {
+                      "anchors": [
+                        {
+                          "p": [
+                            47.68000030517578,
+                            81.94000244140625
+                          ]
+                        },
+                        {
+                          "p": [
+                            25.93000030517578,
+                            71.77999877929688
+                          ]
+                        }
+                      ],
+                      "closed": false
+                    }
+                  ]
+                }
+              }
+            },
+            {
+              "id": 8,
+              "name": "Light-6",
+              "appearance": {
+                "items": [
+                  {
+                    "kind": "stroke",
+                    "paint": {
+                      "type": "solid",
+                      "color": {
+                        "model": "rgb",
+                        "r": 0.6,
+                        "g": 0.38431373,
+                        "b": 0.23921569
+                      }
+                    },
+                    "width": 1.2799999713897705,
+                    "cap": "Round",
+                    "miter_limit": 4.0
+                  }
+                ]
+              },
+              "kind": {
+                "type": "path",
+                "path": {
+                  "subpaths": [
+                    {
+                      "anchors": [
+                        {
+                          "p": [
+                            49.81999969482422,
+                            77.72000122070312
+                          ]
+                        },
+                        {
+                          "p": [
+                            18.290000915527344,
+                            60.349998474121094
+                          ]
+                        }
+                      ],
+                      "closed": false
+                    }
+                  ]
+                }
+              }
+            },
+            {
+              "id": 9,
+              "name": "Light-7",
+              "appearance": {
+                "items": [
+                  {
+                    "kind": "stroke",
+                    "paint": {
+                      "type": "solid",
+                      "color": {
+                        "model": "rgb",
+                        "r": 0.6,
+                        "g": 0.38431373,
+                        "b": 0.23921569
+                      }
+                    },
+                    "width": 1.0399999618530273,
+                    "cap": "Round",
+                    "miter_limit": 4.0
+                  }
+                ]
+              },
+              "kind": {
+                "type": "path",
+                "path": {
+                  "subpaths": [
+                    {
+                      "anchors": [
+                        {
+                          "p": [
+                            52.2400016784668,
+                            73.66000366210938
+                          ]
+                        },
+                        {
+                          "p": [
+                            32.040000915527344,
+                            60.70000076293945
+                          ]
+                        }
+                      ],
+                      "closed": false
+                    }
+                  ]
+                }
+              }
+            },
+            {
+              "id": 10,
+              "name": "Light-8",
+              "appearance": {
+                "items": [
+                  {
+                    "kind": "stroke",
+                    "paint": {
+                      "type": "solid",
+                      "color": {
+                        "model": "rgb",
+                        "r": 0.6,
+                        "g": 0.38431373,
+                        "b": 0.23921569
+                      }
+                    },
+                    "width": 1.2799999713897705,
+                    "cap": "Round",
+                    "miter_limit": 4.0
+                  }
+                ]
+              },
+              "kind": {
+                "type": "path",
+                "path": {
+                  "subpaths": [
+                    {
+                      "anchors": [
+                        {
+                          "p": [
+                            54.93000030517578,
+                            69.76000213623047
+                          ]
+                        },
+                        {
+                          "p": [
+                            30.81999969482422,
+                            51.90999984741211
+                          ]
+                        }
+                      ],
+                      "closed": false
+                    }
+                  ]
+                }
+              }
+            },
+            {
+              "id": 11,
+              "name": "Light-9",
+              "appearance": {
+                "items": [
+                  {
+                    "kind": "stroke",
+                    "paint": {
+                      "type": "solid",
+                      "color": {
+                        "model": "rgb",
+                        "r": 0.6,
+                        "g": 0.38431373,
+                        "b": 0.23921569
+                      }
+                    },
+                    "width": 1.0399999618530273,
+                    "cap": "Round",
+                    "miter_limit": 4.0
+                  }
+                ]
+              },
+              "kind": {
+                "type": "path",
+                "path": {
+                  "subpaths": [
+                    {
+                      "anchors": [
+                        {
+                          "p": [
+                            57.869998931884766,
+                            66.05000305175781
+                          ]
+                        },
+                        {
+                          "p": [
+                            39.58000183105469,
+                            50.52000045776367
+                          ]
+                        }
+                      ],
+                      "closed": false
+                    }
+                  ]
+                }
+              }
+            },
+            {
+              "id": 12,
+              "name": "Light-10",
+              "appearance": {
+                "items": [
+                  {
+                    "kind": "stroke",
+                    "paint": {
+                      "type": "solid",
+                      "color": {
+                        "model": "rgb",
+                        "r": 0.6,
+                        "g": 0.38431373,
+                        "b": 0.23921569
+                      }
+                    },
+                    "width": 1.2799999713897705,
+                    "cap": "Round",
+                    "miter_limit": 4.0
+                  }
+                ]
+              },
+              "kind": {
+                "type": "path",
+                "path": {
+                  "subpaths": [
+                    {
+                      "anchors": [
+                        {
+                          "p": [
+                            61.060001373291016,
+                            62.54999923706055
+                          ]
+                        },
+                        {
+                          "p": [
+                            35.220001220703125,
+                            37.470001220703125
+                          ]
+                        }
+                      ],
+                      "closed": false
+                    }
+                  ]
+                }
+              }
+            },
+            {
+              "id": 13,
+              "name": "Light-11",
+              "appearance": {
+                "items": [
+                  {
+                    "kind": "stroke",
+                    "paint": {
+                      "type": "solid",
+                      "color": {
+                        "model": "rgb",
+                        "r": 0.6,
+                        "g": 0.38431373,
+                        "b": 0.23921569
+                      }
+                    },
+                    "width": 1.0399999618530273,
+                    "cap": "Round",
+                    "miter_limit": 4.0
+                  }
+                ]
+              },
+              "kind": {
+                "type": "path",
+                "path": {
+                  "subpaths": [
+                    {
+                      "anchors": [
+                        {
+                          "p": [
+                            64.45999908447266,
+                            59.2599983215332
+                          ]
+                        },
+                        {
+                          "p": [
+                            48.400001525878906,
+                            41.43000030517578
+                          ]
+                        }
+                      ],
+                      "closed": false
+                    }
+                  ]
+                }
+              }
+            },
+            {
+              "id": 14,
+              "name": "Light-12",
+              "appearance": {
+                "items": [
+                  {
+                    "kind": "stroke",
+                    "paint": {
+                      "type": "solid",
+                      "color": {
+                        "model": "rgb",
+                        "r": 0.6,
+                        "g": 0.38431373,
+                        "b": 0.23921569
+                      }
+                    },
+                    "width": 1.2799999713897705,
+                    "cap": "Round",
+                    "miter_limit": 4.0
+                  }
+                ]
+              },
+              "kind": {
+                "type": "path",
+                "path": {
+                  "subpaths": [
+                    {
+                      "anchors": [
+                        {
+                          "p": [
+                            68.08000183105469,
+                            56.209999084472656
+                          ]
+                        },
+                        {
+                          "p": [
+                            49.529998779296875,
+                            32.63999938964844
+                          ]
+                        }
+                      ],
+                      "closed": false
+                    }
+                  ]
+                }
+              }
+            },
+            {
+              "id": 15,
+              "name": "Light-13",
+              "appearance": {
+                "items": [
+                  {
+                    "kind": "stroke",
+                    "paint": {
+                      "type": "solid",
+                      "color": {
+                        "model": "rgb",
+                        "r": 0.6,
+                        "g": 0.38431373,
+                        "b": 0.23921569
+                      }
+                    },
+                    "width": 1.0399999618530273,
+                    "cap": "Round",
+                    "miter_limit": 4.0
+                  }
+                ]
+              },
+              "kind": {
+                "type": "path",
+                "path": {
+                  "subpaths": [
+                    {
+                      "anchors": [
+                        {
+                          "p": [
+                            71.9000015258789,
+                            53.40999984741211
+                          ]
+                        },
+                        {
+                          "p": [
+                            58.34000015258789,
+                            33.599998474121094
+                          ]
+                        }
+                      ],
+                      "closed": false
+                    }
+                  ]
+                }
+              }
+            },
+            {
+              "id": 16,
+              "name": "Light-14",
+              "appearance": {
+                "items": [
+                  {
+                    "kind": "stroke",
+                    "paint": {
+                      "type": "solid",
+                      "color": {
+                        "model": "rgb",
+                        "r": 0.6,
+                        "g": 0.38431373,
+                        "b": 0.23921569
+                      }
+                    },
+                    "width": 1.2799999713897705,
+                    "cap": "Round",
+                    "miter_limit": 4.0
+                  }
+                ]
+              },
+              "kind": {
+                "type": "path",
+                "path": {
+                  "subpaths": [
+                    {
+                      "anchors": [
+                        {
+                          "p": [
+                            75.88999938964844,
+                            50.869998931884766
+                          ]
+                        },
+                        {
+                          "p": [
+                            57.59000015258789,
+                            19.8700008392334
+                          ]
+                        }
+                      ],
+                      "closed": false
+                    }
+                  ]
+                }
+              }
+            },
+            {
+              "id": 17,
+              "name": "Light-15",
+              "appearance": {
+                "items": [
+                  {
+                    "kind": "stroke",
+                    "paint": {
+                      "type": "solid",
+                      "color": {
+                        "model": "rgb",
+                        "r": 0.6,
+                        "g": 0.38431373,
+                        "b": 0.23921569
+                      }
+                    },
+                    "width": 1.0399999618530273,
+                    "cap": "Round",
+                    "miter_limit": 4.0
+                  }
+                ]
+              },
+              "kind": {
+                "type": "path",
+                "path": {
+                  "subpaths": [
+                    {
+                      "anchors": [
+                        {
+                          "p": [
+                            80.05000305175781,
+                            48.599998474121094
+                          ]
+                        },
+                        {
+                          "p": [
+                            69.25,
+                            27.15999984741211
+                          ]
+                        }
+                      ],
+                      "closed": false
+                    }
+                  ]
+                }
+              }
+            },
+            {
+              "id": 18,
+              "name": "Light-16",
+              "appearance": {
+                "items": [
+                  {
+                    "kind": "stroke",
+                    "paint": {
+                      "type": "solid",
+                      "color": {
+                        "model": "rgb",
+                        "r": 0.6,
+                        "g": 0.38431373,
+                        "b": 0.23921569
+                      }
+                    },
+                    "width": 1.2799999713897705,
+                    "cap": "Round",
+                    "miter_limit": 4.0
+                  }
+                ]
+              },
+              "kind": {
+                "type": "path",
+                "path": {
+                  "subpaths": [
+                    {
+                      "anchors": [
+                        {
+                          "p": [
+                            84.33999633789062,
+                            46.61000061035156
+                          ]
+                        },
+                        {
+                          "p": [
+                            72.66000366210938,
+                            18.979999542236328
+                          ]
+                        }
+                      ],
+                      "closed": false
+                    }
+                  ]
+                }
+              }
+            },
+            {
+              "id": 19,
+              "name": "Light-17",
+              "appearance": {
+                "items": [
+                  {
+                    "kind": "stroke",
+                    "paint": {
+                      "type": "solid",
+                      "color": {
+                        "model": "rgb",
+                        "r": 0.6,
+                        "g": 0.38431373,
+                        "b": 0.23921569
+                      }
+                    },
+                    "width": 1.0399999618530273,
+                    "cap": "Round",
+                    "miter_limit": 4.0
+                  }
+                ]
+              },
+              "kind": {
+                "type": "path",
+                "path": {
+                  "subpaths": [
+                    {
+                      "anchors": [
+                        {
+                          "p": [
+                            88.76000213623047,
+                            44.90999984741211
+                          ]
+                        },
+                        {
+                          "p": [
+                            80.91000366210938,
+                            22.229999542236328
+                          ]
+                        }
+                      ],
+                      "closed": false
+                    }
+                  ]
+                }
+              }
+            },
+            {
+              "id": 20,
+              "name": "Light-18",
+              "appearance": {
+                "items": [
+                  {
+                    "kind": "stroke",
+                    "paint": {
+                      "type": "solid",
+                      "color": {
+                        "model": "rgb",
+                        "r": 0.6,
+                        "g": 0.38431373,
+                        "b": 0.23921569
+                      }
+                    },
+                    "width": 1.2799999713897705,
+                    "cap": "Round",
+                    "miter_limit": 4.0
+                  }
+                ]
+              },
+              "kind": {
+                "type": "path",
+                "path": {
+                  "subpaths": [
+                    {
+                      "anchors": [
+                        {
+                          "p": [
+                            93.27999877929688,
+                            43.5099983215332
+                          ]
+                        },
+                        {
+                          "p": [
+                            83.80000305175781,
+                            8.779999732971191
+                          ]
+                        }
+                      ],
+                      "closed": false
+                    }
+                  ]
+                }
+              }
+            },
+            {
+              "id": 21,
+              "name": "Light-19",
+              "appearance": {
+                "items": [
+                  {
+                    "kind": "stroke",
+                    "paint": {
+                      "type": "solid",
+                      "color": {
+                        "model": "rgb",
+                        "r": 0.6,
+                        "g": 0.38431373,
+                        "b": 0.23921569
+                      }
+                    },
+                    "width": 1.0399999618530273,
+                    "cap": "Round",
+                    "miter_limit": 4.0
+                  }
+                ]
+              },
+              "kind": {
+                "type": "path",
+                "path": {
+                  "subpaths": [
+                    {
+                      "anchors": [
+                        {
+                          "p": [
+                            97.88999938964844,
+                            42.41999816894531
+                          ]
+                        },
+                        {
+                          "p": [
+                            93.12000274658203,
+                            18.889999389648438
+                          ]
+                        }
+                      ],
+                      "closed": false
+                    }
+                  ]
+                }
+              }
+            },
+            {
+              "id": 22,
+              "name": "Light-20",
+              "appearance": {
+                "items": [
+                  {
+                    "kind": "stroke",
+                    "paint": {
+                      "type": "solid",
+                      "color": {
+                        "model": "rgb",
+                        "r": 0.6,
+                        "g": 0.38431373,
+                        "b": 0.23921569
+                      }
+                    },
+                    "width": 1.2799999713897705,
+                    "cap": "Round",
+                    "miter_limit": 4.0
+                  }
+                ]
+              },
+              "kind": {
+                "type": "path",
+                "path": {
+                  "subpaths": [
+                    {
+                      "anchors": [
+                        {
+                          "p": [
+                            102.55999755859375,
+                            41.630001068115234
+                          ]
+                        },
+                        {
+                          "p": [
+                            98.56999969482422,
+                            11.899999618530273
+                          ]
+                        }
+                      ],
+                      "closed": false
+                    }
+                  ]
+                }
+              }
+            },
+            {
+              "id": 23,
+              "name": "Light-21",
+              "appearance": {
+                "items": [
+                  {
+                    "kind": "stroke",
+                    "paint": {
+                      "type": "solid",
+                      "color": {
+                        "model": "rgb",
+                        "r": 0.6,
+                        "g": 0.38431373,
+                        "b": 0.23921569
+                      }
+                    },
+                    "width": 1.0399999618530273,
+                    "cap": "Round",
+                    "miter_limit": 4.0
+                  }
+                ]
+              },
+              "kind": {
+                "type": "path",
+                "path": {
+                  "subpaths": [
+                    {
+                      "anchors": [
+                        {
+                          "p": [
+                            107.2699966430664,
+                            41.15999984741211
+                          ]
+                        },
+                        {
+                          "p": [
+                            105.66999816894531,
+                            17.209999084472656
+                          ]
+                        }
+                      ],
+                      "closed": false
+                    }
+                  ]
+                }
+              }
+            },
+            {
+              "id": 24,
+              "name": "Light-22",
+              "appearance": {
+                "items": [
+                  {
+                    "kind": "stroke",
+                    "paint": {
+                      "type": "solid",
+                      "color": {
+                        "model": "rgb",
+                        "r": 0.6,
+                        "g": 0.38431373,
+                        "b": 0.23921569
+                      }
+                    },
+                    "width": 1.2799999713897705,
+                    "cap": "Round",
+                    "miter_limit": 4.0
+                  }
+                ]
+              },
+              "kind": {
+                "type": "path",
+                "path": {
+                  "subpaths": [
+                    {
+                      "anchors": [
+                        {
+                          "p": [
+                            112.0,
+                            41.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            112.0,
+                            5.0
+                          ]
+                        }
+                      ],
+                      "closed": false
+                    }
+                  ]
+                }
+              }
+            },
+            {
+              "id": 25,
+              "name": "Light-23",
+              "appearance": {
+                "items": [
+                  {
+                    "kind": "stroke",
+                    "paint": {
+                      "type": "solid",
+                      "color": {
+                        "model": "rgb",
+                        "r": 0.6,
+                        "g": 0.38431373,
+                        "b": 0.23921569
+                      }
+                    },
+                    "width": 1.0399999618530273,
+                    "cap": "Round",
+                    "miter_limit": 4.0
+                  }
+                ]
+              },
+              "kind": {
+                "type": "path",
+                "path": {
+                  "subpaths": [
+                    {
+                      "anchors": [
+                        {
+                          "p": [
+                            116.7300033569336,
+                            41.15999984741211
+                          ]
+                        },
+                        {
+                          "p": [
+                            118.33000183105469,
+                            17.209999084472656
+                          ]
+                        }
+                      ],
+                      "closed": false
+                    }
+                  ]
+                }
+              }
+            },
+            {
+              "id": 26,
+              "name": "Light-24",
+              "appearance": {
+                "items": [
+                  {
+                    "kind": "stroke",
+                    "paint": {
+                      "type": "solid",
+                      "color": {
+                        "model": "rgb",
+                        "r": 0.6,
+                        "g": 0.38431373,
+                        "b": 0.23921569
+                      }
+                    },
+                    "width": 1.2799999713897705,
+                    "cap": "Round",
+                    "miter_limit": 4.0
+                  }
+                ]
+              },
+              "kind": {
+                "type": "path",
+                "path": {
+                  "subpaths": [
+                    {
+                      "anchors": [
+                        {
+                          "p": [
+                            121.44000244140625,
+                            41.630001068115234
+                          ]
+                        },
+                        {
+                          "p": [
+                            125.43000030517578,
+                            11.899999618530273
+                          ]
+                        }
+                      ],
+                      "closed": false
+                    }
+                  ]
+                }
+              }
+            },
+            {
+              "id": 27,
+              "name": "Light-25",
+              "appearance": {
+                "items": [
+                  {
+                    "kind": "stroke",
+                    "paint": {
+                      "type": "solid",
+                      "color": {
+                        "model": "rgb",
+                        "r": 0.6,
+                        "g": 0.38431373,
+                        "b": 0.23921569
+                      }
+                    },
+                    "width": 1.0399999618530273,
+                    "cap": "Round",
+                    "miter_limit": 4.0
+                  }
+                ]
+              },
+              "kind": {
+                "type": "path",
+                "path": {
+                  "subpaths": [
+                    {
+                      "anchors": [
+                        {
+                          "p": [
+                            126.11000061035156,
+                            42.41999816894531
+                          ]
+                        },
+                        {
+                          "p": [
+                            130.8800048828125,
+                            18.889999389648438
+                          ]
+                        }
+                      ],
+                      "closed": false
+                    }
+                  ]
+                }
+              }
+            },
+            {
+              "id": 28,
+              "name": "Light-26",
+              "appearance": {
+                "items": [
+                  {
+                    "kind": "stroke",
+                    "paint": {
+                      "type": "solid",
+                      "color": {
+                        "model": "rgb",
+                        "r": 0.6,
+                        "g": 0.38431373,
+                        "b": 0.23921569
+                      }
+                    },
+                    "width": 1.2799999713897705,
+                    "cap": "Round",
+                    "miter_limit": 4.0
+                  }
+                ]
+              },
+              "kind": {
+                "type": "path",
+                "path": {
+                  "subpaths": [
+                    {
+                      "anchors": [
+                        {
+                          "p": [
+                            130.72000122070312,
+                            43.5099983215332
+                          ]
+                        },
+                        {
+                          "p": [
+                            140.1999969482422,
+                            8.779999732971191
+                          ]
+                        }
+                      ],
+                      "closed": false
+                    }
+                  ]
+                }
+              }
+            },
+            {
+              "id": 29,
+              "name": "Light-27",
+              "appearance": {
+                "items": [
+                  {
+                    "kind": "stroke",
+                    "paint": {
+                      "type": "solid",
+                      "color": {
+                        "model": "rgb",
+                        "r": 0.6,
+                        "g": 0.38431373,
+                        "b": 0.23921569
+                      }
+                    },
+                    "width": 1.0399999618530273,
+                    "cap": "Round",
+                    "miter_limit": 4.0
+                  }
+                ]
+              },
+              "kind": {
+                "type": "path",
+                "path": {
+                  "subpaths": [
+                    {
+                      "anchors": [
+                        {
+                          "p": [
+                            135.24000549316406,
+                            44.90999984741211
+                          ]
+                        },
+                        {
+                          "p": [
+                            143.08999633789062,
+                            22.229999542236328
+                          ]
+                        }
+                      ],
+                      "closed": false
+                    }
+                  ]
+                }
+              }
+            },
+            {
+              "id": 30,
+              "name": "Light-28",
+              "appearance": {
+                "items": [
+                  {
+                    "kind": "stroke",
+                    "paint": {
+                      "type": "solid",
+                      "color": {
+                        "model": "rgb",
+                        "r": 0.6,
+                        "g": 0.38431373,
+                        "b": 0.23921569
+                      }
+                    },
+                    "width": 1.2799999713897705,
+                    "cap": "Round",
+                    "miter_limit": 4.0
+                  }
+                ]
+              },
+              "kind": {
+                "type": "path",
+                "path": {
+                  "subpaths": [
+                    {
+                      "anchors": [
+                        {
+                          "p": [
+                            139.66000366210938,
+                            46.61000061035156
+                          ]
+                        },
+                        {
+                          "p": [
+                            151.33999633789062,
+                            18.979999542236328
+                          ]
+                        }
+                      ],
+                      "closed": false
+                    }
+                  ]
+                }
+              }
+            },
+            {
+              "id": 31,
+              "name": "Light-29",
+              "appearance": {
+                "items": [
+                  {
+                    "kind": "stroke",
+                    "paint": {
+                      "type": "solid",
+                      "color": {
+                        "model": "rgb",
+                        "r": 0.6,
+                        "g": 0.38431373,
+                        "b": 0.23921569
+                      }
+                    },
+                    "width": 1.0399999618530273,
+                    "cap": "Round",
+                    "miter_limit": 4.0
+                  }
+                ]
+              },
+              "kind": {
+                "type": "path",
+                "path": {
+                  "subpaths": [
+                    {
+                      "anchors": [
+                        {
+                          "p": [
+                            143.9499969482422,
+                            48.599998474121094
+                          ]
+                        },
+                        {
+                          "p": [
+                            154.75,
+                            27.15999984741211
+                          ]
+                        }
+                      ],
+                      "closed": false
+                    }
+                  ]
+                }
+              }
+            },
+            {
+              "id": 32,
+              "name": "Light-30",
+              "appearance": {
+                "items": [
+                  {
+                    "kind": "stroke",
+                    "paint": {
+                      "type": "solid",
+                      "color": {
+                        "model": "rgb",
+                        "r": 0.6,
+                        "g": 0.38431373,
+                        "b": 0.23921569
+                      }
+                    },
+                    "width": 1.2799999713897705,
+                    "cap": "Round",
+                    "miter_limit": 4.0
+                  }
+                ]
+              },
+              "kind": {
+                "type": "path",
+                "path": {
+                  "subpaths": [
+                    {
+                      "anchors": [
+                        {
+                          "p": [
+                            148.11000061035156,
+                            50.869998931884766
+                          ]
+                        },
+                        {
+                          "p": [
+                            166.41000366210938,
+                            19.8700008392334
+                          ]
+                        }
+                      ],
+                      "closed": false
+                    }
+                  ]
+                }
+              }
+            },
+            {
+              "id": 33,
+              "name": "Light-31",
+              "appearance": {
+                "items": [
+                  {
+                    "kind": "stroke",
+                    "paint": {
+                      "type": "solid",
+                      "color": {
+                        "model": "rgb",
+                        "r": 0.6,
+                        "g": 0.38431373,
+                        "b": 0.23921569
+                      }
+                    },
+                    "width": 1.0399999618530273,
+                    "cap": "Round",
+                    "miter_limit": 4.0
+                  }
+                ]
+              },
+              "kind": {
+                "type": "path",
+                "path": {
+                  "subpaths": [
+                    {
+                      "anchors": [
+                        {
+                          "p": [
+                            152.10000610351562,
+                            53.40999984741211
+                          ]
+                        },
+                        {
+                          "p": [
+                            165.66000366210938,
+                            33.599998474121094
+                          ]
+                        }
+                      ],
+                      "closed": false
+                    }
+                  ]
+                }
+              }
+            },
+            {
+              "id": 34,
+              "name": "Light-32",
+              "appearance": {
+                "items": [
+                  {
+                    "kind": "stroke",
+                    "paint": {
+                      "type": "solid",
+                      "color": {
+                        "model": "rgb",
+                        "r": 0.6,
+                        "g": 0.38431373,
+                        "b": 0.23921569
+                      }
+                    },
+                    "width": 1.2799999713897705,
+                    "cap": "Round",
+                    "miter_limit": 4.0
+                  }
+                ]
+              },
+              "kind": {
+                "type": "path",
+                "path": {
+                  "subpaths": [
+                    {
+                      "anchors": [
+                        {
+                          "p": [
+                            155.9199981689453,
+                            56.209999084472656
+                          ]
+                        },
+                        {
+                          "p": [
+                            174.47000122070312,
+                            32.63999938964844
+                          ]
+                        }
+                      ],
+                      "closed": false
+                    }
+                  ]
+                }
+              }
+            },
+            {
+              "id": 35,
+              "name": "Light-33",
+              "appearance": {
+                "items": [
+                  {
+                    "kind": "stroke",
+                    "paint": {
+                      "type": "solid",
+                      "color": {
+                        "model": "rgb",
+                        "r": 0.6,
+                        "g": 0.38431373,
+                        "b": 0.23921569
+                      }
+                    },
+                    "width": 1.0399999618530273,
+                    "cap": "Round",
+                    "miter_limit": 4.0
+                  }
+                ]
+              },
+              "kind": {
+                "type": "path",
+                "path": {
+                  "subpaths": [
+                    {
+                      "anchors": [
+                        {
+                          "p": [
+                            159.5399932861328,
+                            59.2599983215332
+                          ]
+                        },
+                        {
+                          "p": [
+                            175.60000610351562,
+                            41.43000030517578
+                          ]
+                        }
+                      ],
+                      "closed": false
+                    }
+                  ]
+                }
+              }
+            },
+            {
+              "id": 36,
+              "name": "Light-34",
+              "appearance": {
+                "items": [
+                  {
+                    "kind": "stroke",
+                    "paint": {
+                      "type": "solid",
+                      "color": {
+                        "model": "rgb",
+                        "r": 0.6,
+                        "g": 0.38431373,
+                        "b": 0.23921569
+                      }
+                    },
+                    "width": 1.2799999713897705,
+                    "cap": "Round",
+                    "miter_limit": 4.0
+                  }
+                ]
+              },
+              "kind": {
+                "type": "path",
+                "path": {
+                  "subpaths": [
+                    {
+                      "anchors": [
+                        {
+                          "p": [
+                            162.94000244140625,
+                            62.54999923706055
+                          ]
+                        },
+                        {
+                          "p": [
+                            188.77999877929688,
+                            37.470001220703125
+                          ]
+                        }
+                      ],
+                      "closed": false
+                    }
+                  ]
+                }
+              }
+            },
+            {
+              "id": 37,
+              "name": "Light-35",
+              "appearance": {
+                "items": [
+                  {
+                    "kind": "stroke",
+                    "paint": {
+                      "type": "solid",
+                      "color": {
+                        "model": "rgb",
+                        "r": 0.6,
+                        "g": 0.38431373,
+                        "b": 0.23921569
+                      }
+                    },
+                    "width": 1.0399999618530273,
+                    "cap": "Round",
+                    "miter_limit": 4.0
+                  }
+                ]
+              },
+              "kind": {
+                "type": "path",
+                "path": {
+                  "subpaths": [
+                    {
+                      "anchors": [
+                        {
+                          "p": [
+                            166.1300048828125,
+                            66.05000305175781
+                          ]
+                        },
+                        {
+                          "p": [
+                            184.4199981689453,
+                            50.52000045776367
+                          ]
+                        }
+                      ],
+                      "closed": false
+                    }
+                  ]
+                }
+              }
+            },
+            {
+              "id": 38,
+              "name": "Light-36",
+              "appearance": {
+                "items": [
+                  {
+                    "kind": "stroke",
+                    "paint": {
+                      "type": "solid",
+                      "color": {
+                        "model": "rgb",
+                        "r": 0.6,
+                        "g": 0.38431373,
+                        "b": 0.23921569
+                      }
+                    },
+                    "width": 1.2799999713897705,
+                    "cap": "Round",
+                    "miter_limit": 4.0
+                  }
+                ]
+              },
+              "kind": {
+                "type": "path",
+                "path": {
+                  "subpaths": [
+                    {
+                      "anchors": [
+                        {
+                          "p": [
+                            169.07000732421875,
+                            69.76000213623047
+                          ]
+                        },
+                        {
+                          "p": [
+                            193.17999267578125,
+                            51.90999984741211
+                          ]
+                        }
+                      ],
+                      "closed": false
+                    }
+                  ]
+                }
+              }
+            },
+            {
+              "id": 39,
+              "name": "Light-37",
+              "appearance": {
+                "items": [
+                  {
+                    "kind": "stroke",
+                    "paint": {
+                      "type": "solid",
+                      "color": {
+                        "model": "rgb",
+                        "r": 0.6,
+                        "g": 0.38431373,
+                        "b": 0.23921569
+                      }
+                    },
+                    "width": 1.0399999618530273,
+                    "cap": "Round",
+                    "miter_limit": 4.0
+                  }
+                ]
+              },
+              "kind": {
+                "type": "path",
+                "path": {
+                  "subpaths": [
+                    {
+                      "anchors": [
+                        {
+                          "p": [
+                            171.75999450683594,
+                            73.66000366210938
+                          ]
+                        },
+                        {
+                          "p": [
+                            191.9600067138672,
+                            60.70000076293945
+                          ]
+                        }
+                      ],
+                      "closed": false
+                    }
+                  ]
+                }
+              }
+            },
+            {
+              "id": 40,
+              "name": "Light-38",
+              "appearance": {
+                "items": [
+                  {
+                    "kind": "stroke",
+                    "paint": {
+                      "type": "solid",
+                      "color": {
+                        "model": "rgb",
+                        "r": 0.6,
+                        "g": 0.38431373,
+                        "b": 0.23921569
+                      }
+                    },
+                    "width": 1.2799999713897705,
+                    "cap": "Round",
+                    "miter_limit": 4.0
+                  }
+                ]
+              },
+              "kind": {
+                "type": "path",
+                "path": {
+                  "subpaths": [
+                    {
+                      "anchors": [
+                        {
+                          "p": [
+                            174.17999267578125,
+                            77.72000122070312
+                          ]
+                        },
+                        {
+                          "p": [
+                            205.7100067138672,
+                            60.349998474121094
+                          ]
+                        }
+                      ],
+                      "closed": false
+                    }
+                  ]
+                }
+              }
+            },
+            {
+              "id": 41,
+              "name": "Light-39",
+              "appearance": {
+                "items": [
+                  {
+                    "kind": "stroke",
+                    "paint": {
+                      "type": "solid",
+                      "color": {
+                        "model": "rgb",
+                        "r": 0.6,
+                        "g": 0.38431373,
+                        "b": 0.23921569
+                      }
+                    },
+                    "width": 1.0399999618530273,
+                    "cap": "Round",
+                    "miter_limit": 4.0
+                  }
+                ]
+              },
+              "kind": {
+                "type": "path",
+                "path": {
+                  "subpaths": [
+                    {
+                      "anchors": [
+                        {
+                          "p": [
+                            176.32000732421875,
+                            81.94000244140625
+                          ]
+                        },
+                        {
+                          "p": [
+                            198.07000732421875,
+                            71.77999877929688
+                          ]
+                        }
+                      ],
+                      "closed": false
+                    }
+                  ]
+                }
+              }
+            },
+            {
+              "id": 42,
+              "name": "Light-40",
+              "appearance": {
+                "items": [
+                  {
+                    "kind": "stroke",
+                    "paint": {
+                      "type": "solid",
+                      "color": {
+                        "model": "rgb",
+                        "r": 0.6,
+                        "g": 0.38431373,
+                        "b": 0.23921569
+                      }
+                    },
+                    "width": 1.2799999713897705,
+                    "cap": "Round",
+                    "miter_limit": 4.0
+                  }
+                ]
+              },
+              "kind": {
+                "type": "path",
+                "path": {
+                  "subpaths": [
+                    {
+                      "anchors": [
+                        {
+                          "p": [
+                            178.17999267578125,
+                            86.30000305175781
+                          ]
+                        },
+                        {
+                          "p": [
+                            206.14999389648438,
+                            75.44000244140625
+                          ]
+                        }
+                      ],
+                      "closed": false
+                    }
+                  ]
+                }
+              }
+            },
+            {
+              "id": 43,
+              "name": "Light-41",
+              "appearance": {
+                "items": [
+                  {
+                    "kind": "stroke",
+                    "paint": {
+                      "type": "solid",
+                      "color": {
+                        "model": "rgb",
+                        "r": 0.6,
+                        "g": 0.38431373,
+                        "b": 0.23921569
+                      }
+                    },
+                    "width": 1.0399999618530273,
+                    "cap": "Round",
+                    "miter_limit": 4.0
+                  }
+                ]
+              },
+              "kind": {
+                "type": "path",
+                "path": {
+                  "subpaths": [
+                    {
+                      "anchors": [
+                        {
+                          "p": [
+                            179.75,
+                            90.76000213623047
+                          ]
+                        },
+                        {
+                          "p": [
+                            202.64999389648438,
+                            83.58999633789062
+                          ]
+                        }
+                      ],
+                      "closed": false
+                    }
+                  ]
+                }
+              }
+            },
+            {
+              "id": 44,
+              "name": "Light-42",
+              "appearance": {
+                "items": [
+                  {
+                    "kind": "stroke",
+                    "paint": {
+                      "type": "solid",
+                      "color": {
+                        "model": "rgb",
+                        "r": 0.6,
+                        "g": 0.38431373,
+                        "b": 0.23921569
+                      }
+                    },
+                    "width": 1.2799999713897705,
+                    "cap": "Round",
+                    "miter_limit": 4.0
+                  }
+                ]
+              },
+              "kind": {
+                "type": "path",
+                "path": {
+                  "subpaths": [
+                    {
+                      "anchors": [
+                        {
+                          "p": [
+                            181.00999450683594,
+                            95.33000183105469
+                          ]
+                        },
+                        {
+                          "p": [
+                            216.00999450683594,
+                            86.87000274658203
+                          ]
+                        }
+                      ],
+                      "closed": false
+                    }
+                  ]
+                }
+              }
+            },
+            {
+              "id": 45,
+              "name": "Light-43",
+              "appearance": {
+                "items": [
+                  {
+                    "kind": "stroke",
+                    "paint": {
+                      "type": "solid",
+                      "color": {
+                        "model": "rgb",
+                        "r": 0.6,
+                        "g": 0.38431373,
+                        "b": 0.23921569
+                      }
+                    },
+                    "width": 1.0399999618530273,
+                    "cap": "Round",
+                    "miter_limit": 4.0
+                  }
+                ]
+              },
+              "kind": {
+                "type": "path",
+                "path": {
+                  "subpaths": [
+                    {
+                      "anchors": [
+                        {
+                          "p": [
+                            181.97000122070312,
+                            99.95999908447266
+                          ]
+                        },
+                        {
+                          "p": [
+                            205.6199951171875,
+                            95.88999938964844
+                          ]
+                        }
+                      ],
+                      "closed": false
+                    }
+                  ]
+                }
+              }
+            },
+            {
+              "id": 46,
+              "name": "Light-44",
+              "appearance": {
+                "items": [
+                  {
+                    "kind": "stroke",
+                    "paint": {
+                      "type": "solid",
+                      "color": {
+                        "model": "rgb",
+                        "r": 0.6,
+                        "g": 0.38431373,
+                        "b": 0.23921569
+                      }
+                    },
+                    "width": 1.2799999713897705,
+                    "cap": "Round",
+                    "miter_limit": 4.0
+                  }
+                ]
+              },
+              "kind": {
+                "type": "path",
+                "path": {
+                  "subpaths": [
+                    {
+                      "anchors": [
+                        {
+                          "p": [
+                            182.6199951171875,
+                            104.6500015258789
+                          ]
+                        },
+                        {
+                          "p": [
+                            212.4600067138672,
+                            101.55000305175781
+                          ]
+                        }
+                      ],
+                      "closed": false
+                    }
+                  ]
+                }
+              }
+            },
+            {
+              "id": 47,
+              "name": "Sun",
+              "appearance": {
+                "items": [
+                  {
+                    "kind": "fill",
+                    "paint": {
+                      "type": "solid",
+                      "color": {
+                        "model": "rgb",
+                        "r": 0.95686275,
+                        "g": 0.69803923,
+                        "b": 0.4509804
+                      }
+                    }
+                  }
+                ]
+              },
+              "kind": {
+                "type": "path",
+                "path": {
+                  "subpaths": [
+                    {
+                      "anchors": [
+                        {
+                          "p": [
+                            46.0,
+                            100.0
+                          ],
+                          "in": [
+                            68.0,
+                            98.66666666666667
+                          ],
+                          "out": [
+                            51.60340118408203,
+                            67.9321517944336
+                          ]
+                        },
+                        {
+                          "p": [
+                            112.0,
+                            44.532562255859375
+                          ],
+                          "in": [
+                            79.44628143310547,
+                            44.532562255859375
+                          ],
+                          "out": [
+                            144.55372619628906,
+                            44.532562255859375
+                          ],
+                          "kind": "Smooth"
+                        },
+                        {
+                          "p": [
+                            178.0,
+                            100.0
+                          ],
+                          "in": [
+                            172.3966064453125,
+                            67.9321517944336
+                          ],
+                          "out": [
+                            154.66666666666666,
+                            97.33333333333333
+                          ]
+                        },
+                        {
+                          "p": [
+                            109.0,
+                            106.0
+                          ],
+                          "in": [
+                            131.66666666666666,
+                            99.33333333333333
+                          ],
+                          "out": [
+                            89.0,
+                            100.66666666666667
+                          ]
+                        }
+                      ],
+                      "closed": true
+                    }
+                  ]
+                }
+              }
+            }
+          ]
+        }
+      },
+      {
+        "id": 54,
+        "name": "WheatField",
+        "kind": {
+          "type": "layer",
+          "color": {
+            "Preset": 1
+          },
+          "template": false,
+          "printable": true,
+          "children": [
+            {
+              "id": 49,
+              "name": "Wheat",
+              "appearance": {
+                "items": [
+                  {
+                    "kind": "fill",
+                    "paint": {
+                      "type": "solid",
+                      "color": {
+                        "model": "rgb",
+                        "r": 0.7372549,
+                        "g": 0.3882353,
+                        "b": 0.21568628
+                      }
+                    }
+                  }
+                ]
+              },
+              "kind": {
+                "type": "path",
+                "path": {
+                  "subpaths": [
+                    {
+                      "anchors": [
+                        {
+                          "p": [
+                            5.0,
+                            125.0
+                          ],
+                          "out": [
+                            37.666666666666664,
+                            99.66666666666667
+                          ]
+                        },
+                        {
+                          "p": [
+                            124.0,
+                            115.0
+                          ],
+                          "in": [
+                            77.33333333333334,
+                            96.33333333333334
+                          ]
+                        },
+                        {
+                          "p": [
+                            93.0,
+                            132.0
+                          ],
+                          "out": [
+                            68.33333333333334,
+                            124.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            5.0,
+                            137.0
+                          ],
+                          "in": [
+                            39.0,
+                            125.66666666666667
+                          ]
+                        }
+                      ],
+                      "closed": true
+                    }
+                  ]
+                }
+              }
+            },
+            {
+              "id": 50,
+              "name": "Harvest-0",
+              "appearance": {
+                "items": [
+                  {
+                    "kind": "stroke",
+                    "paint": {
+                      "type": "solid",
+                      "color": {
+                        "model": "rgb",
+                        "r": 1.0,
+                        "g": 0.7490196,
+                        "b": 0.48235294
+                      }
+                    },
+                    "width": 1.75,
+                    "cap": "Round",
+                    "miter_limit": 4.0
+                  }
+                ]
+              },
+              "kind": {
+                "type": "path",
+                "path": {
+                  "subpaths": [
+                    {
+                      "anchors": [
+                        {
+                          "p": [
+                            6.0,
+                            128.0
+                          ],
+                          "out": [
+                            36.0,
+                            105.33333333333334
+                          ]
+                        },
+                        {
+                          "p": [
+                            119.0,
+                            115.0
+                          ],
+                          "in": [
+                            73.66666666666667,
+                            101.0
+                          ]
+                        }
+                      ],
+                      "closed": false
+                    }
+                  ]
+                }
+              }
+            },
+            {
+              "id": 51,
+              "name": "Harvest-1",
+              "appearance": {
+                "items": [
+                  {
+                    "kind": "stroke",
+                    "paint": {
+                      "type": "solid",
+                      "color": {
+                        "model": "rgb",
+                        "r": 1.0,
+                        "g": 0.7490196,
+                        "b": 0.48235294
+                      }
+                    },
+                    "width": 1.75,
+                    "cap": "Round",
+                    "miter_limit": 4.0
+                  }
+                ]
+              },
+              "kind": {
+                "type": "path",
+                "path": {
+                  "subpaths": [
+                    {
+                      "anchors": [
+                        {
+                          "p": [
+                            6.0,
+                            132.39999389648438
+                          ],
+                          "out": [
+                            36.0,
+                            111.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            112.0,
+                            119.4000015258789
+                          ],
+                          "in": [
+                            71.33333333333334,
+                            106.66666920979817
+                          ]
+                        }
+                      ],
+                      "closed": false
+                    }
+                  ]
+                }
+              }
+            },
+            {
+              "id": 52,
+              "name": "Harvest-2",
+              "appearance": {
+                "items": [
+                  {
+                    "kind": "stroke",
+                    "paint": {
+                      "type": "solid",
+                      "color": {
+                        "model": "rgb",
+                        "r": 1.0,
+                        "g": 0.7490196,
+                        "b": 0.48235294
+                      }
+                    },
+                    "width": 1.75,
+                    "cap": "Round",
+                    "miter_limit": 4.0
+                  }
+                ]
+              },
+              "kind": {
+                "type": "path",
+                "path": {
+                  "subpaths": [
+                    {
+                      "anchors": [
+                        {
+                          "p": [
+                            6.0,
+                            136.8000030517578
+                          ],
+                          "out": [
+                            36.0,
+                            116.66666666666667
+                          ]
+                        },
+                        {
+                          "p": [
+                            105.0,
+                            123.80000305175781
+                          ],
+                          "in": [
+                            69.0,
+                            112.33333333333333
+                          ]
+                        }
+                      ],
+                      "closed": false
+                    }
+                  ]
+                }
+              }
+            },
+            {
+              "id": 53,
+              "name": "Harvest-3",
+              "appearance": {
+                "items": [
+                  {
+                    "kind": "stroke",
+                    "paint": {
+                      "type": "solid",
+                      "color": {
+                        "model": "rgb",
+                        "r": 1.0,
+                        "g": 0.7490196,
+                        "b": 0.48235294
+                      }
+                    },
+                    "width": 1.75,
+                    "cap": "Round",
+                    "miter_limit": 4.0
+                  }
+                ]
+              },
+              "kind": {
+                "type": "path",
+                "path": {
+                  "subpaths": [
+                    {
+                      "anchors": [
+                        {
+                          "p": [
+                            6.0,
+                            141.1999969482422
+                          ],
+                          "out": [
+                            36.0,
+                            122.33333333333334
+                          ]
+                        },
+                        {
+                          "p": [
+                            98.0,
+                            128.1999969482422
+                          ],
+                          "in": [
+                            66.66666666666667,
+                            118.0
+                          ]
+                        }
+                      ],
+                      "closed": false
+                    }
+                  ]
+                }
+              }
+            }
+          ]
+        }
+      },
+      {
+        "id": 63,
+        "name": "MeadowRows",
+        "kind": {
+          "type": "layer",
+          "color": {
+            "Preset": 2
+          },
+          "template": false,
+          "printable": true,
+          "children": [
+            {
+              "id": 55,
+              "name": "Meadow",
+              "appearance": {
+                "items": [
+                  {
+                    "kind": "fill",
+                    "paint": {
+                      "type": "solid",
+                      "color": {
+                        "model": "rgb",
+                        "r": 0.15294118,
+                        "g": 0.36078432,
+                        "b": 0.3019608
+                      }
+                    }
+                  }
+                ]
+              },
+              "kind": {
+                "type": "path",
+                "path": {
+                  "subpaths": [
+                    {
+                      "anchors": [
+                        {
+                          "p": [
+                            72.0,
+                            131.0
+                          ],
+                          "in": [
+                            120.0,
+                            129.66666666666666
+                          ],
+                          "out": [
+                            127.33333333333333,
+                            103.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            217.0,
+                            113.0
+                          ],
+                          "in": [
+                            175.66666666666669,
+                            97.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            217.0,
+                            159.0
+                          ],
+                          "out": [
+                            168.33333333333334,
+                            139.0
+                          ]
+                        }
+                      ],
+                      "closed": true
+                    }
+                  ]
+                }
+              }
+            },
+            {
+              "id": 56,
+              "name": "Grass-0",
+              "appearance": {
+                "items": [
+                  {
+                    "kind": "stroke",
+                    "paint": {
+                      "type": "solid",
+                      "color": {
+                        "model": "rgb",
+                        "r": 0.47058824,
+                        "g": 0.7490196,
+                        "b": 0.6156863
+                      }
+                    },
+                    "width": 1.7000000476837158,
+                    "cap": "Round",
+                    "miter_limit": 4.0
+                  }
+                ]
+              },
+              "kind": {
+                "type": "path",
+                "path": {
+                  "subpaths": [
+                    {
+                      "anchors": [
+                        {
+                          "p": [
+                            83.0,
+                            129.0
+                          ],
+                          "out": [
+                            132.33333333333331,
+                            105.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            216.0,
+                            116.0
+                          ],
+                          "in": [
+                            176.66666666666669,
+                            100.66666666666667
+                          ]
+                        }
+                      ],
+                      "closed": false
+                    }
+                  ]
+                }
+              }
+            },
+            {
+              "id": 57,
+              "name": "Grass-1",
+              "appearance": {
+                "items": [
+                  {
+                    "kind": "stroke",
+                    "paint": {
+                      "type": "solid",
+                      "color": {
+                        "model": "rgb",
+                        "r": 0.47058824,
+                        "g": 0.7490196,
+                        "b": 0.6156863
+                      }
+                    },
+                    "width": 1.7000000476837158,
+                    "cap": "Round",
+                    "miter_limit": 4.0
+                  }
+                ]
+              },
+              "kind": {
+                "type": "path",
+                "path": {
+                  "subpaths": [
+                    {
+                      "anchors": [
+                        {
+                          "p": [
+                            98.0,
+                            129.86000061035156
+                          ],
+                          "out": [
+                            142.0,
+                            109.62000020345053
+                          ]
+                        },
+                        {
+                          "p": [
+                            216.0,
+                            122.5
+                          ],
+                          "in": [
+                            181.33333333333334,
+                            107.16666666666667
+                          ]
+                        }
+                      ],
+                      "closed": false
+                    }
+                  ]
+                }
+              }
+            },
+            {
+              "id": 58,
+              "name": "Grass-2",
+              "appearance": {
+                "items": [
+                  {
+                    "kind": "stroke",
+                    "paint": {
+                      "type": "solid",
+                      "color": {
+                        "model": "rgb",
+                        "r": 0.47058824,
+                        "g": 0.7490196,
+                        "b": 0.6156863
+                      }
+                    },
+                    "width": 1.7000000476837158,
+                    "cap": "Round",
+                    "miter_limit": 4.0
+                  }
+                ]
+              },
+              "kind": {
+                "type": "path",
+                "path": {
+                  "subpaths": [
+                    {
+                      "anchors": [
+                        {
+                          "p": [
+                            113.0,
+                            130.72000122070312
+                          ],
+                          "out": [
+                            151.66666666666666,
+                            114.24000040690105
+                          ]
+                        },
+                        {
+                          "p": [
+                            216.0,
+                            129.0
+                          ],
+                          "in": [
+                            186.0,
+                            113.66666666666667
+                          ]
+                        }
+                      ],
+                      "closed": false
+                    }
+                  ]
+                }
+              }
+            },
+            {
+              "id": 59,
+              "name": "Grass-3",
+              "appearance": {
+                "items": [
+                  {
+                    "kind": "stroke",
+                    "paint": {
+                      "type": "solid",
+                      "color": {
+                        "model": "rgb",
+                        "r": 0.47058824,
+                        "g": 0.7490196,
+                        "b": 0.6156863
+                      }
+                    },
+                    "width": 1.7000000476837158,
+                    "cap": "Round",
+                    "miter_limit": 4.0
+                  }
+                ]
+              },
+              "kind": {
+                "type": "path",
+                "path": {
+                  "subpaths": [
+                    {
+                      "anchors": [
+                        {
+                          "p": [
+                            128.0,
+                            131.5800018310547
+                          ],
+                          "out": [
+                            161.33333333333331,
+                            118.86000061035156
+                          ]
+                        },
+                        {
+                          "p": [
+                            216.0,
+                            135.5
+                          ],
+                          "in": [
+                            190.66666666666666,
+                            120.16666666666667
+                          ]
+                        }
+                      ],
+                      "closed": false
+                    }
+                  ]
+                }
+              }
+            },
+            {
+              "id": 60,
+              "name": "Grass-4",
+              "appearance": {
+                "items": [
+                  {
+                    "kind": "stroke",
+                    "paint": {
+                      "type": "solid",
+                      "color": {
+                        "model": "rgb",
+                        "r": 0.47058824,
+                        "g": 0.7490196,
+                        "b": 0.6156863
+                      }
+                    },
+                    "width": 1.7000000476837158,
+                    "cap": "Round",
+                    "miter_limit": 4.0
+                  }
+                ]
+              },
+              "kind": {
+                "type": "path",
+                "path": {
+                  "subpaths": [
+                    {
+                      "anchors": [
+                        {
+                          "p": [
+                            143.0,
+                            132.44000244140625
+                          ],
+                          "out": [
+                            171.0,
+                            123.48000081380208
+                          ]
+                        },
+                        {
+                          "p": [
+                            216.0,
+                            142.0
+                          ],
+                          "in": [
+                            195.33333333333334,
+                            126.66666666666667
+                          ]
+                        }
+                      ],
+                      "closed": false
+                    }
+                  ]
+                }
+              }
+            },
+            {
+              "id": 61,
+              "name": "Grass-5",
+              "appearance": {
+                "items": [
+                  {
+                    "kind": "stroke",
+                    "paint": {
+                      "type": "solid",
+                      "color": {
+                        "model": "rgb",
+                        "r": 0.47058824,
+                        "g": 0.7490196,
+                        "b": 0.6156863
+                      }
+                    },
+                    "width": 1.7000000476837158,
+                    "cap": "Round",
+                    "miter_limit": 4.0
+                  }
+                ]
+              },
+              "kind": {
+                "type": "path",
+                "path": {
+                  "subpaths": [
+                    {
+                      "anchors": [
+                        {
+                          "p": [
+                            158.0,
+                            133.3000030517578
+                          ],
+                          "out": [
+                            180.66666666666666,
+                            128.1000010172526
+                          ]
+                        },
+                        {
+                          "p": [
+                            216.0,
+                            148.5
+                          ],
+                          "in": [
+                            200.0,
+                            133.16666666666666
+                          ]
+                        }
+                      ],
+                      "closed": false
+                    }
+                  ]
+                }
+              }
+            },
+            {
+              "id": 62,
+              "name": "Grass-6",
+              "appearance": {
+                "items": [
+                  {
+                    "kind": "stroke",
+                    "paint": {
+                      "type": "solid",
+                      "color": {
+                        "model": "rgb",
+                        "r": 0.47058824,
+                        "g": 0.7490196,
+                        "b": 0.6156863
+                      }
+                    },
+                    "width": 1.7000000476837158,
+                    "cap": "Round",
+                    "miter_limit": 4.0
+                  }
+                ]
+              },
+              "kind": {
+                "type": "path",
+                "path": {
+                  "subpaths": [
+                    {
+                      "anchors": [
+                        {
+                          "p": [
+                            173.0,
+                            134.16000366210938
+                          ],
+                          "out": [
+                            190.33333333333334,
+                            132.72000122070312
+                          ]
+                        },
+                        {
+                          "p": [
+                            216.0,
+                            155.0
+                          ],
+                          "in": [
+                            204.66666666666666,
+                            139.66666666666666
+                          ]
+                        }
+                      ],
+                      "closed": false
+                    }
+                  ]
+                }
+              }
+            }
+          ]
+        }
+      },
+      {
+        "id": 76,
+        "name": "CropRows",
+        "kind": {
+          "type": "layer",
+          "color": {
+            "Preset": 3
+          },
+          "template": false,
+          "printable": true,
+          "children": [
+            {
+              "id": 64,
+              "name": "Horizon",
+              "appearance": {
+                "items": [
+                  {
+                    "kind": "stroke",
+                    "paint": {
+                      "type": "solid",
+                      "color": {
+                        "model": "rgb",
+                        "r": 0.9882353,
+                        "g": 0.80784315,
+                        "b": 0.54901963
+                      }
+                    },
+                    "width": 2.5999999046325684,
+                    "cap": "Round",
+                    "miter_limit": 4.0
+                  }
+                ]
+              },
+              "kind": {
+                "type": "path",
+                "path": {
+                  "subpaths": [
+                    {
+                      "anchors": [
+                        {
+                          "p": [
+                            5.0,
+                            140.0
+                          ],
+                          "out": [
+                            72.0,
+                            123.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            217.0,
+                            163.0
+                          ],
+                          "in": [
+                            139.0,
+                            152.0
+                          ]
+                        }
+                      ],
+                      "closed": false
+                    }
+                  ]
+                }
+              }
+            },
+            {
+              "id": 65,
+              "name": "Row-0",
+              "appearance": {
+                "items": [
+                  {
+                    "kind": "stroke",
+                    "paint": {
+                      "type": "solid",
+                      "color": {
+                        "model": "rgb",
+                        "r": 0.9882353,
+                        "g": 0.80784315,
+                        "b": 0.54901963
+                      }
+                    },
+                    "width": 2.5199999809265137,
+                    "cap": "Round",
+                    "miter_limit": 4.0
+                  }
+                ]
+              },
+              "kind": {
+                "type": "path",
+                "path": {
+                  "subpaths": [
+                    {
+                      "anchors": [
+                        {
+                          "p": [
+                            12.0,
+                            138.60000610351562
+                          ],
+                          "out": [
+                            38.0,
+                            143.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            11.0,
+                            167.0
+                          ],
+                          "in": [
+                            26.0,
+                            156.0
+                          ]
+                        }
+                      ],
+                      "closed": false
+                    }
+                  ]
+                }
+              }
+            },
+            {
+              "id": 66,
+              "name": "Row-1",
+              "appearance": {
+                "items": [
+                  {
+                    "kind": "stroke",
+                    "paint": {
+                      "type": "solid",
+                      "color": {
+                        "model": "rgb",
+                        "r": 0.92156863,
+                        "g": 0.6156863,
+                        "b": 0.34509805
+                      }
+                    },
+                    "width": 2.5199999809265137,
+                    "cap": "Round",
+                    "miter_limit": 4.0
+                  }
+                ]
+              },
+              "kind": {
+                "type": "path",
+                "path": {
+                  "subpaths": [
+                    {
+                      "anchors": [
+                        {
+                          "p": [
+                            20.200000762939453,
+                            137.8699951171875
+                          ],
+                          "out": [
+                            46.20000076293945,
+                            143.1999969482422
+                          ]
+                        },
+                        {
+                          "p": [
+                            30.100000381469727,
+                            177.0
+                          ],
+                          "in": [
+                            39.79999923706055,
+                            162.9199981689453
+                          ]
+                        }
+                      ],
+                      "closed": false
+                    }
+                  ]
+                }
+              }
+            },
+            {
+              "id": 67,
+              "name": "Row-2",
+              "appearance": {
+                "items": [
+                  {
+                    "kind": "stroke",
+                    "paint": {
+                      "type": "solid",
+                      "color": {
+                        "model": "rgb",
+                        "r": 0.9882353,
+                        "g": 0.80784315,
+                        "b": 0.54901963
+                      }
+                    },
+                    "width": 2.5199999809265137,
+                    "cap": "Round",
+                    "miter_limit": 4.0
+                  }
+                ]
+              },
+              "kind": {
+                "type": "path",
+                "path": {
+                  "subpaths": [
+                    {
+                      "anchors": [
+                        {
+                          "p": [
+                            28.399999618530273,
+                            137.24000549316406
+                          ],
+                          "out": [
+                            54.400001525878906,
+                            143.39999389648438
+                          ]
+                        },
+                        {
+                          "p": [
+                            49.20000076293945,
+                            186.05999755859375
+                          ],
+                          "in": [
+                            53.599998474121094,
+                            169.1699981689453
+                          ]
+                        }
+                      ],
+                      "closed": false
+                    }
+                  ]
+                }
+              }
+            },
+            {
+              "id": 68,
+              "name": "Row-3",
+              "appearance": {
+                "items": [
+                  {
+                    "kind": "stroke",
+                    "paint": {
+                      "type": "solid",
+                      "color": {
+                        "model": "rgb",
+                        "r": 0.92156863,
+                        "g": 0.6156863,
+                        "b": 0.34509805
+                      }
+                    },
+                    "width": 2.5199999809265137,
+                    "cap": "Round",
+                    "miter_limit": 4.0
+                  }
+                ]
+              },
+              "kind": {
+                "type": "path",
+                "path": {
+                  "subpaths": [
+                    {
+                      "anchors": [
+                        {
+                          "p": [
+                            36.599998474121094,
+                            136.77000427246094
+                          ],
+                          "out": [
+                            62.599998474121094,
+                            143.60000610351562
+                          ]
+                        },
+                        {
+                          "p": [
+                            68.30000305175781,
+                            193.3300018310547
+                          ],
+                          "in": [
+                            67.4000015258789,
+                            174.1199951171875
+                          ]
+                        }
+                      ],
+                      "closed": false
+                    }
+                  ]
+                }
+              }
+            },
+            {
+              "id": 69,
+              "name": "Row-4",
+              "appearance": {
+                "items": [
+                  {
+                    "kind": "stroke",
+                    "paint": {
+                      "type": "solid",
+                      "color": {
+                        "model": "rgb",
+                        "r": 0.9882353,
+                        "g": 0.80784315,
+                        "b": 0.54901963
+                      }
+                    },
+                    "width": 2.5199999809265137,
+                    "cap": "Round",
+                    "miter_limit": 4.0
+                  }
+                ]
+              },
+              "kind": {
+                "type": "path",
+                "path": {
+                  "subpaths": [
+                    {
+                      "anchors": [
+                        {
+                          "p": [
+                            44.79999923706055,
+                            136.5500030517578
+                          ],
+                          "out": [
+                            70.80000305175781,
+                            143.8000030517578
+                          ]
+                        },
+                        {
+                          "p": [
+                            87.4000015258789,
+                            198.1199951171875
+                          ],
+                          "in": [
+                            81.19999694824219,
+                            177.3000030517578
+                          ]
+                        }
+                      ],
+                      "closed": false
+                    }
+                  ]
+                }
+              }
+            },
+            {
+              "id": 70,
+              "name": "Row-5",
+              "appearance": {
+                "items": [
+                  {
+                    "kind": "stroke",
+                    "paint": {
+                      "type": "solid",
+                      "color": {
+                        "model": "rgb",
+                        "r": 0.92156863,
+                        "g": 0.6156863,
+                        "b": 0.34509805
+                      }
+                    },
+                    "width": 2.5199999809265137,
+                    "cap": "Round",
+                    "miter_limit": 4.0
+                  }
+                ]
+              },
+              "kind": {
+                "type": "path",
+                "path": {
+                  "subpaths": [
+                    {
+                      "anchors": [
+                        {
+                          "p": [
+                            53.0,
+                            136.60000610351562
+                          ],
+                          "out": [
+                            79.0,
+                            144.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            106.5,
+                            199.97999572753906
+                          ],
+                          "in": [
+                            95.0,
+                            178.39999389648438
+                          ]
+                        }
+                      ],
+                      "closed": false
+                    }
+                  ]
+                }
+              }
+            },
+            {
+              "id": 71,
+              "name": "Row-6",
+              "appearance": {
+                "items": [
+                  {
+                    "kind": "stroke",
+                    "paint": {
+                      "type": "solid",
+                      "color": {
+                        "model": "rgb",
+                        "r": 0.9882353,
+                        "g": 0.80784315,
+                        "b": 0.54901963
+                      }
+                    },
+                    "width": 2.5199999809265137,
+                    "cap": "Round",
+                    "miter_limit": 4.0
+                  }
+                ]
+              },
+              "kind": {
+                "type": "path",
+                "path": {
+                  "subpaths": [
+                    {
+                      "anchors": [
+                        {
+                          "p": [
+                            61.20000076293945,
+                            136.9499969482422
+                          ],
+                          "out": [
+                            87.19999694824219,
+                            144.1999969482422
+                          ]
+                        },
+                        {
+                          "p": [
+                            125.5999984741211,
+                            198.75
+                          ],
+                          "in": [
+                            108.80000305175781,
+                            177.3000030517578
+                          ]
+                        }
+                      ],
+                      "closed": false
+                    }
+                  ]
+                }
+              }
+            },
+            {
+              "id": 72,
+              "name": "Row-7",
+              "appearance": {
+                "items": [
+                  {
+                    "kind": "stroke",
+                    "paint": {
+                      "type": "solid",
+                      "color": {
+                        "model": "rgb",
+                        "r": 0.92156863,
+                        "g": 0.6156863,
+                        "b": 0.34509805
+                      }
+                    },
+                    "width": 2.5199999809265137,
+                    "cap": "Round",
+                    "miter_limit": 4.0
+                  }
+                ]
+              },
+              "kind": {
+                "type": "path",
+                "path": {
+                  "subpaths": [
+                    {
+                      "anchors": [
+                        {
+                          "p": [
+                            69.4000015258789,
+                            137.57000732421875
+                          ],
+                          "out": [
+                            95.4000015258789,
+                            144.39999389648438
+                          ]
+                        },
+                        {
+                          "p": [
+                            144.6999969482422,
+                            194.52000427246094
+                          ],
+                          "in": [
+                            122.5999984741211,
+                            174.1199951171875
+                          ]
+                        }
+                      ],
+                      "closed": false
+                    }
+                  ]
+                }
+              }
+            },
+            {
+              "id": 73,
+              "name": "Row-8",
+              "appearance": {
+                "items": [
+                  {
+                    "kind": "stroke",
+                    "paint": {
+                      "type": "solid",
+                      "color": {
+                        "model": "rgb",
+                        "r": 0.9882353,
+                        "g": 0.80784315,
+                        "b": 0.54901963
+                      }
+                    },
+                    "width": 2.5199999809265137,
+                    "cap": "Round",
+                    "miter_limit": 4.0
+                  }
+                ]
+              },
+              "kind": {
+                "type": "path",
+                "path": {
+                  "subpaths": [
+                    {
+                      "anchors": [
+                        {
+                          "p": [
+                            77.5999984741211,
+                            138.44000244140625
+                          ],
+                          "out": [
+                            103.5999984741211,
+                            144.60000610351562
+                          ]
+                        },
+                        {
+                          "p": [
+                            163.8000030517578,
+                            187.7100067138672
+                          ],
+                          "in": [
+                            136.39999389648438,
+                            169.1699981689453
+                          ]
+                        }
+                      ],
+                      "closed": false
+                    }
+                  ]
+                }
+              }
+            },
+            {
+              "id": 74,
+              "name": "Row-9",
+              "appearance": {
+                "items": [
+                  {
+                    "kind": "stroke",
+                    "paint": {
+                      "type": "solid",
+                      "color": {
+                        "model": "rgb",
+                        "r": 0.92156863,
+                        "g": 0.6156863,
+                        "b": 0.34509805
+                      }
+                    },
+                    "width": 2.5199999809265137,
+                    "cap": "Round",
+                    "miter_limit": 4.0
+                  }
+                ]
+              },
+              "kind": {
+                "type": "path",
+                "path": {
+                  "subpaths": [
+                    {
+                      "anchors": [
+                        {
+                          "p": [
+                            85.80000305175781,
+                            139.47000122070312
+                          ],
+                          "out": [
+                            111.80000305175781,
+                            144.8000030517578
+                          ]
+                        },
+                        {
+                          "p": [
+                            182.89999389648438,
+                            178.9600067138672
+                          ],
+                          "in": [
+                            150.1999969482422,
+                            162.9199981689453
+                          ]
+                        }
+                      ],
+                      "closed": false
+                    }
+                  ]
+                }
+              }
+            },
+            {
+              "id": 75,
+              "name": "Row-10",
+              "appearance": {
+                "items": [
+                  {
+                    "kind": "stroke",
+                    "paint": {
+                      "type": "solid",
+                      "color": {
+                        "model": "rgb",
+                        "r": 0.9882353,
+                        "g": 0.80784315,
+                        "b": 0.54901963
+                      }
+                    },
+                    "width": 2.5199999809265137,
+                    "cap": "Round",
+                    "miter_limit": 4.0
+                  }
+                ]
+              },
+              "kind": {
+                "type": "path",
+                "path": {
+                  "subpaths": [
+                    {
+                      "anchors": [
+                        {
+                          "p": [
+                            94.0,
+                            140.60000610351562
+                          ],
+                          "out": [
+                            120.0,
+                            145.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            202.0,
+                            169.07000732421875
+                          ],
+                          "in": [
+                            164.0,
+                            156.0
+                          ]
+                        }
+                      ],
+                      "closed": false
+                    }
+                  ]
+                }
+              }
+            }
+          ]
+        }
+      }
+    ],
+    "swatches": [
+      {
+        "name": "[None]",
+        "paint": {
+          "type": "none"
+        },
+        "global": false,
+        "spot": false
+      },
+      {
+        "name": "White",
+        "paint": {
+          "type": "solid",
+          "color": {
+            "model": "rgb",
+            "r": 1.0,
+            "g": 1.0,
+            "b": 1.0
+          }
+        },
+        "global": false,
+        "spot": false
+      },
+      {
+        "name": "Black",
+        "paint": {
+          "type": "solid",
+          "color": {
+            "model": "rgb",
+            "r": 0.0,
+            "g": 0.0,
+            "b": 0.0
+          }
+        },
+        "global": false,
+        "spot": false
+      },
+      {
+        "name": "Red",
+        "paint": {
+          "type": "solid",
+          "color": {
+            "model": "rgb",
+            "r": 0.92941177,
+            "g": 0.10980392,
+            "b": 0.14117648
+          }
+        },
+        "global": false,
+        "spot": false
+      },
+      {
+        "name": "Orange Red",
+        "paint": {
+          "type": "solid",
+          "color": {
+            "model": "rgb",
+            "r": 0.94509804,
+            "g": 0.3529412,
+            "b": 0.14117648
+          }
+        },
+        "global": false,
+        "spot": false
+      },
+      {
+        "name": "Orange",
+        "paint": {
+          "type": "solid",
+          "color": {
+            "model": "rgb",
+            "r": 0.96862745,
+            "g": 0.5764706,
+            "b": 0.11764706
+          }
+        },
+        "global": false,
+        "spot": false
+      },
+      {
+        "name": "Amber",
+        "paint": {
+          "type": "solid",
+          "color": {
+            "model": "rgb",
+            "r": 0.9843137,
+            "g": 0.6901961,
+            "b": 0.23137255
+          }
+        },
+        "global": false,
+        "spot": false
+      },
+      {
+        "name": "Yellow",
+        "paint": {
+          "type": "solid",
+          "color": {
+            "model": "rgb",
+            "r": 0.9882353,
+            "g": 0.93333334,
+            "b": 0.12941177
+          }
+        },
+        "global": false,
+        "spot": false
+      },
+      {
+        "name": "Yellow Green",
+        "paint": {
+          "type": "solid",
+          "color": {
+            "model": "rgb",
+            "r": 0.8509804,
+            "g": 0.8784314,
+            "b": 0.12941177
+          }
+        },
+        "global": false,
+        "spot": false
+      },
+      {
+        "name": "Lime",
+        "paint": {
+          "type": "solid",
+          "color": {
+            "model": "rgb",
+            "r": 0.54901963,
+            "g": 0.7764706,
+            "b": 0.24705882
+          }
+        },
+        "global": false,
+        "spot": false
+      },
+      {
+        "name": "Green",
+        "paint": {
+          "type": "solid",
+          "color": {
+            "model": "rgb",
+            "r": 0.22352941,
+            "g": 0.70980394,
+            "b": 0.2901961
+          }
+        },
+        "global": false,
+        "spot": false
+      },
+      {
+        "name": "Emerald",
+        "paint": {
+          "type": "solid",
+          "color": {
+            "model": "rgb",
+            "r": 0.0,
+            "g": 0.57254905,
+            "b": 0.27058825
+          }
+        },
+        "global": false,
+        "spot": false
+      },
+      {
+        "name": "Teal",
+        "paint": {
+          "type": "solid",
+          "color": {
+            "model": "rgb",
+            "r": 0.0,
+            "g": 0.40784314,
+            "b": 0.21568628
+          }
+        },
+        "global": false,
+        "spot": false
+      },
+      {
+        "name": "Aqua",
+        "paint": {
+          "type": "solid",
+          "color": {
+            "model": "rgb",
+            "r": 0.13333334,
+            "g": 0.70980394,
+            "b": 0.4509804
+          }
+        },
+        "global": false,
+        "spot": false
+      },
+      {
+        "name": "Cyan Green",
+        "paint": {
+          "type": "solid",
+          "color": {
+            "model": "rgb",
+            "r": 0.0,
+            "g": 0.6627451,
+            "b": 0.6156863
+          }
+        },
+        "global": false,
+        "spot": false
+      },
+      {
+        "name": "Cyan",
+        "paint": {
+          "type": "solid",
+          "color": {
+            "model": "rgb",
+            "r": 0.16078432,
+            "g": 0.67058825,
+            "b": 0.8862745
+          }
+        },
+        "global": false,
+        "spot": false
+      },
+      {
+        "name": "Azure",
+        "paint": {
+          "type": "solid",
+          "color": {
+            "model": "rgb",
+            "r": 0.0,
+            "g": 0.44313726,
+            "b": 0.7372549
+          }
+        },
+        "global": false,
+        "spot": false
+      },
+      {
+        "name": "Blue",
+        "paint": {
+          "type": "solid",
+          "color": {
+            "model": "rgb",
+            "r": 0.18039216,
+            "g": 0.19215687,
+            "b": 0.57254905
+          }
+        },
+        "global": false,
+        "spot": false
+      },
+      {
+        "name": "Indigo",
+        "paint": {
+          "type": "solid",
+          "color": {
+            "model": "rgb",
+            "r": 0.105882354,
+            "g": 0.078431375,
+            "b": 0.39215687
+          }
+        },
+        "global": false,
+        "spot": false
+      },
+      {
+        "name": "Violet",
+        "paint": {
+          "type": "solid",
+          "color": {
+            "model": "rgb",
+            "r": 0.4,
+            "g": 0.1764706,
+            "b": 0.5686275
+          }
+        },
+        "global": false,
+        "spot": false
+      },
+      {
+        "name": "Purple",
+        "paint": {
+          "type": "solid",
+          "color": {
+            "model": "rgb",
+            "r": 0.5764706,
+            "g": 0.15294118,
+            "b": 0.56078434
+          }
+        },
+        "global": false,
+        "spot": false
+      },
+      {
+        "name": "Magenta",
+        "paint": {
+          "type": "solid",
+          "color": {
+            "model": "rgb",
+            "r": 0.61960787,
+            "g": 0.0,
+            "b": 0.3647059
+          }
+        },
+        "global": false,
+        "spot": false
+      },
+      {
+        "name": "Rose",
+        "paint": {
+          "type": "solid",
+          "color": {
+            "model": "rgb",
+            "r": 0.83137256,
+            "g": 0.078431375,
+            "b": 0.3529412
+          }
+        },
+        "global": false,
+        "spot": false
+      },
+      {
+        "name": "Pink",
+        "paint": {
+          "type": "solid",
+          "color": {
+            "model": "rgb",
+            "r": 0.92941177,
+            "g": 0.11764706,
+            "b": 0.4745098
+          }
+        },
+        "global": false,
+        "spot": false
+      },
+      {
+        "name": "Brown",
+        "paint": {
+          "type": "solid",
+          "color": {
+            "model": "rgb",
+            "r": 0.78039217,
+            "g": 0.69803923,
+            "b": 0.6
+          }
+        },
+        "global": false,
+        "spot": false
+      },
+      {
+        "name": "Tan",
+        "paint": {
+          "type": "solid",
+          "color": {
+            "model": "rgb",
+            "r": 0.6,
+            "g": 0.5254902,
+            "b": 0.45882353
+          }
+        },
+        "global": false,
+        "spot": false
+      },
+      {
+        "name": "Coffee",
+        "paint": {
+          "type": "solid",
+          "color": {
+            "model": "rgb",
+            "r": 0.4509804,
+            "g": 0.3882353,
+            "b": 0.34117648
+          }
+        },
+        "global": false,
+        "spot": false
+      },
+      {
+        "name": "Chocolate",
+        "paint": {
+          "type": "solid",
+          "color": {
+            "model": "rgb",
+            "r": 0.3254902,
+            "g": 0.2784314,
+            "b": 0.25490198
+          }
+        },
+        "global": false,
+        "spot": false
+      },
+      {
+        "name": "Sand",
+        "paint": {
+          "type": "solid",
+          "color": {
+            "model": "rgb",
+            "r": 0.7764706,
+            "g": 0.6117647,
+            "b": 0.42745098
+          }
+        },
+        "global": false,
+        "spot": false
+      },
+      {
+        "name": "Copper",
+        "paint": {
+          "type": "solid",
+          "color": {
+            "model": "rgb",
+            "r": 0.6509804,
+            "g": 0.4862745,
+            "b": 0.32156864
+          }
+        },
+        "global": false,
+        "spot": false
+      },
+      {
+        "name": "Rust",
+        "paint": {
+          "type": "solid",
+          "color": {
+            "model": "rgb",
+            "r": 0.54901963,
+            "g": 0.38431373,
+            "b": 0.22352941
+          }
+        },
+        "global": false,
+        "spot": false
+      },
+      {
+        "name": "Walnut",
+        "paint": {
+          "type": "solid",
+          "color": {
+            "model": "rgb",
+            "r": 0.45882353,
+            "g": 0.29803923,
+            "b": 0.14117648
+          }
+        },
+        "global": false,
+        "spot": false
+      },
+      {
+        "name": "Espresso",
+        "paint": {
+          "type": "solid",
+          "color": {
+            "model": "rgb",
+            "r": 0.3764706,
+            "g": 0.21960784,
+            "b": 0.07450981
+          }
+        },
+        "global": false,
+        "spot": false
+      },
+      {
+        "name": "White, Black",
+        "paint": {
+          "type": "gradient",
+          "gradient": {
+            "kind": "Linear",
+            "stops": [
+              {
+                "offset": 0.0,
+                "color": {
+                  "model": "rgb",
+                  "r": 1.0,
+                  "g": 1.0,
+                  "b": 1.0
+                },
+                "opacity": 1.0,
+                "midpoint": 0.5
+              },
+              {
+                "offset": 1.0,
+                "color": {
+                  "model": "rgb",
+                  "r": 0.0,
+                  "g": 0.0,
+                  "b": 0.0
+                },
+                "opacity": 1.0,
+                "midpoint": 0.5
+              }
+            ]
+          },
+          "angle": 0.0
+        },
+        "global": false,
+        "spot": false
+      },
+      {
+        "name": "Radial White, Black",
+        "paint": {
+          "type": "gradient",
+          "gradient": {
+            "kind": "Radial",
+            "stops": [
+              {
+                "offset": 0.0,
+                "color": {
+                  "model": "rgb",
+                  "r": 1.0,
+                  "g": 1.0,
+                  "b": 1.0
+                },
+                "opacity": 1.0,
+                "midpoint": 0.5
+              },
+              {
+                "offset": 1.0,
+                "color": {
+                  "model": "rgb",
+                  "r": 0.0,
+                  "g": 0.0,
+                  "b": 0.0
+                },
+                "opacity": 1.0,
+                "midpoint": 0.5
+              }
+            ]
+          },
+          "angle": 0.0
+        },
+        "global": false,
+        "spot": false
+      },
+      {
+        "name": "Sunset",
+        "paint": {
+          "type": "gradient",
+          "gradient": {
+            "kind": "Linear",
+            "stops": [
+              {
+                "offset": 0.0,
+                "color": {
+                  "model": "rgb",
+                  "r": 0.9843137,
+                  "g": 0.6901961,
+                  "b": 0.23137255
+                },
+                "opacity": 1.0,
+                "midpoint": 0.5
+              },
+              {
+                "offset": 1.0,
+                "color": {
+                  "model": "rgb",
+                  "r": 0.83137256,
+                  "g": 0.078431375,
+                  "b": 0.3529412
+                },
+                "opacity": 1.0,
+                "midpoint": 0.5
+              }
+            ]
+          },
+          "angle": 0.0
+        },
+        "global": false,
+        "spot": false
+      },
+      {
+        "name": "Ocean",
+        "paint": {
+          "type": "gradient",
+          "gradient": {
+            "kind": "Linear",
+            "stops": [
+              {
+                "offset": 0.0,
+                "color": {
+                  "model": "rgb",
+                  "r": 0.16078432,
+                  "g": 0.67058825,
+                  "b": 0.8862745
+                },
+                "opacity": 1.0,
+                "midpoint": 0.5
+              },
+              {
+                "offset": 1.0,
+                "color": {
+                  "model": "rgb",
+                  "r": 0.18039216,
+                  "g": 0.19215687,
+                  "b": 0.57254905
+                },
+                "opacity": 1.0,
+                "midpoint": 0.5
+              }
+            ]
+          },
+          "angle": 0.0
+        },
+        "global": false,
+        "spot": false
+      }
+    ],
+    "swatch_groups": [
+      {
+        "name": "Grays",
+        "swatches": [
+          {
+            "name": "K=90",
+            "paint": {
+              "type": "solid",
+              "color": {
+                "model": "gray",
+                "k": 0.9
+              }
+            },
+            "global": false,
+            "spot": false
+          },
+          {
+            "name": "K=80",
+            "paint": {
+              "type": "solid",
+              "color": {
+                "model": "gray",
+                "k": 0.8
+              }
+            },
+            "global": false,
+            "spot": false
+          },
+          {
+            "name": "K=70",
+            "paint": {
+              "type": "solid",
+              "color": {
+                "model": "gray",
+                "k": 0.7
+              }
+            },
+            "global": false,
+            "spot": false
+          },
+          {
+            "name": "K=60",
+            "paint": {
+              "type": "solid",
+              "color": {
+                "model": "gray",
+                "k": 0.6
+              }
+            },
+            "global": false,
+            "spot": false
+          },
+          {
+            "name": "K=50",
+            "paint": {
+              "type": "solid",
+              "color": {
+                "model": "gray",
+                "k": 0.5
+              }
+            },
+            "global": false,
+            "spot": false
+          },
+          {
+            "name": "K=40",
+            "paint": {
+              "type": "solid",
+              "color": {
+                "model": "gray",
+                "k": 0.4
+              }
+            },
+            "global": false,
+            "spot": false
+          },
+          {
+            "name": "K=30",
+            "paint": {
+              "type": "solid",
+              "color": {
+                "model": "gray",
+                "k": 0.3
+              }
+            },
+            "global": false,
+            "spot": false
+          },
+          {
+            "name": "K=20",
+            "paint": {
+              "type": "solid",
+              "color": {
+                "model": "gray",
+                "k": 0.2
+              }
+            },
+            "global": false,
+            "spot": false
+          },
+          {
+            "name": "K=10",
+            "paint": {
+              "type": "solid",
+              "color": {
+                "model": "gray",
+                "k": 0.1
+              }
+            },
+            "global": false,
+            "spot": false
+          }
+        ]
+      },
+      {
+        "name": "Brights",
+        "swatches": [
+          {
+            "name": "Bright Red",
+            "paint": {
+              "type": "solid",
+              "color": {
+                "model": "rgb",
+                "r": 1.0,
+                "g": 0.11372549,
+                "b": 0.14509805
+              }
+            },
+            "global": false,
+            "spot": false
+          },
+          {
+            "name": "Bright Yellow",
+            "paint": {
+              "type": "solid",
+              "color": {
+                "model": "rgb",
+                "r": 1.0,
+                "g": 0.9019608,
+                "b": 0.0
+              }
+            },
+            "global": false,
+            "spot": false
+          },
+          {
+            "name": "Bright Green",
+            "paint": {
+              "type": "solid",
+              "color": {
+                "model": "rgb",
+                "r": 0.0,
+                "g": 0.9019608,
+                "b": 0.4627451
+              }
+            },
+            "global": false,
+            "spot": false
+          },
+          {
+            "name": "Bright Blue",
+            "paint": {
+              "type": "solid",
+              "color": {
+                "model": "rgb",
+                "r": 0.16078432,
+                "g": 0.4745098,
+                "b": 1.0
+              }
+            },
+            "global": false,
+            "spot": false
+          },
+          {
+            "name": "Bright Violet",
+            "paint": {
+              "type": "solid",
+              "color": {
+                "model": "rgb",
+                "r": 0.8352941,
+                "g": 0.0,
+                "b": 0.9764706
+              }
+            },
+            "global": false,
+            "spot": false
+          }
+        ]
+      }
+    ],
+    "graphic_styles": [
+      {
+        "name": "Default Graphic Style",
+        "appearance": {
+          "items": [
+            {
+              "kind": "fill",
+              "paint": {
+                "type": "solid",
+                "color": {
+                  "model": "rgb",
+                  "r": 1.0,
+                  "g": 1.0,
+                  "b": 1.0
+                }
+              }
+            },
+            {
+              "kind": "stroke",
+              "paint": {
+                "type": "solid",
+                "color": {
+                  "model": "rgb",
+                  "r": 0.0,
+                  "g": 0.0,
+                  "b": 0.0
+                }
+              },
+              "width": 1.0
+            }
+          ]
+        },
+        "id": 1,
+        "unit_box": true
+      },
+      {
+        "name": "Black Outline",
+        "appearance": {
+          "items": [
+            {
+              "kind": "fill",
+              "paint": {
+                "type": "none"
+              }
+            },
+            {
+              "kind": "stroke",
+              "paint": {
+                "type": "solid",
+                "color": {
+                  "model": "rgb",
+                  "r": 0.0,
+                  "g": 0.0,
+                  "b": 0.0
+                }
+              },
+              "width": 1.0
+            }
+          ]
+        },
+        "id": 2,
+        "unit_box": true
+      },
+      {
+        "name": "Heavy Ink",
+        "appearance": {
+          "items": [
+            {
+              "kind": "fill",
+              "paint": {
+                "type": "solid",
+                "color": {
+                  "model": "rgb",
+                  "r": 0.105882354,
+                  "g": 0.078431375,
+                  "b": 0.39215687
+                }
+              }
+            },
+            {
+              "kind": "stroke",
+              "paint": {
+                "type": "solid",
+                "color": {
+                  "model": "rgb",
+                  "r": 0.0,
+                  "g": 0.0,
+                  "b": 0.0
+                }
+              },
+              "width": 4.0
+            }
+          ]
+        },
+        "id": 3,
+        "unit_box": true
+      },
+      {
+        "name": "Sunshine",
+        "appearance": {
+          "items": [
+            {
+              "kind": "fill",
+              "paint": {
+                "type": "solid",
+                "color": {
+                  "model": "rgb",
+                  "r": 0.9843137,
+                  "g": 0.6901961,
+                  "b": 0.23137255
+                }
+              }
+            },
+            {
+              "kind": "stroke",
+              "paint": {
+                "type": "solid",
+                "color": {
+                  "model": "rgb",
+                  "r": 0.94509804,
+                  "g": 0.3529412,
+                  "b": 0.14117648
+                }
+              },
+              "width": 2.0
+            }
+          ]
+        },
+        "id": 4,
+        "unit_box": true
+      }
+    ],
+    "symbols": [],
+    "guides": [],
+    "grid": {
+      "spacing": 72.0,
+      "subdivisions": 8
+    },
+    "raster_effects_ppi": 72.0,
+    "images": {},
+    "next_id": 77
+  },
+  "images": {}
+}

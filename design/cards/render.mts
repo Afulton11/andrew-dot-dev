@@ -80,18 +80,15 @@ try {
     await page.screenshot({ path: `${output}/bleed/${side}.png` });
     await page.screenshot({ path: `${output}/${side}.png`, clip: trim });
   }
-  // Share the same artwork at the aspect ratio used by link previews.
-  const share = await browser.newPage({ viewport: { width: 1200, height: 630 } });
-  await share.setContent(`<!doctype html><style>${styles}
+  if (process.argv.includes("--motion")) {
+    const share = await browser.newPage({ viewport: { width: 1200, height: 630 } });
+    await share.setContent(`<!doctype html><style>${styles}
     .front { width: 2100px; height: 1102.5px; transform: scale(0.57142857); transform-origin: top left }
     .brand { left: 130px; top: 120px }
     h1 { left: 122px; top: 334px }
     .role { left: 130px; top: 558px }
   </style>${front}`);
-  await share.evaluate(() => document.fonts.ready);
-  await share.screenshot({ path: "public/share.png" });
-
-  if (process.argv.includes("--motion")) {
+    await share.evaluate(() => document.fonts.ready);
     const { animate } = await import("../motion/compose.mts");
     await animate(share);
   }

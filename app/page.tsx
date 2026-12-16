@@ -3,20 +3,22 @@ import Image from "next/image";
 import { fullName, markdownPath, profile } from "../lib/profile";
 import { workflows } from "../lib/workflows";
 import { Contact, Footer, WithPasture } from "./contact";
+import { FirstLight } from "./first-light";
 import { identity, profileMetadata, StructuredData } from "./search";
 
 export const metadata = profileMetadata;
 
 export default function Home() {
   return (
-    <main>
+    <main className="profile">
       <StructuredData data={identity} />
       <header>
-        <Image src="/andrew.jpg" alt="" width={72} height={72} preload unoptimized />
+        <Image src="/andrew.jpg" alt="" width={80} height={80} preload unoptimized />
         <div>
           <h1>{fullName(profile)}</h1>
           <p>{profile.role}</p>
         </div>
+        <FirstLight />
       </header>
 
       <Contact />
@@ -24,7 +26,7 @@ export default function Home() {
       <div className="introduction">
         <p>{profile.introduction}</p>
         <WithPasture text={profile.focus} />
-        <p>{profile.invitation}</p>
+        <p className="invitation">{profile.invitation}</p>
         <a href={workflows.path} className="guide-link">
           {workflows.label} <ArrowRight aria-hidden="true" size={18} />
         </a>
