@@ -1,0 +1,15 @@
+{
+  "vcs": { "enabled": true, "clientKind": "git", "useIgnoreFile": true },
+  "files": {
+    "includes": [
+      "app/**",
+      "lib/**",
+      "tests/**",
+      "design/**/*.mts",
+      "*.ts",
+      "*.json",
+      "!package-lock.json"
+    ]
+  },
+  "formatter": { "indentStyle": "space", "lineWidth": 90 }
+}

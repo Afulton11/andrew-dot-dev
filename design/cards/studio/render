@@ -1,0 +1,6 @@
+#!/bin/sh
+set -eu
+
+here=$(cd "$(dirname "$0")" && pwd)
+exec "${BLENDER:-blender}" -b --factory-startup --disable-autoexec \
+  --python-exit-code 1 -P "$here/studio.py" -- "$@"

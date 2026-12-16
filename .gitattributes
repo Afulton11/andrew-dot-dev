@@ -1,0 +1,12 @@
+# Native creative documents are edited and merged in their authoring apps.
+*.figcraft binary
+*.vectorcraft binary
+*.anicraft binary
+*.mp4 binary
+*.pdf binary
+public/morning.svg linguist-generated=true
+public/dusk.svg linguist-generated=true
+design/artwork/pasture.svg linguist-generated=true
+public/iowa-fields.svg linguist-generated=true
+design/studies/*.svg linguist-generated=true
+design/cards/copper/*.svg linguist-generated=true

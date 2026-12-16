@@ -1,36 +1,43 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Andrew Fulton
 
-## Getting Started
+[andrewfulton.dev](https://andrewfulton.dev/) is the destination on Andrew’s business cards. Visitors can recognize Andrew and save his contact details without signing in. Des Moines business owners interested in using AI can go directly to [Pasture LLC](https://carewithpasture.com/).
 
-First, run the development server:
+[Field card on a phone](design/previews/mobile.png) · [Night](design/previews/night.png) · [Desktop](design/previews/desktop.png) · [Copper business card](design/cards/copper/studio.jpg) · [Six layouts](design/previews/options.jpg)
 
-```bash
+## Run locally
+
+Use Node 26 or 24 and npm. The Next.js app serves a static profile and uses local fonts.
+
+```sh
+npm ci
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [the local homepage](http://localhost:3000/). For a production build and the test suite, stop the development server and run the following commands.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+```sh
+npx playwright install chromium webkit
+npm run check
+```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## Compare designs
 
-## Learn More
+The site uses 02 Field card. It keeps the original single column and adds a wide Iowa sunrise in the colors of the Copper business card. The [review gallery](design/studies/README.md) lets you compare six layouts of the same profile on a phone or desktop. The comparison tools stay outside the public build.
 
-To learn more about Next.js, take a look at the following resources:
+## Find the source
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+| Public URL | Purpose | Source |
+| --- | --- | --- |
+| `/`, `/index.md`, `/.md` | Personal profile | [Profile](lib/profile.ts) |
+| `/andrew-fulton.vcf`, `/llms.txt` | Contact card and agent index | [Text formats](lib/formats.ts) |
+| `/sitemap.xml`, `/robots.txt` | Canonical homepage and crawler access | [Sitemap](app/sitemap.ts) and [robots](app/robots.ts) |
+| `/share.png` | Social preview | [Browser capture](design/capture.mts) |
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## Make a change
 
-## Deploy on Vercel
+Begin with [AGENTS.md](AGENTS.md) and the [change process](docs/changes.md). Dot and other agents can use [maintain-brand](.agents/skills/maintain-brand/SKILL.md) for reviews. [UB Mode and its four companion tools](docs/agent-tools.md) cover implementation.
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+- [Brand and design](docs/design.md) covers the voice, colors, artwork, editable [FigCraft file](design/Andrew-Fulton.figcraft) and [card proof](output/pdf/pasture-card.pdf).
+- [Search and AI discovery](docs/search.md) covers local search, agent access and how to measure visits and citations once a release is live.
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+The repository is public. Use a branch for review. Vercel publishes changes merged to `main`.

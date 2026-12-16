@@ -1,0 +1,944 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <meta name="robots" content="noindex,nofollow">
+    <title>Copper · Andrew Fulton</title>
+    <style>
+      @font-face {
+        font-family: Manrope;
+        src: url("Assets/Manrope.woff2") format("woff2");
+        font-weight: 200 800;
+        font-display: swap;
+      }
+      @font-face {
+        font-family: Newsreader;
+        src: url("Assets/Newsreader.woff2") format("woff2");
+        font-weight: 200 800;
+        font-display: swap;
+      }
+      :root {
+        color-scheme: light;
+        --bg: #f4f3ef;
+        --paper: #fff;
+        --text: #24241f;
+        --ink: #5c5c56;
+        --line: #d8d7d0;
+        --hover: #e6e5df;
+        --focus: #9c471f;
+        --pad: clamp(16px, 4vw, 56px);
+        --gap: clamp(18px, 2vw, 28px);
+      }
+      :root[data-dark] {
+        color-scheme: dark;
+        --bg: #1b1c1b;
+        --paper: #282927;
+        --text: #f8f6f1;
+        --ink: #c0bfb7;
+        --line: #434543;
+        --hover: #333532;
+        --focus: #ffc38e;
+      }
+      * {
+        box-sizing: border-box;
+      }
+      [hidden] {
+        display: none !important;
+      }
+      body {
+        margin: 0;
+        background: var(--bg);
+        color: var(--text);
+        font:
+          550 15px / 1.4 Manrope,
+          system-ui,
+          sans-serif;
+      }
+      h1,
+      h2,
+      p {
+        margin: 0;
+      }
+      button,
+      select,
+      a {
+        color: inherit;
+        font: inherit;
+        text-decoration: none;
+        cursor: pointer;
+        -webkit-tap-highlight-color: transparent;
+      }
+      button,
+      select {
+        border: 0;
+        background: transparent;
+        padding: 0;
+      }
+      :focus-visible,
+      .picker:focus-within {
+        outline: 3px solid var(--focus);
+        outline-offset: 2px;
+      }
+      svg {
+        width: 19px;
+        height: 19px;
+        flex: none;
+        fill: none;
+        stroke: currentColor;
+        stroke-width: 1.65;
+        stroke-linecap: round;
+        stroke-linejoin: round;
+      }
+      .icons {
+        display: none;
+      }
+      .sr {
+        position: absolute;
+        width: 1px;
+        height: 1px;
+        clip-path: inset(50%);
+        overflow: hidden;
+        white-space: nowrap;
+      }
+      #app {
+        max-width: min(1192px, max(890px, 119dvh));
+        margin: auto;
+        padding: 0 var(--pad) 22px;
+      }
+      #bar,
+      .actions,
+      .chooser,
+      .pill,
+      .picker,
+      .brand,
+      .sidehead {
+        display: flex;
+        align-items: center;
+      }
+      #bar {
+        min-height: clamp(96px, 13dvh, 140px);
+        justify-content: space-between;
+        gap: 12px;
+      }
+      .brand {
+        gap: 18px;
+      }
+      h1 {
+        font:
+          480 clamp(42px, 4.2vw, 55px) / 1 Newsreader,
+          Georgia,
+          serif;
+        letter-spacing: -0.045em;
+        padding-top: 0.15em;
+      }
+      .brand span {
+        font-size: 15px;
+        letter-spacing: -0.02em;
+        font-weight: 620;
+        color: var(--ink);
+        border-left: 1px solid var(--line);
+        padding-left: 18px;
+      }
+      .actions,
+      .chooser {
+        gap: 6px;
+      }
+      .pill,
+      .picker {
+        position: relative;
+        border-radius: 9px;
+        min-height: 44px;
+        min-width: 44px;
+        justify-content: center;
+        gap: 8px;
+        font-weight: 650;
+        font-size: 14px;
+        line-height: 1.2;
+        letter-spacing: -0.025em;
+        padding: 0 12px;
+        white-space: nowrap;
+      }
+      .pill.icon {
+        padding: 0;
+      }
+      .picker select {
+        position: absolute;
+        inset: 0;
+        opacity: 0;
+        width: 100%;
+        height: 100%;
+        font-size: 16px;
+      }
+      .picker .drop {
+        width: 14px;
+        height: 14px;
+      }
+      @media (hover: hover) {
+        .pill:hover,
+        .picker:hover {
+          background: var(--hover);
+        }
+      }
+      .pill.primary,
+      .pill[aria-pressed="true"] {
+        background: var(--text);
+        color: var(--bg);
+      }
+      .pill.primary:hover,
+      .pill[aria-pressed="true"]:hover {
+        opacity: 0.85;
+      }
+      #grid {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: clamp(10px, 2dvh, 26px) var(--gap);
+      }
+      .tile {
+        display: block;
+        min-width: 0;
+        border-radius: 12px;
+      }
+      .preview {
+        position: relative;
+        overflow: hidden;
+        aspect-ratio: 1 / 1.05;
+        border-radius: 12px;
+        background: var(--paper);
+        box-shadow:
+          0 3px 7px #16140907,
+          0 12px 24px -12px #15140718;
+      }
+      .preview img {
+        display: block;
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        object-position: top;
+      }
+      .tile:last-child .preview img {
+        object-position: center 51%;
+      }
+      .preview:after {
+        content: "";
+        position: absolute;
+        inset: 0;
+        border-radius: inherit;
+        border: 1px solid #81817b38;
+      }
+      .caption {
+        display: flex;
+        align-items: center;
+        min-height: 52px;
+        padding: 0 3px;
+        gap: 11px;
+        letter-spacing: -0.02em;
+        font-weight: 680;
+      }
+      .caption small {
+        font:
+          500 12px / 1 ui-monospace,
+          monospace;
+        color: var(--ink);
+        font-variant-numeric: tabular-nums;
+      }
+      .caption svg {
+        margin-left: auto;
+        color: var(--ink);
+        width: 17px;
+      }
+      @media (hover: hover) {
+        .tile:hover .preview {
+          box-shadow:
+            0 0 0 2px var(--ink),
+            0 8px 16px #19181512;
+        }
+        .tile:hover .caption svg {
+          color: var(--text);
+          transform: translateX(2px);
+        }
+      }
+      @media (prefers-reduced-motion: no-preference) {
+        .caption svg,
+        .preview {
+          transition:
+            box-shadow 0.16s,
+            transform 0.16s;
+        }
+      }
+      #app.live {
+        max-width: none;
+        height: 100vh;
+        height: 100dvh;
+        display: flex;
+        flex-direction: column;
+        padding: 0;
+      }
+      .live #bar {
+        min-height: 60px;
+        flex: none;
+        padding: 7px 16px;
+        border-bottom: 1px solid var(--line);
+        background: var(--paper);
+      }
+      #stage {
+        flex: 1;
+        display: flex;
+        min-height: 0;
+        justify-content: center;
+      }
+      .pane {
+        display: flex;
+        flex: 1;
+        min-width: 0;
+        flex-direction: column;
+        min-height: 0;
+      }
+      .pane + .pane {
+        border-left: 1px solid var(--line);
+      }
+      .sidehead {
+        justify-content: center;
+        padding: 4px 0;
+        border-bottom: 1px solid var(--line);
+      }
+      .chooser .picker {
+        min-width: 144px;
+        justify-content: space-between;
+        padding-inline: 9px;
+      }
+      .chooser .index {
+        font-size: 12px;
+        font-variant-numeric: tabular-nums;
+        color: var(--ink);
+        font-weight: 550;
+      }
+      .chooser .name {
+        margin-right: auto;
+      }
+      .screen {
+        flex: 1;
+        min-height: 0;
+        display: grid;
+        place-items: center;
+        grid-template-rows: minmax(0, 1fr);
+        grid-template-columns: minmax(0, 1fr);
+      }
+      iframe {
+        display: block;
+        width: 100%;
+        height: 100%;
+        border: 0;
+        background: var(--paper);
+      }
+      .handset .screen {
+        padding: 14px 4px;
+      }
+      .handset iframe {
+        max-width: 390px;
+        max-height: 844px;
+        box-shadow:
+          0 0 0 1px var(--line),
+          0 4px 18px #0001;
+      }
+      #more {
+        display: none;
+      }
+      #status {
+        position: fixed;
+        z-index: 5;
+        inset: auto 0 22px;
+        width: max-content;
+        max-width: calc(100% - 32px);
+        margin: auto;
+        background: var(--text);
+        color: var(--bg);
+        border-radius: 9px;
+        padding: 10px 16px;
+        font-size: 14px;
+        box-shadow: 0 5px 20px #0002;
+      }
+      #status:empty {
+        display: none;
+      }
+      #status input {
+        font: inherit;
+        width: 100%;
+        margin: 6px 0;
+      }
+      @media (max-width: 970px) {
+        .live .optional {
+          display: none;
+        }
+        .live .actions {
+          gap: 2px;
+        }
+        .live .actions button:not(.primary) {
+          padding: 0 8px;
+        }
+      }
+      @media (max-width: 799px) {
+        :root {
+          --gap: 14px;
+        }
+        #app {
+          max-width: 630px;
+        }
+        #bar {
+          flex-wrap: wrap;
+          gap: 6px;
+          min-height: 0;
+          padding: 24px 0 16px;
+        }
+        .brand {
+          gap: 14px;
+        }
+        .brand span {
+          padding-left: 14px;
+        }
+        .actions {
+          gap: 4px;
+        }
+        #grid {
+          grid-template-columns: repeat(2, minmax(0, 1fr));
+          row-gap: 12px;
+        }
+        #compare,
+        #phone {
+          display: none;
+        }
+        .live #bar {
+          position: relative;
+          gap: 0;
+          flex-wrap: nowrap;
+          min-height: 54px;
+          padding: 5px 8px;
+        }
+        .live #more {
+          display: flex;
+        }
+        .live #single {
+          display: flex;
+          flex: 1;
+          min-width: 0;
+        }
+        .live .pill:focus-visible {
+          outline-offset: -3px;
+        }
+        .live #all {
+          font-size: 0;
+          gap: 0;
+          padding: 0;
+        }
+        .live .actions {
+          display: none;
+        }
+        .live .actions.expanded {
+          position: absolute;
+          display: flex;
+          justify-content: center;
+          z-index: 3;
+          top: 100%;
+          right: 8px;
+          border: 1px solid var(--line);
+          border-radius: 10px;
+          padding: 5px;
+          background: var(--paper);
+          box-shadow: 0 7px 28px #14141424;
+        }
+        .live .actions.expanded .optional {
+          display: inline;
+        }
+        .live .actions.expanded button {
+          padding: 0 10px;
+        }
+        .chooser {
+          gap: 0;
+          flex: 1;
+          justify-content: center;
+          min-width: 0;
+        }
+        .chooser .picker {
+          flex: 1;
+          min-width: 0;
+          max-width: 170px;
+          justify-content: center;
+          gap: 5px;
+          padding: 0 2px;
+        }
+        .chooser .name {
+          margin: 0;
+        }
+        .preview {
+          border-radius: 9px;
+          aspect-ratio: 1 / 1.23;
+        }
+        .caption {
+          min-height: 44px;
+          font-size: 14px;
+          gap: 7px;
+          padding: 0;
+        }
+        .caption small {
+          font-size: 11px;
+        }
+      }
+      @media (max-width: 520px) {
+        #app:not(.live) #bar {
+          padding: 18px 0 16px;
+        }
+        .brand {
+          flex-direction: column;
+          align-items: flex-start;
+          gap: 2px;
+        }
+        h1 {
+          font-size: 37px;
+        }
+        .brand span {
+          border: 0;
+          padding-left: 1px;
+          font-size: 13px;
+        }
+        #copy {
+          min-width: 44px;
+          padding: 0;
+        }
+        #app:not(.live) .actions {
+          margin-left: auto;
+        }
+        .live #copy {
+          padding: 0 10px;
+        }
+        #app:not(.live) .actions .optional {
+          display: none;
+        }
+        #appearance {
+          padding: 0 8px;
+          gap: 5px;
+        }
+      }
+      @media (max-width: 406px) {
+        :root {
+          --pad: 13px;
+          --gap: 12px;
+        }
+        .live #bar {
+          padding-inline: 2px;
+        }
+        .caption svg {
+          display: none;
+        }
+      }
+      @media (max-width: 359px) {
+        .chooser .picker {
+          font-size: 13px;
+          gap: 2px;
+        }
+        .chooser .index {
+          display: none;
+        }
+        .chooser .drop {
+          width: 12px;
+        }
+        .caption {
+          font-size: 13px;
+        }
+      }
+      @media (max-height: 470px) and (max-width: 799px) {
+        .live #bar {
+          padding-block: 0;
+          min-height: 45px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <svg class="icons" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+      <symbol id="i-grid" viewBox="0 0 24 24">
+        <path d="M3 3h7v7H3zM14 3h7v7h-7zM3 14h7v7H3zM14 14h7v7h-7z" />
+      </symbol>
+      <symbol id="i-compare" viewBox="0 0 24 24">
+        <rect x="2" y="4" width="20" height="16" rx="2" />
+        <path d="M12 4v16" />
+      </symbol>
+      <symbol id="i-light" viewBox="0 0 24 24">
+        <circle cx="12" cy="12" r="4" />
+        <path d="M12 1v3m0 16v3M1 12h3m16 0h3M4 4l2 2m12 12 2 2M4 20l2-2M18 6l2-2" />
+      </symbol>
+      <symbol id="i-dark" viewBox="0 0 24 24">
+        <path d="M20 14A9 9 0 0 1 10 3a9.2 9.2 0 1 0 10 11Z" />
+      </symbol>
+      <symbol id="i-system" viewBox="0 0 24 24">
+        <circle cx="12" cy="12" r="9" />
+        <path fill="currentColor" d="M12 3a9 9 0 0 0 0 18Z" />
+      </symbol>
+      <symbol id="i-down" viewBox="0 0 24 24"><path d="m5 9 7 7 7-7" /></symbol>
+      <symbol id="i-copy" viewBox="0 0 24 24">
+        <path d="m9 15 6-6m-4-2 3-3a4.3 4.3 0 0 1 6 6l-3 3m-4 4-3 3a4.3 4.3 0 0 1-6-6l3-3" />
+      </symbol>
+      <symbol id="i-phone" viewBox="0 0 24 24">
+        <rect x="6" y="2" width="12" height="20" rx="2" />
+        <path d="M11 18h2" />
+      </symbol>
+      <symbol id="i-next" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7" /></symbol>
+      <symbol id="i-prev" viewBox="0 0 24 24"><path d="m15 5-7 7 7 7" /></symbol>
+      <symbol id="i-open" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13" /></symbol>
+      <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M3 12h18m-7-7 7 7-7 7" /></symbol>
+      <symbol id="i-more" viewBox="0 0 24 24">
+        <path stroke-width="3" d="M5 12h.1m6.9 0h.1m6.9 0h.1" />
+      </symbol>
+    </svg>
+    <div id="app">
+      <header id="bar">
+        <div class="brand">
+          <h1>Copper</h1>
+          <span>Andrew Fulton</span>
+        </div>
+        <button hidden class="pill" id="all" aria-label="All designs" title="All designs (Esc)">
+          <svg aria-hidden="true"><use href="#i-grid" /></svg>
+          All designs
+        </button>
+        <div id="single" hidden></div>
+        <div class="actions" id="actions">
+          <button
+            id="phone"
+            class="pill"
+            hidden
+            aria-label="Phone"
+            aria-pressed="false"
+            title="Preview at phone width"
+          >
+            <svg aria-hidden="true"><use href="#i-phone" /></svg>
+            <span class="optional">Phone</span>
+          </button>
+          <label id="appearance" class="picker">
+            <svg aria-hidden="true"><use href="#i-system" /></svg>
+            <span>System</span>
+            <svg aria-hidden="true" class="drop"><use href="#i-down" /></svg>
+            <select aria-label="Appearance">
+              <option value="system">System</option>
+              <option value="light">Light</option>
+              <option value="dark">Dark</option>
+            </select>
+          </label>
+          <button class="pill" id="copy" aria-label="Copy link" title="Copy link to this view">
+            <svg aria-hidden="true"><use href="#i-copy" /></svg>
+            <span class="optional">Copy link</span>
+          </button>
+          <button class="pill primary" id="compare" aria-pressed="false">
+            <svg aria-hidden="true"><use href="#i-compare" /></svg>
+            Compare
+          </button>
+        </div>
+        <button
+          id="more"
+          class="pill icon"
+          aria-label="View options"
+          aria-expanded="false"
+          aria-controls="actions"
+        >
+          <svg aria-hidden="true"><use href="#i-more" /></svg>
+        </button>
+      </header>
+      <main id="grid" aria-label="Six personal site designs"></main>
+      <main id="stage" hidden aria-label="Live designs"></main>
+      <div class="sr" id="current" role="status"></div>
+      <div id="status" role="status"></div>
+    </div>
+    <template id="controls">
+      <div class="chooser">
+        <button class="pill icon prev" aria-label="Previous design" title="Previous design (←)">
+          <svg aria-hidden="true"><use href="#i-prev" /></svg>
+        </button>
+        <label class="picker">
+          <span class="index"></span>
+          <span class="name"></span>
+          <svg aria-hidden="true" class="drop"><use href="#i-down" /></svg>
+          <select></select>
+        </label>
+        <button class="pill icon next" aria-label="Next design" title="Next design (→)">
+          <svg aria-hidden="true"><use href="#i-next" /></svg>
+        </button>
+        <a
+          class="pill icon open"
+          title="Open full site in a new tab"
+          target="_blank"
+          rel="noopener"
+        >
+          <svg aria-hidden="true"><use href="#i-open" /></svg>
+        </a>
+      </div>
+    </template>
+    <noscript>
+      This gallery needs JavaScript. <a href="02/index.html">Open Field card</a>
+    </noscript>
+    <script>
+      const find = (selector) => document.querySelector(selector);
+      const names = [
+        "First light",
+        "Field card",
+        "Letterpress",
+        "Portrait",
+        "Directory",
+        "Crossing",
+      ];
+      const ids = names.map((_, n) => String(n + 1).padStart(2, "0"));
+      const nameOf = (id) => names[ids.indexOf(id)];
+      const small = matchMedia("(max-width:799px)");
+      const dark = matchMedia("(prefers-color-scheme:dark)");
+      const app = find("#app"),
+        grid = find("#grid"),
+        stage = find("#stage");
+      const appearance = find("#appearance select");
+      const compare = find("#compare"),
+        phone = find("#phone"),
+        all = find("#all");
+      const more = find("#more"),
+        actions = find("#actions"),
+        single = find("#single");
+      let state, lastTile, messageTimer;
+      function readView() {
+        const [pair, query] = location.hash.slice(1).split("?");
+        const params = new URLSearchParams(query);
+        const chosen = [...new Set(pair.split("+").filter((id) => ids.includes(id)))].slice(0, 2);
+        const theme = params.get("theme");
+        return {
+          chosen,
+          theme: ["light", "dark"].includes(theme) ? theme : "system",
+          phone: params.has("phone"),
+        };
+      }
+      function hash(view) {
+        const path = view.chosen.join("+") || "all";
+        const params = [];
+        if (view.theme !== "system") params.push("theme=" + view.theme);
+        if (view.phone) params.push("phone");
+        return "#" + path + (params.length ? "?" + params.join("&") : "");
+      }
+      function change(patch) {
+        const next = { ...state, ...patch };
+        const method = next.chosen.length === state.chosen.length ? "replaceState" : "pushState";
+        history[method](null, "", hash(next));
+        render();
+      }
+      function neighbor(id, direction) {
+        return ids[(ids.indexOf(id) + direction + ids.length) % ids.length];
+      }
+      function pick(side, id) {
+        const chosen = state.chosen.slice();
+        if (id === chosen[1 - side]) chosen[1 - side] = chosen[side];
+        chosen[side] = id;
+        change({ chosen });
+      }
+      function step(side, direction) {
+        let id = neighbor(state.chosen[side], direction);
+        if (!small.matches && id === state.chosen[1 - side]) id = neighbor(id, direction);
+        pick(side, id);
+      }
+      const tiles = ids.map((id) => {
+        const tile = document.createElement("a");
+        tile.className = "tile";
+        tile.innerHTML =
+          '<div class="preview"><img alt="" width="390" height="844"></div><span class="caption"><small>' +
+          id +
+          "</small>" +
+          nameOf(id) +
+          '<svg aria-hidden="true"><use href="#i-arrow"/></svg></span>';
+        tile.addEventListener("click", (event) => {
+          if (event.button || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey)
+            return;
+          event.preventDefault();
+          change({ chosen: [id] });
+        });
+        grid.append(tile);
+        return tile;
+      });
+      function showTiles(theme) {
+        tiles.forEach((tile, n) => {
+          const id = ids[n],
+            img = tile.querySelector("img");
+          tile.href = hash({ ...state, chosen: [id] });
+          const source = "thumbs/" + id + "-" + theme + ".png";
+          if (img.getAttribute("src") !== source) img.src = source;
+        });
+      }
+      function makePane(side) {
+        const pane = document.createElement("section");
+        pane.className = "pane";
+        pane.innerHTML = '<div class="sidehead"></div><div class="screen"></div>';
+        const controls = find("#controls").content.firstElementChild.cloneNode(true);
+        const menu = controls.querySelector("select");
+        ids.forEach((id) => menu.add(new Option(id + " " + nameOf(id), id)));
+        menu.onchange = () => pick(side, menu.value);
+        controls.querySelector(".prev").onclick = () => step(side, -1);
+        controls.querySelector(".next").onclick = () => step(side, 1);
+        return {
+          pane,
+          controls,
+          menu,
+          header: pane.querySelector(".sidehead"),
+          screen: pane.querySelector(".screen"),
+        };
+      }
+      const panes = [makePane(0), makePane(1)];
+      function showDesign(id, side, split) {
+        const { pane, controls, menu, header, screen } = panes[side];
+        const label = nameOf(id),
+          link = id + "/" + (state.theme === "system" ? "index" : state.theme) + ".html";
+        if (!pane.isConnected) stage.append(pane);
+        const dock = split ? header : single;
+        if (controls.parentElement !== dock) dock.append(controls);
+        header.hidden = !split;
+        pane.setAttribute("aria-label", label);
+        menu.setAttribute(
+          "aria-label",
+          split ? (side ? "Right design" : "Left design") : "Design",
+        );
+        menu.value = id;
+        controls.querySelector(".index").textContent = id;
+        controls.querySelector(".name").textContent = label;
+        const open = controls.querySelector(".open");
+        open.href = link;
+        open.setAttribute("aria-label", "Open " + label + " in a new tab");
+        if (screen.firstChild?.getAttribute("src") === link) return;
+        const frame = document.createElement("iframe");
+        frame.title = label + " live site";
+        frame.src = link;
+        frame.onload = () => {
+          try {
+            frame.contentWindow.addEventListener("keydown", (event) => shortcuts(event, side));
+          } catch {}
+        };
+        screen.replaceChildren(frame);
+      }
+      function render() {
+        const wasLive = !!state?.chosen.length;
+        state = readView();
+        const visible = small.matches ? state.chosen.slice(0, 1) : state.chosen;
+        const live = !!visible.length,
+          split = visible.length === 2;
+        const night = state.theme === "dark" || (state.theme === "system" && dark.matches);
+        document.documentElement.toggleAttribute("data-dark", night);
+        app.classList.toggle("live", live);
+        app.classList.toggle("handset", state.phone && !small.matches);
+        find(".brand").hidden = grid.hidden = live;
+        all.hidden = phone.hidden = stage.hidden = !live;
+        single.hidden = !live || split;
+        compare.classList.toggle("primary", !live);
+        compare.setAttribute("aria-pressed", String(split));
+        phone.setAttribute("aria-pressed", String(state.phone));
+        appearance.value = state.theme;
+        find("#appearance span").textContent = appearance.selectedOptions[0].text;
+        find("#appearance use").setAttribute("href", "#i-" + state.theme);
+        document.title =
+          (visible.length ? visible.map(nameOf).join(" + ") + " · " : "") +
+          "Copper · Andrew Fulton";
+        find("#current").textContent = visible.length
+          ? visible.map(nameOf).join(" and ")
+          : "All six designs";
+        if (live) lastTile = tiles[ids.indexOf(visible[0])];
+        else showTiles(night ? "dark" : "light");
+        panes.forEach(({ pane, screen }, i) => {
+          if (visible[i]) showDesign(visible[i], i, split);
+          else {
+            pane.remove();
+            screen.replaceChildren();
+          }
+        });
+        if (wasLive !== live) {
+          setMore(false);
+          if (live) {
+            window.scrollTo(0, 0);
+            all.focus({ preventScroll: true });
+          } else lastTile?.focus();
+        }
+      }
+      function setMore(on) {
+        actions.classList.toggle("expanded", on);
+        more.setAttribute("aria-expanded", String(on));
+      }
+      function shortcuts(event, side = 0) {
+        if (
+          !state.chosen.length ||
+          event.altKey ||
+          event.ctrlKey ||
+          event.metaKey ||
+          event.shiftKey ||
+          event.defaultPrevented
+        )
+          return;
+        if (event.target.matches?.("input,textarea,[contenteditable]")) return;
+        if (event.target.matches?.("select") && event.key !== "Escape") return;
+        if (event.key === "Escape") {
+          if (actions.classList.contains("expanded")) {
+            setMore(false);
+            more.focus();
+          } else change({ chosen: [] });
+        } else if (event.key === "ArrowLeft" || event.key === "ArrowRight") {
+          event.preventDefault();
+          const previous = event.key === "ArrowLeft";
+          // Keep focus in this pane while its iframe is replaced and loads.
+          if (event.target.ownerDocument !== document) {
+            panes[side].controls
+              .querySelector(previous ? ".prev" : ".next")
+              .focus({ preventScroll: true });
+          }
+          step(side, previous ? -1 : 1);
+        }
+      }
+      all.onclick = () => change({ chosen: [] });
+      compare.onclick = () => {
+        if (!state.chosen.length) return change({ chosen: ["02", "01"] });
+        const id = state.chosen[0];
+        change({ chosen: state.chosen.length === 2 ? [id] : [id, neighbor(id, 1)] });
+      };
+      phone.onclick = () => change({ phone: !state.phone });
+      appearance.onchange = () => change({ theme: appearance.value });
+      more.onclick = () => {
+        const on = !actions.classList.contains("expanded");
+        setMore(on);
+        if (on) appearance.focus();
+      };
+      document.addEventListener("click", (event) => {
+        if (!more.contains(event.target) && !actions.contains(event.target)) setMore(false);
+      });
+      window.addEventListener("blur", () =>
+        setTimeout(() => {
+          if (document.activeElement?.tagName === "IFRAME") setMore(false);
+        }, 0),
+      );
+      document.addEventListener("keydown", (event) =>
+        shortcuts(event, panes[1].pane.contains(event.target) ? 1 : 0),
+      );
+      find("#copy").onclick = async () => {
+        const status = find("#status");
+        clearTimeout(messageTimer);
+        const url = new URL(location.href);
+        url.hash = hash(state);
+        try {
+          await navigator.clipboard.writeText(url.href);
+          status.textContent = "Link copied";
+          messageTimer = setTimeout(() => status.replaceChildren(), 1800);
+        } catch {
+          const field = document.createElement("input");
+          field.readOnly = true;
+          field.value = url.href;
+          field.setAttribute("aria-label", "Link to this view");
+          field.onblur = () => status.replaceChildren();
+          status.replaceChildren("Copy this link", field);
+          field.focus();
+          field.select();
+        }
+      };
+      small.addEventListener("change", () => {
+        setMore(false);
+        render();
+      });
+      dark.addEventListener("change", render);
+      window.addEventListener("hashchange", render);
+      window.addEventListener("popstate", render);
+      render();
+    </script>
+  </body>
+</html>

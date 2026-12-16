@@ -1,0 +1,12 @@
+[
+  { "command": "text.loadFont", "params": { "path": "design/fonts/manrope-normal.ttf" } },
+  { "command": "text.loadFont", "params": { "path": "design/fonts/newsreader-normal.ttf" } },
+  { "command": "text.loadFont", "params": { "path": "design/fonts/newsreader-italic.ttf" } },
+  { "command": "file.fontReport", "params": {} },
+  { "command": "page.select", "params": { "index": 0 } },
+  { "command": "select.none", "params": {} },
+  {
+    "command": "file.export",
+    "params": { "path": "design/previews/system.png", "format": "png" }
+  }
+]

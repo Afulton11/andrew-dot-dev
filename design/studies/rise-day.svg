@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="224" height="206" viewBox="0 0 224 206">
+  <title>rise-day.svg</title>
+  <g id="FirstLight">
+    <line id="Light-0" x1="41.38" y1="104.65" x2="11.54" y2="101.55" fill="none" stroke="#a45f31" stroke-width="1.28" stroke-linecap="round"/>
+    <line id="Light-1" x1="42.03" y1="99.96" x2="18.38" y2="95.89" fill="none" stroke="#a45f31" stroke-width="1.04" stroke-linecap="round"/>
+    <line id="Light-2" x1="42.99" y1="95.33" x2="7.99" y2="86.87" fill="none" stroke="#a45f31" stroke-width="1.28" stroke-linecap="round"/>
+    <line id="Light-3" x1="44.25" y1="90.76" x2="21.35" y2="83.59" fill="none" stroke="#a45f31" stroke-width="1.04" stroke-linecap="round"/>
+    <line id="Light-4" x1="45.82" y1="86.3" x2="17.85" y2="75.44" fill="none" stroke="#a45f31" stroke-width="1.28" stroke-linecap="round"/>
+    <line id="Light-5" x1="47.68" y1="81.94" x2="25.93" y2="71.78" fill="none" stroke="#a45f31" stroke-width="1.04" stroke-linecap="round"/>
+    <line id="Light-6" x1="49.82" y1="77.72" x2="18.29" y2="60.35" fill="none" stroke="#a45f31" stroke-width="1.28" stroke-linecap="round"/>
+    <line id="Light-7" x1="52.24" y1="73.66" x2="32.04" y2="60.7" fill="none" stroke="#a45f31" stroke-width="1.04" stroke-linecap="round"/>
+    <line id="Light-8" x1="54.93" y1="69.76" x2="30.82" y2="51.91" fill="none" stroke="#a45f31" stroke-width="1.28" stroke-linecap="round"/>
+    <line id="Light-9" x1="57.87" y1="66.05" x2="39.58" y2="50.52" fill="none" stroke="#a45f31" stroke-width="1.04" stroke-linecap="round"/>
+    <line id="Light-10" x1="61.06" y1="62.55" x2="35.22" y2="37.47" fill="none" stroke="#a45f31" stroke-width="1.28" stroke-linecap="round"/>
+    <line id="Light-11" x1="64.46" y1="59.26" x2="48.4" y2="41.43" fill="none" stroke="#a45f31" stroke-width="1.04" stroke-linecap="round"/>
+    <line id="Light-12" x1="68.08" y1="56.21" x2="49.53" y2="32.64" fill="none" stroke="#a45f31" stroke-width="1.28" stroke-linecap="round"/>
+    <line id="Light-13" x1="71.9" y1="53.41" x2="58.34" y2="33.6" fill="none" stroke="#a45f31" stroke-width="1.04" stroke-linecap="round"/>
+    <line id="Light-14" x1="75.89" y1="50.87" x2="57.59" y2="19.87" fill="none" stroke="#a45f31" stroke-width="1.28" stroke-linecap="round"/>
+    <line id="Light-15" x1="80.05" y1="48.6" x2="69.25" y2="27.16" fill="none" stroke="#a45f31" stroke-width="1.04" stroke-linecap="round"/>
+    <line id="Light-16" x1="84.34" y1="46.61" x2="72.66" y2="18.98" fill="none" stroke="#a45f31" stroke-width="1.28" stroke-linecap="round"/>
+    <line id="Light-17" x1="88.76" y1="44.91" x2="80.91" y2="22.23" fill="none" stroke="#a45f31" stroke-width="1.04" stroke-linecap="round"/>
+    <line id="Light-18" x1="93.28" y1="43.51" x2="83.8" y2="8.78" fill="none" stroke="#a45f31" stroke-width="1.28" stroke-linecap="round"/>
+    <line id="Light-19" x1="97.89" y1="42.42" x2="93.12" y2="18.89" fill="none" stroke="#a45f31" stroke-width="1.04" stroke-linecap="round"/>
+    <line id="Light-20" x1="102.56" y1="41.63" x2="98.57" y2="11.9" fill="none" stroke="#a45f31" stroke-width="1.28" stroke-linecap="round"/>
+    <line id="Light-21" x1="107.27" y1="41.16" x2="105.67" y2="17.21" fill="none" stroke="#a45f31" stroke-width="1.04" stroke-linecap="round"/>
+    <line id="Light-22" x1="112" y1="41" x2="112" y2="5" fill="none" stroke="#a45f31" stroke-width="1.28" stroke-linecap="round"/>
+    <line id="Light-23" x1="116.73" y1="41.16" x2="118.33" y2="17.21" fill="none" stroke="#a45f31" stroke-width="1.04" stroke-linecap="round"/>
+    <line id="Light-24" x1="121.44" y1="41.63" x2="125.43" y2="11.9" fill="none" stroke="#a45f31" stroke-width="1.28" stroke-linecap="round"/>
+    <line id="Light-25" x1="126.11" y1="42.42" x2="130.88" y2="18.89" fill="none" stroke="#a45f31" stroke-width="1.04" stroke-linecap="round"/>
+    <line id="Light-26" x1="130.72" y1="43.51" x2="140.2" y2="8.78" fill="none" stroke="#a45f31" stroke-width="1.28" stroke-linecap="round"/>
+    <line id="Light-27" x1="135.24" y1="44.91" x2="143.09" y2="22.23" fill="none" stroke="#a45f31" stroke-width="1.04" stroke-linecap="round"/>
+    <line id="Light-28" x1="139.66" y1="46.61" x2="151.34" y2="18.98" fill="none" stroke="#a45f31" stroke-width="1.28" stroke-linecap="round"/>
+    <line id="Light-29" x1="143.95" y1="48.6" x2="154.75" y2="27.16" fill="none" stroke="#a45f31" stroke-width="1.04" stroke-linecap="round"/>
+    <line id="Light-30" x1="148.11" y1="50.87" x2="166.41" y2="19.87" fill="none" stroke="#a45f31" stroke-width="1.28" stroke-linecap="round"/>
+    <line id="Light-31" x1="152.1" y1="53.41" x2="165.66" y2="33.6" fill="none" stroke="#a45f31" stroke-width="1.04" stroke-linecap="round"/>
+    <line id="Light-32" x1="155.92" y1="56.21" x2="174.47" y2="32.64" fill="none" stroke="#a45f31" stroke-width="1.28" stroke-linecap="round"/>
+    <line id="Light-33" x1="159.54" y1="59.26" x2="175.6" y2="41.43" fill="none" stroke="#a45f31" stroke-width="1.04" stroke-linecap="round"/>
+    <line id="Light-34" x1="162.94" y1="62.55" x2="188.78" y2="37.47" fill="none" stroke="#a45f31" stroke-width="1.28" stroke-linecap="round"/>
+    <line id="Light-35" x1="166.13" y1="66.05" x2="184.42" y2="50.52" fill="none" stroke="#a45f31" stroke-width="1.04" stroke-linecap="round"/>
+    <line id="Light-36" x1="169.07" y1="69.76" x2="193.18" y2="51.91" fill="none" stroke="#a45f31" stroke-width="1.28" stroke-linecap="round"/>
+    <line id="Light-37" x1="171.76" y1="73.66" x2="191.96" y2="60.7" fill="none" stroke="#a45f31" stroke-width="1.04" stroke-linecap="round"/>
+    <line id="Light-38" x1="174.18" y1="77.72" x2="205.71" y2="60.35" fill="none" stroke="#a45f31" stroke-width="1.28" stroke-linecap="round"/>
+    <line id="Light-39" x1="176.32" y1="81.94" x2="198.07" y2="71.78" fill="none" stroke="#a45f31" stroke-width="1.04" stroke-linecap="round"/>
+    <line id="Light-40" x1="178.18" y1="86.3" x2="206.15" y2="75.44" fill="none" stroke="#a45f31" stroke-width="1.28" stroke-linecap="round"/>
+    <line id="Light-41" x1="179.75" y1="90.76" x2="202.65" y2="83.59" fill="none" stroke="#a45f31" stroke-width="1.04" stroke-linecap="round"/>
+    <line id="Light-42" x1="181.01" y1="95.33" x2="216.01" y2="86.87" fill="none" stroke="#a45f31" stroke-width="1.28" stroke-linecap="round"/>
+    <line id="Light-43" x1="181.97" y1="99.96" x2="205.62" y2="95.89" fill="none" stroke="#a45f31" stroke-width="1.04" stroke-linecap="round"/>
+    <line id="Light-44" x1="182.62" y1="104.65" x2="212.46" y2="101.55" fill="none" stroke="#a45f31" stroke-width="1.28" stroke-linecap="round"/>
+    <path id="Sun" d="M46 100 C51.6 67.93 79.45 44.53 112 44.53 C144.55 44.53 172.4 67.93 178 100 C154.67 97.33 131.67 99.33 109 106 C89 100.67 68 98.67 46 100 Z" fill="#e79952"/>
+  </g>
+  <g id="WheatField">
+    <path id="Wheat" d="M5 125 C37.67 99.67 77.33 96.33 124 115 L93 132 C68.33 124 39 125.67 5 137 Z" fill="#ad4f29"/>
+    <path id="Harvest-0" d="M6 128 C36 105.33 73.67 101 119 115" fill="none" stroke="#ffc070" stroke-width="1.75" stroke-linecap="round"/>
+    <path id="Harvest-1" d="M6 132.4 C36 111 71.33 106.67 112 119.4" fill="none" stroke="#ffc070" stroke-width="1.75" stroke-linecap="round"/>
+    <path id="Harvest-2" d="M6 136.8 C36 116.67 69 112.33 105 123.8" fill="none" stroke="#ffc070" stroke-width="1.75" stroke-linecap="round"/>
+    <path id="Harvest-3" d="M6 141.2 C36 122.33 66.67 118 98 128.2" fill="none" stroke="#ffc070" stroke-width="1.75" stroke-linecap="round"/>
+  </g>
+  <g id="MeadowRows">
+    <path id="Meadow" d="M72 131 C127.33 103 175.67 97 217 113 L217 159 C168.33 139 120 129.67 72 131 Z" fill="#1f5246"/>
+    <path id="Grass-0" d="M83 129 C132.33 105 176.67 100.67 216 116" fill="none" stroke="#87b598" stroke-width="1.7" stroke-linecap="round"/>
+    <path id="Grass-1" d="M98 129.86 C142 109.62 181.33 107.17 216 122.5" fill="none" stroke="#87b598" stroke-width="1.7" stroke-linecap="round"/>
+    <path id="Grass-2" d="M113 130.72 C151.67 114.24 186 113.67 216 129" fill="none" stroke="#87b598" stroke-width="1.7" stroke-linecap="round"/>
+    <path id="Grass-3" d="M128 131.58 C161.33 118.86 190.67 120.17 216 135.5" fill="none" stroke="#87b598" stroke-width="1.7" stroke-linecap="round"/>
+    <path id="Grass-4" d="M143 132.44 C171 123.48 195.33 126.67 216 142" fill="none" stroke="#87b598" stroke-width="1.7" stroke-linecap="round"/>
+    <path id="Grass-5" d="M158 133.3 C180.67 128.1 200 133.17 216 148.5" fill="none" stroke="#87b598" stroke-width="1.7" stroke-linecap="round"/>
+    <path id="Grass-6" d="M173 134.16 C190.33 132.72 204.67 139.67 216 155" fill="none" stroke="#87b598" stroke-width="1.7" stroke-linecap="round"/>
+  </g>
+  <g id="CropRows">
+    <path id="Horizon" d="M5 140 C72 123 139 152 217 163" fill="none" stroke="#c97638" stroke-width="2.6" stroke-linecap="round"/>
+    <path id="Row-0" d="M12 138.6 C38 143 26 156 11 167" fill="none" stroke="#c97638" stroke-width="2.52" stroke-linecap="round"/>
+    <path id="Row-1" d="M20.2 137.87 C46.2 143.2 39.8 162.92 30.1 177" fill="none" stroke="#a45527" stroke-width="2.52" stroke-linecap="round"/>
+    <path id="Row-2" d="M28.4 137.24 C54.4 143.4 53.6 169.17 49.2 186.06" fill="none" stroke="#c97638" stroke-width="2.52" stroke-linecap="round"/>
+    <path id="Row-3" d="M36.6 136.77 C62.6 143.6 67.4 174.12 68.3 193.33" fill="none" stroke="#a45527" stroke-width="2.52" stroke-linecap="round"/>
+    <path id="Row-4" d="M44.8 136.55 C70.8 143.8 81.2 177.3 87.4 198.12" fill="none" stroke="#c97638" stroke-width="2.52" stroke-linecap="round"/>
+    <path id="Row-5" d="M53 136.6 C79 144 95 178.4 106.5 199.98" fill="none" stroke="#a45527" stroke-width="2.52" stroke-linecap="round"/>
+    <path id="Row-6" d="M61.2 136.95 C87.2 144.2 108.8 177.3 125.6 198.75" fill="none" stroke="#c97638" stroke-width="2.52" stroke-linecap="round"/>
+    <path id="Row-7" d="M69.4 137.57 C95.4 144.4 122.6 174.12 144.7 194.52" fill="none" stroke="#a45527" stroke-width="2.52" stroke-linecap="round"/>
+    <path id="Row-8" d="M77.6 138.44 C103.6 144.6 136.4 169.17 163.8 187.71" fill="none" stroke="#c97638" stroke-width="2.52" stroke-linecap="round"/>
+    <path id="Row-9" d="M85.8 139.47 C111.8 144.8 150.2 162.92 182.9 178.96" fill="none" stroke="#a45527" stroke-width="2.52" stroke-linecap="round"/>
+    <path id="Row-10" d="M94 140.6 C120 145 164 156 202 169.07" fill="none" stroke="#c97638" stroke-width="2.52" stroke-linecap="round"/>
+  </g>
+</svg>
