@@ -12,7 +12,6 @@ test("the full profile has the same introduction, work and contact links as the 
     text.includes("[PellaPro](https://apps.apple.com/us/app/pellapro/id1632482375)"),
   );
   assert.ok(text.includes("[Avanti](https://www.avantiwindow.com/)"));
-  assert.ok(text.includes("delivery options"));
   assert.ok(text.includes(`[${profile.email}](mailto:${profile.email})`));
   assert.ok(text.includes(profile.linkedin));
   assert.ok(text.includes(profile.github));
@@ -66,12 +65,25 @@ test("the current Yahoo role and both Scout listings come before previous jobs",
   assert.match(work, /I teach .*AI .*software/);
   assert.match(work, /helped .*Yahoo Weather .*from scratch/);
   assert.match(work, /Pella\*\*\. I briefly led full-stack development on \[PellaPro\]/);
-  assert.ok(work.includes("Amazon Shipping Engine"));
   assert.ok(work.indexOf("Yahoo") < work.indexOf("Pella"));
   assert.ok(llmsIndex(profile).includes("Yahoo Scout"));
   assert.ok(
     llmsIndex(profile).includes("Senior full-stack software engineer on Yahoo Scout"),
   );
+});
+
+test("the Amazon entry names all three places shoppers see delivery options", () => {
+  const entry = markdown(profile)
+    .split("\n")
+    .find((line) => line.startsWith("- **Amazon"));
+  assert.ok(entry);
+  assert.match(entry, /^- \*\*Amazon\*\*\. I worked on Shipping Engine/);
+  assert.ok(
+    entry.includes(
+      "delivery options in search results, on product detail pages and at checkout",
+    ),
+  );
+  assert.ok(llmsIndex(profile).includes("Previously at Pella and Amazon."));
 });
 
 test("the profile and agent index send AI inquiries directly to Pasture", () => {

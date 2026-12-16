@@ -15,7 +15,9 @@ test("a visitor can recognize Andrew and reach him immediately", async ({ page }
   await expect(page.getByText(/I teach .*AI .*software/)).toBeVisible();
   await expect(page.getByText(/Yahoo Weather/)).toBeVisible();
   await expect(page.getByText(/I briefly led full-stack development/)).toBeVisible();
-  await expect(page.getByText("Amazon Shipping Engine")).toBeVisible();
+  const amazon = page.getByRole("paragraph").filter({ hasText: "Shipping Engine" });
+  await expect(amazon.locator("strong")).toHaveText(["Amazon"]);
+  await expect(amazon).toContainText(/search results.*product detail pages.*checkout/);
   const links = [
     [profile.email, `mailto:${profile.email}`],
     ["Save contact", contactPath],
