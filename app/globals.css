@@ -14,7 +14,7 @@
 
 @media (prefers-color-scheme: dark) {
   :root {
-    --paper: #141d1b;
+    --paper: #0f1715;
     --ink: #fcf1d5;
     --text: #e5dfce;
     --subtle: #c1bbac;
@@ -22,6 +22,9 @@
     --on-accent: #141d1b;
     --rule: #6d573f;
     --horizon: url("/rise-night.svg");
+  }
+  .field-card {
+    outline: 1px solid #7d664c;
   }
 }
 
@@ -36,7 +39,7 @@ body {
   -webkit-font-smoothing: antialiased;
 }
 main {
-  width: min(36rem, 100% - 2.5rem);
+  width: min(35rem, 100% - 2.5rem);
   margin-inline: auto;
   padding-block: clamp(2rem, 6vh, 5rem) 2rem;
   overflow-wrap: anywhere;
@@ -47,8 +50,7 @@ h2 {
   margin: 0;
 }
 h1,
-h2,
-.invitation {
+h2 {
   font-family: var(--serif);
   font-weight: 440;
   color: var(--ink);
@@ -82,6 +84,15 @@ header div,
 .guide h1 {
   flex: 1 1 9rem;
 }
+.field-card {
+  container: card / inline-size;
+  background: #151e1b;
+  padding-top: clamp(1.2rem, 4.5vw, 1.8rem);
+  border-radius: 1rem;
+  overflow: hidden;
+  box-shadow: 0 6px 24px -14px #21180fa6;
+  row-gap: 0;
+}
 header img {
   width: clamp(2.65rem, 13vw, 5rem);
   height: auto;
@@ -89,11 +100,29 @@ header img {
   padding: 0.17rem;
   border: 1px solid var(--rule);
 }
+.field-card img {
+  max-width: 90%;
+  margin-left: 5%;
+  border-color: #bc905e;
+}
+.field-card div {
+  padding-right: 0.5rem;
+}
+.field-card h1 {
+  font-size: clamp(1.75rem, 8vw, 2.78rem);
+  color: #fcf1d5;
+}
 header p {
-  color: var(--accent);
+  color: #efb281;
   font-size: clamp(0.84rem, 3.65vw, 1.02rem);
   line-height: 1.35;
   font-weight: 590;
+}
+.panorama {
+  display: block;
+  width: 100%;
+  height: auto;
+  margin-top: 0.45rem;
 }
 .fields {
   width: clamp(3.8rem, 20vw, 8.5rem);
@@ -126,9 +155,8 @@ address {
   justify-content: space-between;
   font-style: normal;
   font-size: 0.95rem;
-  border-block: 1px solid var(--rule);
-  padding-block: 0.9rem;
-  margin-block: 1.3rem 1.55rem;
+  padding-block: 0.6rem;
+  margin-block: 0.48rem 1rem;
 }
 address a,
 nav a,
@@ -145,24 +173,21 @@ footer a,
   color: var(--on-accent);
   text-decoration: none;
   justify-content: center;
-  border-radius: 0.18rem;
+  border-radius: 2rem;
 }
 .save:hover {
   background: color-mix(in srgb, var(--accent) 85%, var(--ink));
 }
 .invitation {
-  margin-top: 1.45rem;
-  font-size: clamp(1.42rem, 3.7vw, 1.72rem);
-  line-height: 1.22;
-  letter-spacing: -0.022em;
-  text-wrap: balance;
+  color: var(--ink);
+  margin-top: 0.82rem;
 }
 .guide-link {
   margin-top: 0.28rem;
   font-size: 0.97rem;
 }
 section {
-  margin: 1.85rem 0;
+  margin: 1rem 0 1.85rem;
 }
 .profile section {
   container-type: inline-size;
@@ -170,6 +195,11 @@ section {
 @container (min-width: 8em) {
   .profile section p a {
     white-space: nowrap;
+  }
+}
+@container card (width < 16.5em) {
+  .field-card div {
+    padding-inline: 5%;
   }
 }
 .guide nav {
@@ -216,14 +246,12 @@ footer a:last-child {
   }
   address {
     gap: 0.28rem;
-    margin-block: 1rem 1.2rem;
-    padding-block: 0.45rem 0.86rem;
   }
   .save {
     width: 100%;
   }
   section {
-    margin-block: 1.42rem;
+    margin-bottom: 1.42rem;
   }
   footer {
     gap: 0.7rem;
@@ -241,12 +269,23 @@ footer a:last-child {
   h1 {
     font-size: 1.55rem;
   }
-  .invitation {
-    margin-top: 1.05rem;
+  .field-card {
+    padding-top: 1rem;
   }
 }
 
 @media (prefers-reduced-motion: no-preference) {
+  .panorama #Birds > * {
+    transform-box: fill-box;
+    transform-origin: center;
+    animation: glide 3.5s ease-in-out both;
+  }
+  .panorama #Birds > :nth-child(2) {
+    animation-delay: 0.32s;
+  }
+  .panorama #Birds > :last-child {
+    animation-delay: 0.53s;
+  }
   .fields path {
     transform-box: fill-box;
     transform-origin: 50% 60%;

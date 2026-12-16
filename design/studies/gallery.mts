@@ -46,15 +46,16 @@ async function styleSheet() {
   return `${site.replaceAll('url("/rise-', 'url("rise-')}\n${styles}`;
 }
 
-async function capture(page: Page, path: string) {
+async function capture(page: Page, path: string, firstLight = "") {
   const response = await page.goto(new URL(path, origin).href);
   if (!response?.ok() || !(await page.title()).includes("Andrew Fulton"))
     throw new Error(`Expected Andrew’s production preview at ${origin}`);
-  const fields = (await readFile(`${source}/iowa-fields.svg`, "utf8"))
+  // External SVG fragments are blocked by some browsers when opening a local file.
+  const fields = (await readFile("public/iowa-fields.svg", "utf8"))
     .replace(/<\?xml[^>]*>/, "")
     .replace("<svg ", '<svg aria-hidden="true" class="panorama" ');
   return page.locator("main").evaluate(
-    (main, { studies, fields }) => {
+    (main, { studies, fields, firstLight }) => {
       const variants: Record<string, string> = {};
       for (const id of studies) {
         const root = main.cloneNode(true) as HTMLElement;
@@ -65,7 +66,15 @@ async function capture(page: Page, path: string) {
           const address = root.querySelector("address");
           if (!header || !section || !address)
             throw new Error("Expected a profile with a header, contact and experience.");
-          if (id === "02") header.insertAdjacentHTML("beforeend", fields);
+          const panorama = header.querySelector(".panorama");
+          if (!panorama) throw new Error("Missing Field card landscape.");
+          if (id === "02") {
+            panorama.outerHTML = fields;
+          } else {
+            header.removeAttribute("class");
+            panorama.remove();
+            if (id === "01") header.insertAdjacentHTML("beforeend", firstLight);
+          }
           if (id === "04") {
             const panel = document.createElement("div");
             panel.className = "portrait";
@@ -97,13 +106,15 @@ async function capture(page: Page, path: string) {
       }
       return variants;
     },
-    { studies, fields },
+    { studies, fields, firstLight },
   );
 }
 
 async function exportStudies(page: Page) {
   const styles = await styleSheet();
-  const pages = [await capture(page, "/"), await capture(page, workflows.path)];
+  const workflow = await capture(page, workflows.path);
+  const engraving = await page.locator("header .fields").evaluate((svg) => svg.outerHTML);
+  const pages = [await capture(page, "/", engraving), workflow];
   for (const mode of ["auto", "light", "dark"]) {
     const media = mode === "light" ? "not all" : "all";
     const theme =

@@ -671,7 +671,7 @@
       </div>
     </template>
     <noscript>
-      This gallery needs JavaScript.<a href="01/index.html">Open First light</a>
+      This gallery needs JavaScript. <a href="02/index.html">Open Field card</a>
     </noscript>
     <script>
       const find = (selector) => document.querySelector(selector);
@@ -889,7 +889,8 @@
       }
       all.onclick = () => change({ chosen: [] });
       compare.onclick = () => {
-        const id = state.chosen[0] || ids[0];
+        if (!state.chosen.length) return change({ chosen: ["02", "01"] });
+        const id = state.chosen[0];
         change({ chosen: state.chosen.length === 2 ? [id] : [id, neighbor(id, 1)] });
       };
       phone.onclick = () => change({ phone: !state.phone });

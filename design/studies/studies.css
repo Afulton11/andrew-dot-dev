@@ -1,4 +1,4 @@
-/* These studies live outside Next's public directory. First light uses the site CSS. */
+/* These studies live outside Next's public directory. Field card uses the site CSS. */
 @font-face {
   font-family: "Manrope Variable";
   src: url("Manrope.woff2");
@@ -19,78 +19,48 @@ body:not(.v01) {
   container: study / inline-size;
   min-height: 100vh;
 }
-body:not(.v01) .profile .fields {
-  display: none;
-}
 
-/* 02. Field card */
-.v02 main {
-  width: min(35rem, 100% - 2.5rem);
-}
-.v02 .profile header {
-  background: #151e1b;
-  padding: clamp(1.2rem, 4.5vw, 1.8rem) 0 0;
-  border-radius: 1rem;
-  overflow: hidden;
-  box-shadow: 0 6px 24px -14px #21180fa6;
-  row-gap: 0;
-}
-.v02 .profile header img {
-  margin-left: 5%;
-  border-color: #bc905e;
-}
-.v02 .profile header div {
-  padding-right: 0.5rem;
-}
-.v02 .profile h1 {
-  font-size: clamp(1.75rem, 8vw, 2.78rem);
-  color: #fcf1d5;
-}
-.v02 header p {
-  color: #efb281;
-}
-.panorama {
-  display: block;
-  width: 100%;
-  height: auto;
-  margin-top: 0.45rem;
-}
-@media (prefers-reduced-motion: no-preference) {
-  .panorama #Birds path {
-    animation: glide 3.5s ease-in-out both;
-    transform-box: fill-box;
-    transform-origin: center;
-  }
-  .panorama #Birds path:nth-child(2) {
-    animation-delay: 0.32s;
-  }
-  .panorama #Birds path:last-child {
-    animation-delay: 0.53s;
-  }
-}
-.v02 address {
-  margin-block: 0.48rem 1rem;
-  border: 0;
-  padding-block: 0.6rem;
-}
-.v02 .save {
-  border-radius: 2rem;
-}
-.v02 .invitation {
-  font: inherit;
-  letter-spacing: inherit;
-  margin-top: 0.82rem;
-  text-wrap: pretty;
-}
-.v02 section {
-  margin-top: 1rem;
-}
+/* Earlier designs retain the ruled contact row and serif invitation. */
 @media (prefers-color-scheme: dark) {
-  .v02 {
-    --paper: #0f1715;
+  body:not(.v02) {
+    --paper: #141d1b;
   }
-  .v02 .profile header {
-    outline: 1px solid #7d664c;
+}
+:where(body:not(.v02)) main {
+  width: min(36rem, 100% - 2.5rem);
+}
+:where(body:not(.v02)) header p {
+  color: var(--accent);
+}
+:where(body:not(.v02)) address {
+  border-block: 1px solid var(--rule);
+  padding-block: 0.9rem;
+  margin-block: 1.3rem 1.55rem;
+}
+:where(body:not(.v02)) .save {
+  border-radius: 0.18rem;
+}
+:where(body:not(.v02)) .invitation {
+  font: 440 clamp(1.42rem, 3.7vw, 1.72rem) / 1.22 var(--serif);
+  letter-spacing: -0.022em;
+  margin-top: 1.45rem;
+  text-wrap: balance;
+}
+:where(body:not(.v02)) section {
+  margin-top: 1.85rem;
+}
+@media (max-width: 32rem) {
+  :where(body:not(.v02)) address {
+    margin-block: 1rem 1.2rem;
+    padding-block: 0.45rem 0.86rem;
+  }
+  :where(body:not(.v02)) section {
+    margin-top: 1.42rem;
+  }
+}
+@media (max-width: 22rem) {
+  :where(body:not(.v02)) .invitation {
+    margin-top: 1.05rem;
   }
 }
 
@@ -641,9 +611,6 @@ body:not(.v01) .profile .fields {
 }
 
 @media (max-width: 22rem) {
-  .v02 .profile header {
-    padding-top: 1rem;
-  }
   .v04 .profile address {
     padding-top: 0.35rem;
     padding-bottom: 0.75rem;
@@ -662,9 +629,6 @@ body:not(.v01) .profile .fields {
 
 /* At large text sizes, keep the name intact and return to one column. */
 @container study (width < 19em) {
-  .v02 .profile header div {
-    padding-inline: 5%;
-  }
   .v03 .profile h1 {
     font-size: 1.85rem;
   }

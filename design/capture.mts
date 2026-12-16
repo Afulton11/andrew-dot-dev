@@ -37,16 +37,22 @@ try {
   await share.goto(new URL("/", origin).href);
   await share.addStyleTag({
     content: `
-      main { width: 1040px; padding-block: 0; }
+      main { width: 100%; padding: 0; }
       main > :not(header) { display: none; }
-      header { height: 630px; display: grid; grid-template-columns: 1fr 400px; }
-      header img { width: 128px; position: absolute; top: 76px; }
-      header h1 { font-size: 94px; }
-      header p { font-size: 37px; }
-      header .fields { width: 370px; justify-self: end; transform: translateY(-24px); }
-      header::after { content: "${profile.business}   ·   ${profile.city}";
-        position: absolute; bottom: 72px; width: 1040px; padding-top: 24px;
-        border-top: 1px solid var(--rule); font-size: 28px; white-space: pre; }
+      .field-card {
+        height: 630px; border-radius: 0; padding: 0;
+        align-content: space-between; column-gap: 38px;
+      }
+      .field-card img { width: 170px; padding: 5px; border-width: 2px; }
+      .field-card img, .field-card div { margin-top: 62px; }
+      .field-card h1 { font-size: 92px; }
+      .field-card p { font-size: 37px; }
+      .field-card div::after {
+        content: "${profile.business}   ·   ${profile.city}";
+        display: block; margin-top: 8px; color: var(--subtle);
+        font-size: 26px; white-space: pre;
+      }
+      .panorama { margin-top: 0; }
     `,
   });
   await share.evaluate(() => document.fonts.ready);

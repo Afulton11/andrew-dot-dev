@@ -1,9 +1,8 @@
 import { ArrowRight } from "lucide-react";
-import Image from "next/image";
-import { fullName, markdownPath, profile } from "../lib/profile";
+import { markdownPath, profile } from "../lib/profile";
 import { workflows } from "../lib/workflows";
 import { Contact, Footer, WithPasture } from "./contact";
-import { FirstLight } from "./first-light";
+import { FieldCard } from "./field-card";
 import { identity, profileMetadata, StructuredData } from "./search";
 
 export const metadata = profileMetadata;
@@ -12,14 +11,7 @@ export default function Home() {
   return (
     <main className="profile">
       <StructuredData data={identity} />
-      <header>
-        <Image src="/andrew.jpg" alt="" width={80} height={80} preload unoptimized />
-        <div>
-          <h1>{fullName(profile)}</h1>
-          <p>{profile.role}</p>
-        </div>
-        <FirstLight />
-      </header>
+      <FieldCard />
 
       <Contact />
 
