@@ -1,6 +1,6 @@
-# Pasture card mockups
+# Earlier landscape card mockups
 
-Blender maps the 2100 × 1200 trim PNGs onto 3.5 × 2 inch cards with 0.46 mm matte stock. Use `npm run proof` for the full-bleed print proof.
+Blender maps the 2100 × 1200 trim PNGs onto 3.5 × 2 inch cards with 0.46 mm matte stock. The active [Copper card](../copper/README.md) has its own artwork and [full-bleed proof](../../../output/pdf/pasture-card.pdf).
 
 Start at the repo root. Put `blender` on your PATH or set `BLENDER` to its executable. We used Blender 5.2.3 LTS, macOS `sips` and Swift with Apple Vision. Omit `--metal` to render the portrait on the CPU. Grain can vary by device.
 

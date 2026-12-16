@@ -22,7 +22,7 @@
     "uml": "uv run --locked .agents/quality.py uml",
     "cards": "node design/cards/render.mts",
     "motion": "node design/cards/render.mts --motion",
-    "proof": "npm run cards && uv run design/cards/proof.py",
+    "proof": "uv run design/cards/proof.py",
     "previews": "node design/capture.mts"
   },
   "dependencies": {
