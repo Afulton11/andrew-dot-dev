@@ -1,6 +1,6 @@
 # Six Copper layouts
 
-The site uses [02 Field card](../previews/mobile.png). [Compare all six phone layouts](../previews/options.jpg) to see how the same profile reads in each design. The gallery reuses both pages from the local production build, including the contact download and the link to Pasture LLC.
+The site uses [02 Field card](../previews/mobile.png). [Compare all six phone layouts](../previews/options.jpg) to see how the same profile reads in each design. The gallery reuses the homepage from the local production build, including the contact download and the link to Pasture LLC.
 
 | Design | What changes | What to check |
 | --- | --- | --- |
@@ -26,8 +26,8 @@ With EffectCraft CLI on PATH, run `npm run studies:boards` after exporting the g
 
 ## Revise a study
 
-For Field card, edit the [site header](../../app/field-card.tsx) and follow the [artwork instructions](../../docs/changes.md#rebuild-the-artwork). The workflow page keeps the small First light engraving.
+For Field card, edit the [site header](../../app/field-card.tsx) and follow the [artwork instructions](../../docs/changes.md#rebuild-the-artwork). Those instructions also cover the smaller First light engraving, which appears only in the gallery.
 
-For gallery-only artwork, edit the matching VectorCraft file and export the neighboring SVG with two decimal places. Adjust the study’s named rules in [studies.css](studies.css) and its structure in [gallery.mts](gallery.mts). Keep both contact actions operable and verify the workflow and return links. Repeat the phone, desktop and keyboard checks in [the change process](../../docs/changes.md).
+For the bridge, wheat or initials, edit the matching VectorCraft file and export the neighboring SVG with two decimal places. Adjust the study’s named rules in [studies.css](studies.css) and its structure in [gallery.mts](gallery.mts). Keep both contact actions operable and check that Visit Pasture LLC links directly to the business site in all six layouts. Repeat the phone, desktop and keyboard checks in [the change process](../../docs/changes.md).
 
 If another layout becomes the default, move its essential markup, art and styles to the site. Update the gallery so the six-way comparison remains accurate. Keep the gallery scripts and unused styles outside the app and public assets.

@@ -11,7 +11,7 @@ Use Andrew’s latest public instructions for attribution. Use first-party sourc
 | Change | Edit first | Check before handoff |
 | --- | --- | --- |
 | Add or revise work | [Profile](../lib/profile.ts) | Confirm tense, scope and links. Compare HTML, Markdown, contact, metadata and agent summary. |
-| Change a business example | [Workflows](../lib/workflows.ts) | Start from a real question or a clearly hypothetical example. Keep a useful next step and a working contact link. |
+| Change the business invitation | [Profile](../lib/profile.ts) | Check that the single link below the question opens [Pasture LLC](https://carewithpasture.com/) directly. Compare its destination with the Markdown, agent index and organization record. |
 | Add a page | Its reader’s task and a link from an existing page | Give it a distinct title, canonical, Markdown route and alternate link. Update the [sitemap](../app/sitemap.ts), [index](../lib/formats.ts) and tests. |
 | Retire content | Source record or route | Remove stale links, claims, schemas, screenshots and alternates together. Redirect moved URLs to a matching replacement. A genuinely deleted URL can return 404. Keep the printed root URL working. |
 | Change style | A named token or component in [FigCraft](../design/Andrew-Fulton.figcraft) and [CSS](../app/globals.css) | Record why the existing element falls short. Compare both themes and a small phone against the [brand guide](design.md). Carry the change through affected artwork. |
@@ -26,16 +26,16 @@ Use Andrew’s latest public instructions for attribution. Use first-party sourc
 
 ## Review a new layout
 
-Use [02 Field card](../design/previews/mobile.png) as the baseline in the [local gallery](../design/studies/README.md). Compare how quickly a visitor can recognize Andrew, save the contact and find the example. Check keyboard switching in both panes, oversized text at 320px and 944px, and the light and dark thumbnails. Keep alternatives in the gallery. Ship one layout on the website.
+Use [02 Field card](../design/previews/mobile.png) as the baseline in the [local gallery](../design/studies/README.md). Compare how quickly a visitor can recognize Andrew, save his contact and find the link to Pasture LLC. Check keyboard switching in both panes, oversized text at 320px and 944px, and the light and dark thumbnails. Keep alternatives in the gallery. Ship one layout on the website.
 
 ## Rebuild the artwork
 
 Run the commands below from the repository root as needed. The website build uses the checked-in exports. It needs none of the desktop design apps.
 
-- Run `npm run previews` against a production build on port 3000 to capture the profile, workflow and social image. For a different port, append `-- http://127.0.0.1:PORT/`. Refresh the browser reference layers in FigCraft at native size. Use `npm run studies` and `npm run studies:boards` for gallery and EffectCraft exports.
+- Run `npm run previews` against a production build on port 3000 to capture the profile and social image. For a different port, append `-- http://127.0.0.1:PORT/`. Refresh the browser reference layers in FigCraft at native size. Use `npm run studies` and `npm run studies:boards` for gallery and EffectCraft exports.
 - Use FigCraft CLI 0.20 or newer. From the repository root, run `mkdir -p out` and `figcraft-cli run design/figcraft.json --in design/Andrew-Fulton.figcraft --out out/check.figcraft --strict`. This loads [the typefaces](../design/fonts/README.md) for this session and exports the system board. Verify zero missing families and check the italic and bold samples.
 - For the profile, edit [the Iowa fields](../design/artwork/copper/iowa-fields.vectorcraft) in VectorCraft. Run `vectorcraft-cli --safe-mode convert design/artwork/copper/iowa-fields.vectorcraft public/iowa-fields.svg --decimals 2`. Preserve the group and object IDs in [the SVG](../public/iowa-fields.svg), including `Swallow1`, `Swallow2` and `Swallow3`. The [Field card header](../app/field-card.tsx) uses them to move the birds while the sun and fields stay still.
-- For the workflow page, export the smaller engraving with `vectorcraft-cli --safe-mode convert design/artwork/copper/rise-day.vectorcraft public/rise-day.svg --decimals 2` and repeat for `rise-night`. Keep its three swallows in [First light](../app/first-light.tsx). Check both pages with reduced motion enabled.
+- Only the gallery’s 01 First light uses the smaller engraving. Export it with `vectorcraft-cli --safe-mode convert design/artwork/copper/rise-day.vectorcraft design/studies/rise-day.svg --decimals 2` and repeat for `rise-night`. Keep the [three swallows](../design/studies/first-light.svg) separate so the fields stay still. Check the study with reduced motion enabled.
 - Run `npm run proof` with uv to regenerate the [Copper proof](../output/pdf/pasture-card.pdf) directly from the two outlined SVGs. Inspect the 600 ppi faces before and after trimming. Scan the QR, then compare the downloaded contact with the visible email. For foil, see the [finishing notes](../design/cards/copper/README.md).
 - The historical landscape cards use `npm run cards` and the [Blender instructions](../design/cards/studio/README.md). Their motion study uses `npm run motion` with AniCraft and EffectCraft on PATH. Neither command changes Copper’s proof or the website share image.
 
@@ -43,4 +43,4 @@ Run the commands below from the repository root as needed. The website build use
 
 Use an Angular-style commit subject. In the PR, name the visitor problem, evidence, reviewer findings, test results, remaining limits and a rollback. Link the new previews. Leave it unmerged unless Andrew authorized publishing. A PR alone never authorizes printing, outreach, external listings or domain changes.
 
-If a check fails before release, fix the branch or revert the affected commit there. For a released regression, prepare a revert of the merged change, including generated assets. Recheck both URLs and the QR destination, then follow the authorized release process.
+If a check fails before release, fix the branch or revert the affected commit there. For a released regression, prepare a revert of the merged change, including generated assets. Recheck the [public URLs](search.md#check-a-release), business link and QR destination, then follow the authorized release process.

@@ -6,15 +6,17 @@ A visitor who has just met Andrew should recognize his face and find his email o
 
 ## Voice
 
-Write in the first person on the personal site. Andrew is a husband and dad in Ankeny, Iowa. “Applied AI Engineer” is the work he offers through [Pasture LLC](https://carewithpasture.com/). His role at Yahoo belongs in Experience.
+Write in the first person on the personal site. Andrew is a husband and dad in Ankeny, Iowa. “Applied AI Engineer” describes the work he offers through Pasture LLC. His role at Yahoo belongs in Experience.
 
-Start with a job someone did recently. Ask where they waited, repeated a step or had to fix a mistake. Show how to test a simpler process, software or AI against the same job. Let readers know when an example is hypothetical. Check all claims about work, clients and results with [the change process](changes.md).
+Explain how Andrew helps local businesses use AI. Follow the question with one [Visit Pasture LLC](https://carewithpasture.com/) link. Keep the company name in the preceding paragraph as plain text. The [link label should name its destination](https://www.w3.org/WAI/WCAG22/Understanding/link-purpose-in-context.html).
+
+Start the Pella entry with “I briefly led full-stack development on PellaPro” and describe Andrew’s contribution to Avanti separately. Check claims about work, clients and results with [the change process](changes.md).
 
 [Copyfolio’s examples](https://blog.copyfol.io/personal-brand-examples) informed the choice to carry a recognizable face and a single voice across the site. Leave the business site room to explain the company’s services in its own voice.
 
 ## Copper on screen
 
-The [stylesheet](../app/globals.css) defines the website. The [FigCraft file](../design/Andrew-Fulton.figcraft) pairs a [system board](../design/previews/system.png) with phone layouts in both appearances, outlined card faces and browser captures. The name, role, question, contact labels, portrait and illustrations are editable on each phone frame. The prose and controls underneath are browser references. Edit the actual content in [the profile](../lib/profile.ts) and [workflow example](../lib/workflows.ts).
+The [stylesheet](../app/globals.css) defines the website. The [FigCraft file](../design/Andrew-Fulton.figcraft) pairs a [system board](../design/previews/system.png) with phone layouts in both appearances, outlined card faces and browser captures. The name, role, question, contact labels, portrait and illustrations are editable on each phone frame. The prose and controls underneath are browser references. Edit the actual content in [the profile](../lib/profile.ts).
 
 | Purpose | CSS token | Day | Night |
 | --- | --- | --- | --- |
@@ -31,7 +33,7 @@ The [stylesheet](../app/globals.css) defines the website. The [FigCraft file](..
 - Set the name and headings in Newsreader at weight 440. Use Manrope at 485 for body text, 1.04rem with 1.58 line spacing. Below 22rem, use 1rem with 1.5 line spacing. Check the actual lines and punctuation at phone size. [Steve Jobs on typography](https://news.stanford.edu/stories/2005/06/youve-got-find-love-jobs-says) informed this check.
 - Underline links in prose. Give contact actions visible labels, high contrast, keyboard focus and at least 44px of height. Save contact downloads the vCard without a sign-in. See [Don Norman on signifiers](https://jnd.org/signifiers-not-affordances/) and [Nielsen’s recognition principle](https://www.nngroup.com/articles/ten-usability-heuristics/).
 - Keep the reading surface and primary action opaque. Reserve translucent details for decorative edges or the comparison viewer. Recheck [text contrast](https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum.html) on the rendered surface in each appearance. [Figma’s glass examples](https://www.figma.com/resource-library/glassmorphism/) and [NN/g’s legibility guidance](https://www.nngroup.com/articles/glassmorphism/) informed that limit.
-- Follow system appearance. Keep the sun and fields fixed. The three swallows glide once and settle by 4.03 seconds on the profile and 4.08 seconds on the [workflow page](../design/previews/workflows.png). With reduced motion, keep the entire scene still.
+- Follow system appearance. Keep the sun and fields fixed. The three swallows glide once and settle by 4.03 seconds. With reduced motion, keep the entire scene still.
 
 [Figma’s trend survey](https://www.figma.com/resource-library/web-design-trends/) informed the [six studies](../design/studies/README.md). [Dieter Rams’ design principles](https://www.vitsoe.com/us/about/good-design) informed the decision to keep one short column.
 
