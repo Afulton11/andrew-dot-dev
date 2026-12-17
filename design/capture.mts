@@ -34,8 +34,8 @@ try {
   await share.goto(new URL("/", origin).href);
   await share.addStyleTag({
     content: `
-      main { width: 100%; padding: 0; }
-      main > :not(header) { display: none; }
+      .profile { width: 100%; padding: 0; }
+      main > :not(header), footer { display: none; }
       .field-card {
         height: 630px; border-radius: 0; padding: 0;
         align-content: space-between; column-gap: 38px;

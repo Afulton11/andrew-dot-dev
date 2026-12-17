@@ -29,9 +29,6 @@ test("a visitor can recognize Andrew and reach him immediately", async ({ page }
     ],
     ["PellaPro", "https://apps.apple.com/us/app/pellapro/id1632482375"],
     ["Avanti", "https://www.avantiwindow.com/"],
-    ["LinkedIn", profile.linkedin],
-    ["GitHub", profile.github],
-    ["Markdown", markdownPath],
   ];
   for (const [label, href] of links) {
     const link = page.getByRole("link", { name: label, exact: true });

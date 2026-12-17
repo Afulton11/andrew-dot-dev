@@ -54,11 +54,11 @@ async function capture(page: Page) {
   const fields = (await readFile("public/iowa-fields.svg", "utf8"))
     .replace(/<\?xml[^>]*>/, "")
     .replace("<svg ", '<svg aria-hidden="true" class="panorama" ');
-  return page.locator("main").evaluate(
-    (main, { studies, fields, firstLight }) => {
+  return page.locator(".profile").evaluate(
+    (column, { studies, fields, firstLight }) => {
       const variants: Record<string, string> = {};
       for (const id of studies) {
-        const root = main.cloneNode(true) as HTMLElement;
+        const root = column.cloneNode(true) as HTMLElement;
         for (const script of root.querySelectorAll("script")) script.remove();
         const header = root.querySelector("header");
         const section = root.querySelector("section");
