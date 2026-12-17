@@ -37,6 +37,7 @@ ${work.join("\n")}
 }
 
 export function llmsIndex(person: Profile) {
+  const previousEmployers = person.work.slice(1).map(({ name }) => name);
   return `# ${fullName(person)}
 
 > ${person.description}
@@ -45,7 +46,7 @@ ${person.invitation}
 
 ## Profile
 
-- [Full profile in Markdown](${new URL(markdownPath, person.site)}): ${person.jobTitle} on Yahoo Scout. Previously at Pella and Amazon Shipping Engine.
+- [Full profile in Markdown](${new URL(markdownPath, person.site)}): ${person.jobTitle} on Yahoo Scout. Previously at ${new Intl.ListFormat("en").format(previousEmployers)}.
 - [Personal website](${person.site}): The same information in HTML.
 
 ## Contact

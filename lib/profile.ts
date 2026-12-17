@@ -55,8 +55,10 @@ export const profile = {
       ],
     },
     {
-      name: "Amazon Shipping Engine",
-      details: ["I worked on the software that shows you delivery options at checkout."],
+      name: "Amazon",
+      details: [
+        "I worked on Shipping Engine, which shows you delivery options in search results, on product detail pages and at checkout.",
+      ],
     },
   ],
 };
