@@ -1,5 +1,5 @@
 import { expect, test } from "@playwright/test";
-import { profile } from "../lib/profile";
+import { markdownPath, profile } from "../lib/profile";
 
 const home = "https://andrewfulton.dev/";
 
@@ -26,6 +26,33 @@ test("the retired page and its Markdown are absent", async ({ request }) => {
 
 test.describe("without JavaScript", () => {
   test.use({ javaScriptEnabled: false });
+
+  test("readers can reach all four footer links by keyboard", async ({
+    page,
+    browserName,
+  }) => {
+    await page.goto("/");
+    const footer = page.getByRole("contentinfo");
+    await expect(footer).toHaveCount(1);
+    await page.getByRole("main").getByRole("link").last().focus();
+    const nextLink =
+      browserName === "webkit" && process.platform === "darwin" ? "Alt+Tab" : "Tab";
+    for (const [name, href] of [
+      ["Email me", `mailto:${profile.email}`],
+      ["LinkedIn", profile.linkedin],
+      ["GitHub", profile.github],
+      ["Profile in Markdown", markdownPath],
+    ]) {
+      const link = footer.getByRole("link", { name, exact: true });
+      await expect(link).toHaveAttribute("href", href);
+      await page.keyboard.press(nextLink);
+      await expect(link).toBeFocused();
+      await expect(link).toBeInViewport({ ratio: 1 });
+      const box = await link.boundingBox();
+      expect(box?.height).toBeGreaterThanOrEqual(44);
+      expect(box?.width).toBeGreaterThanOrEqual(44);
+    }
+  });
 
   test("the AI invitation links directly to Pasture LLC", async ({ page }) => {
     await page.goto("/");
@@ -88,7 +115,7 @@ test.describe("without JavaScript", () => {
     for (const paragraph of await page.locator("main p").allTextContents()) {
       expect(plainText).toContain(paragraph);
     }
-    await page.getByRole("link", { name: "Markdown", exact: true }).click();
+    await page.getByRole("link", { name: "Profile in Markdown", exact: true }).click();
     await expect(page).toHaveURL("/index.md");
     expect((await page.locator("body").innerText()).trim()).toBe(text.trim());
   });

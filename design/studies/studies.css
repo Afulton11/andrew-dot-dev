@@ -26,7 +26,7 @@ body:not(.v01) {
     --paper: #141d1b;
   }
 }
-:where(body:not(.v02)) main {
+:where(body:not(.v02)) .profile {
   width: min(36rem, 100% - 2.5rem);
 }
 :where(body:not(.v02)) header p {
@@ -96,10 +96,8 @@ body:not(.v01) {
 }
 
 /* 03. Letterpress */
-.v03 main {
-  width: min(31.5rem, 100% - 3rem);
-}
 .v03 .profile {
+  width: min(31.5rem, 100% - 3rem);
   border-top: 4px double var(--accent);
   margin-top: clamp(1.2rem, 5vh, 3.1rem);
   padding-top: 1.6rem;
@@ -376,7 +374,7 @@ body:not(.v01) {
 .v05 {
   --mono: ui-monospace, "SFMono-Regular", Consolas, monospace;
 }
-.v05 main {
+.v05 .profile {
   width: min(40rem, 100% - 2.5rem);
 }
 .v05 h1 {
