@@ -19,12 +19,13 @@ test("the full profile has the same introduction, work and contact links as the 
   assert.doesNotMatch(text, /<html|<script|medium\.com|Articles/i);
 });
 
-test("llms.txt identifies Andrew and links to the canonical site and full text", () => {
+test("llms.txt identifies Andrew and links to his profile and contact card", () => {
   const text = llmsIndex(profile);
   assert.match(text, /^# Andrew Fulton\n\n> .+Pasture LLC/);
   assert.match(text, /\n## .+\n\n- \[.+\]\(https:\/\/andrewfulton\.dev\/index\.md\)/);
   assert.ok(text.includes("(https://andrewfulton.dev/)"));
-  assert.ok(text.includes(profile.email));
+  assert.ok(text.includes(`[${profile.email}](mailto:${profile.email})`));
+  assert.ok(text.includes("[Save contact](https://andrewfulton.dev/andrew-fulton.vcf)"));
 });
 
 test("the contact imports as an individual with only the published business details", () => {

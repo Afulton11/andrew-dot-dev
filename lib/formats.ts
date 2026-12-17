@@ -4,6 +4,13 @@ function businessLink({ businessLinkLabel, businessSite }: Profile) {
   return `[${businessLinkLabel}](${businessSite})`;
 }
 
+function contactLinks({ email, site, linkedin, github }: Profile) {
+  return `- [${email}](mailto:${email})
+- [Save contact](${new URL(contactPath, site)})
+- [LinkedIn](${linkedin})
+- [GitHub](${github})`;
+}
+
 export function markdown(person: Profile) {
   const work = person.work.map(({ name, details }) => {
     const content = details.map((part) =>
@@ -25,10 +32,7 @@ ${businessLink(person)}
 
 ## Contact
 
-- [${person.email}](mailto:${person.email})
-- [Save contact](${new URL(contactPath, person.site)})
-- [LinkedIn](${person.linkedin})
-- [GitHub](${person.github})
+${contactLinks(person)}
 
 ## Experience
 
@@ -52,9 +56,7 @@ ${person.invitation}
 ## Contact
 
 - ${businessLink(person)}
-- [${person.email}](mailto:${person.email})
-- [LinkedIn](${person.linkedin})
-- [GitHub](${person.github})
+${contactLinks(person)}
 `;
 }
 
