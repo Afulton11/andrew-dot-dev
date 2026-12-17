@@ -15,11 +15,13 @@ const identity = {
   "@context": "https://schema.org",
   "@type": "ProfilePage",
   url: profile.site,
+  isPartOf: { "@type": "WebSite", name, url: profile.site },
   mainEntity: {
     "@type": "Person",
     "@id": new URL("#andrew-fulton", profile.site).href,
     name,
     url: profile.site,
+    description: profile.description,
     email: profile.email,
     jobTitle: profile.jobTitle,
     hasOccupation: { "@type": "Occupation", name: profile.role },
@@ -45,6 +47,9 @@ export const profileMetadata: Metadata = {
   alternates: { canonical: "/", types: { "text/markdown": markdownPath } },
   openGraph: {
     type: "profile",
+    siteName: name,
+    firstName: profile.givenName,
+    lastName: profile.familyName,
     title,
     description: profile.description,
     url: profile.site,

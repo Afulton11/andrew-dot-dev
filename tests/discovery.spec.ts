@@ -37,19 +37,24 @@ test.describe("without JavaScript", () => {
     await expect(page.getByText(/How I look for bottlenecks/)).toHaveCount(0);
   });
 
-  test("the profile identifies Andrew, his current job and Pasture’s service area", async ({
+  test("the site and profile identify Andrew, his job and Pasture’s service area", async ({
     page,
+    request,
   }) => {
     await page.goto("/");
+    const name = await page.getByRole("heading", { level: 1 }).innerText();
+    expect(name).toBe("Andrew Fulton");
     await expect(page).toHaveTitle(/Andrew Fulton/);
     const canonical = await page.locator('link[rel="canonical"]').getAttribute("href");
     const social = await page.locator('meta[property="og:url"]').getAttribute("content");
     expect(new URL(canonical ?? "").href).toBe(home);
     expect(new URL(social ?? "").href).toBe(home);
-    await expect(page.locator('meta[name="description"]')).toHaveAttribute(
-      "content",
-      /Des Moines/,
-    );
+    const summary = await page
+      .locator('meta[name="description"]')
+      .getAttribute("content");
+    expect(summary).toContain("Des Moines");
+    const index = await request.get("/llms.txt");
+    expect(await index.text()).toContain(`# ${name}\n\n> ${summary}`);
     await expect(page.locator("main")).toContainText("Ankeny, Iowa");
     const schema = JSON.parse(
       await page.locator('script[type="application/ld+json"]').innerText(),
@@ -57,9 +62,11 @@ test.describe("without JavaScript", () => {
     expect(schema).toMatchObject({
       "@type": "ProfilePage",
       url: home,
+      isPartOf: { "@type": "WebSite", name, url: home },
       mainEntity: {
         "@type": "Person",
-        name: "Andrew Fulton",
+        name,
+        description: summary,
         worksFor: { name: "Yahoo" },
         jobTitle: "Senior full-stack software engineer",
         hasOccupation: { name: "Applied AI Engineer" },
@@ -72,6 +79,16 @@ test.describe("without JavaScript", () => {
         },
       },
     });
+    for (const [property, value] of [
+      ["og:site_name", name],
+      ["profile:first_name", profile.givenName],
+      ["profile:last_name", profile.familyName],
+    ]) {
+      await expect(page.locator(`meta[property="${property}"]`)).toHaveAttribute(
+        "content",
+        value,
+      );
+    }
   });
 
   test("the Markdown version matches the visible profile and links", async ({
@@ -80,7 +97,9 @@ test.describe("without JavaScript", () => {
   }) => {
     await page.goto("/");
     const md = await request.get("/index.md");
-    expect(md.headers().link).toContain(`<${home}>; rel="canonical"`);
+    for (const response of [md, await request.get("/.md")]) {
+      expect(response.headers().link).toContain(`<${home}>; rel="canonical"`);
+    }
     expect(md.headers()["content-type"]).toContain("text/markdown");
     const text = await md.text();
     expect(text).toContain(`[Visit Pasture LLC](${profile.businessSite})`);
