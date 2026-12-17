@@ -37,6 +37,14 @@ The [stylesheet](../app/globals.css) defines the website. The [FigCraft file](..
 
 [Figma’s trend survey](https://www.figma.com/resource-library/web-design-trends/) informed the [six studies](../design/studies/README.md). [Dieter Rams’ design principles](https://www.vitsoe.com/us/about/good-design) informed the decision to keep one short column.
 
+### Footer
+
+The footer is the area below the main content. [Therese Fessenden at Nielsen Norman Group](https://www.nngroup.com/articles/footers/) found that readers often look there for contact information. On a [small phone](../design/previews/short.png), the email address has scrolled out of view by the end of Experience. “Email me” opens the same address there. Keep the full address and Save contact at the top.
+
+Follow the email link with LinkedIn, GitHub and Profile in Markdown. Underline the labels so they look clickable without a mouse. Only the two external profiles get arrows. Keep each link at least 44px tall. Use one row on [desktop](../design/previews/desktop.png), two columns on [phones](../design/previews/mobile.png) and a single column when enlarged text needs the room.
+
+Place `footer` after `main` so screen readers can [jump to the footer](https://www.w3.org/WAI/ARIA/apg/patterns/landmarks/examples/contentinfo.html). In FigCraft, the four labels use the editable `Profile/Footer` style. Keep the divider and icons in the browser reference layer.
+
 ## Business card
 
 Use Copper 07. The [front](../design/cards/copper/front.svg) names Andrew, his role and Pasture LLC. The [back](../design/cards/copper/back.svg) prints the website and email next to a QR code for `https://andrewfulton.dev/`. Preserve its [four-module quiet zone](https://www.qrcode.com/en/howto/code.html) and the printed URL.
