@@ -31,7 +31,7 @@ test.describe("without JavaScript", () => {
     await page.goto("/");
     const business = page.getByRole("link", { name: "Visit Pasture LLC", exact: true });
     await expect(business).toBeVisible();
-    await expect(business).toHaveAttribute("href", "https://carewithpasture.com/");
+    await expect(business).toHaveAttribute("href", "https://www.builtbypasture.com/");
     await expect(page.locator(`a[href="${profile.businessSite}"]`)).toHaveCount(1);
     await expect(page.locator('a[href*="/workflows"]')).toHaveCount(0);
     await expect(page.getByText(/How I look for bottlenecks/)).toHaveCount(0);

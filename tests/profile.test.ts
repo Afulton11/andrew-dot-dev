@@ -37,7 +37,7 @@ test("the contact imports as an individual with only the published business deta
       "FN:Andrew Fulton",
       "ORG:Pasture LLC",
       "TITLE:Applied AI Engineer",
-      `EMAIL;TYPE=INTERNET,WORK:${profile.email}`,
+      "EMAIL;TYPE=INTERNET,WORK:andrew@builtbypasture.com",
       "URL:https://andrewfulton.dev/",
       "END:VCARD",
       "",
@@ -88,8 +88,8 @@ test("the Amazon entry names all three places shoppers see delivery options", ()
 
 test("the profile and agent index send AI inquiries directly to Pasture", () => {
   for (const text of [markdown(profile), llmsIndex(profile)]) {
-    assert.ok(text.includes("[Visit Pasture LLC](https://carewithpasture.com/)"));
-    assert.equal(text.split("https://carewithpasture.com/").length, 2);
+    assert.ok(text.includes("[Visit Pasture LLC](https://www.builtbypasture.com/)"));
+    assert.equal(text.split("https://www.builtbypasture.com/").length, 2);
     assert.doesNotMatch(text, /\/workflows|20-minute quote|How I look for bottlenecks/i);
   }
 });

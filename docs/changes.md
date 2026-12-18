@@ -11,7 +11,7 @@ Use Andrew’s latest public instructions for attribution. Use first-party sourc
 | Change | Edit first | Check before handoff |
 | --- | --- | --- |
 | Add or revise work | [Profile](../lib/profile.ts) | Confirm tense, scope and links. Compare HTML, Markdown, contact, metadata and agent summary. |
-| Change the business invitation | [Profile](../lib/profile.ts) | Check that the single link below the question opens [Pasture LLC](https://carewithpasture.com/) directly. Compare its destination with the Markdown, agent index and organization record. |
+| Change the business invitation | [Profile](../lib/profile.ts) | Check that the single link below the question opens [Pasture LLC](https://www.builtbypasture.com/) directly. Compare its destination with the Markdown, agent index and organization record. |
 | Add a page | Its reader’s task and a link from an existing page | Give it a distinct title, canonical, Markdown route and alternate link. Update the [sitemap](../app/sitemap.ts), [index](../lib/formats.ts) and tests. |
 | Retire content | Source record or route | Remove stale links, claims, schemas, screenshots and alternates together. Redirect moved URLs to a matching replacement. A genuinely deleted URL can return 404. Keep the printed root URL working. |
 | Change style | A named token or component in [FigCraft](../design/Andrew-Fulton.figcraft) and [CSS](../app/globals.css) | Record why the existing element falls short. Compare both themes and a small phone against the [brand guide](design.md). Carry the change through affected artwork. |

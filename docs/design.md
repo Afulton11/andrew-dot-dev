@@ -8,7 +8,7 @@ A visitor who has just met Andrew should recognize his face and find his email o
 
 Write in the first person on the personal site. Andrew is a husband and dad in Ankeny, Iowa. “Applied AI Engineer” describes the work he offers through Pasture LLC. His role at Yahoo belongs in Experience.
 
-Explain how Andrew helps local businesses use AI. Follow the question with one [Visit Pasture LLC](https://carewithpasture.com/) link. Keep the company name in the preceding paragraph as plain text. The [link label should name its destination](https://www.w3.org/WAI/WCAG22/Understanding/link-purpose-in-context.html).
+Explain how Andrew helps local businesses use AI. Follow the question with one [Visit Pasture LLC](https://www.builtbypasture.com/) link. Keep the company name in the preceding paragraph as plain text. The [link label should name its destination](https://www.w3.org/WAI/WCAG22/Understanding/link-purpose-in-context.html).
 
 Start the Pella entry with “I briefly led full-stack development on PellaPro” and describe Andrew’s contribution to Avanti separately. Check claims about work, clients and results with [the change process](changes.md).
 
