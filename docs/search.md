@@ -1,6 +1,6 @@
 # Local search and AI answers
 
-A Des Moines business owner looking for help with AI should be able to find [Andrew’s profile](../lib/profile.ts), see where he works and decide whether to contact him or visit [Pasture LLC](https://carewithpasture.com/).
+A Des Moines business owner looking for help with AI should be able to find [Andrew’s profile](../lib/profile.ts), see where he works and decide whether to contact him or visit [Pasture LLC](https://www.builtbypasture.com/).
 
 ## What to maintain
 
@@ -9,7 +9,7 @@ A Des Moines business owner looking for help with AI should be able to find [And
 - Link the [Markdown alternative and agent index](https://llmstxt.org/#proposal). Serve a [canonical Link header](https://developers.google.com/search/docs/crawling-indexing/consolidate-duplicate-urls) on each Markdown response. These files help readers and agents that request them. [Google’s AI search guidance](https://developers.google.com/search/docs/fundamentals/ai-optimization-guide) says Google ignores `llms.txt` for ranking. There is no special AI markup that guarantees a citation.
 - Keep the profile accessible to crawlers through the wildcard rule in [robots.txt](../app/robots.ts). Check for hosting or firewall blocks separately. [OAI-SearchBot handles ChatGPT search](https://developers.openai.com/api/docs/bots), separately from model training controls. Avoid changing a training policy as a side effect of a search request.
 
-Use [carewithpasture.com](https://carewithpasture.com/) for the Visit Pasture LLC link below the question. Check that the Markdown, agent index and organization record point to the same address. Keep the canonical profile and vCard on Andrew’s domain. Before release, open the business link and read the destination. A successful HTTP status alone cannot tell you whether it describes the current business.
+Use [builtbypasture.com](https://www.builtbypasture.com/) for the Visit Pasture LLC link below the question. Check that the Markdown, agent index and organization record point to the same address. Keep the canonical profile and vCard on Andrew’s domain. Before release, open the business link and read the destination. A successful HTTP status alone cannot tell you whether it describes the current business.
 
 ## Check a release
 

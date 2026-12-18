@@ -1,6 +1,6 @@
 # Andrew Fulton
 
-[andrewfulton.dev](https://andrewfulton.dev/) is the destination on Andrew’s business cards. Visitors can recognize Andrew and save his contact details without signing in. Des Moines business owners interested in using AI can go directly to [Pasture LLC](https://carewithpasture.com/).
+[andrewfulton.dev](https://andrewfulton.dev/) is the destination on Andrew’s business cards. Visitors can recognize Andrew and save his contact details without signing in. Des Moines business owners interested in using AI can go directly to [Pasture LLC](https://www.builtbypasture.com/).
 
 [Field card on a phone](design/previews/mobile.png) · [Night](design/previews/night.png) · [Desktop](design/previews/desktop.png) · [Copper business card](design/cards/copper/studio.jpg) · [Six layouts](design/previews/options.jpg)
 
